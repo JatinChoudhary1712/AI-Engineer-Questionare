@@ -173,6 +173,26 @@ body.recall-app.sidebar-collapsed {
 .recall-sidebar::-webkit-scrollbar { width: 5px; }
 .recall-sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
 
+/* Sleek global scrollbars (light & dark mode) */
+html::-webkit-scrollbar,
+.recall-app *::-webkit-scrollbar { width: 7px; height: 7px; }
+html::-webkit-scrollbar-track,
+.recall-app *::-webkit-scrollbar-track { background: transparent; }
+html::-webkit-scrollbar-thumb,
+.recall-app *::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--muted-foreground) 32%, transparent);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+html::-webkit-scrollbar-thumb:hover,
+.recall-app *::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--muted-foreground) 55%, transparent);
+  background-clip: content-box;
+}
+html::-webkit-scrollbar-button,
+.recall-app *::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+
 .recall-brand-row {
   display: flex;
   align-items: center;
