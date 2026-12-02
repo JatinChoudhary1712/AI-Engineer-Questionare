@@ -1,3 +1,5 @@
+const reviewLater = (text) => `<span style="color: #ff4d4f; font-weight: 600;">${text}</span> <span style="display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;">Review Later</span>`;
+
 const topics = [
   {
     "title": "K-Means clustering",
@@ -45,15 +47,15 @@ const topics = [
     "questions": [
       [
         "What is DBSCAN, and how does it discover clusters?",
-        "<p>DBSCAN forms clusters from connected dense regions and can label isolated points as noise.</p><ul><li><strong>Neighborhood:</strong> Define nearby points using a radius and distance metric.</li><li><strong>Density:</strong> A minimum neighbor count identifies core points.</li><li><strong>Clusters:</strong> Connected core regions determine the number of groups without choosing K.</li></ul><p><strong>Remember:</strong> DBSCAN finds dense regions and leaves sparse points as noise.</p>"
+        "<p><strong>DBSCAN (Density-Based Spatial Clustering of Applications with Noise)</strong> ek unsupervised clustering algorithm hai jo data points ko unki density ke basis par group karta hai.</p><p>K-Means ke opposite, ismein humein pehle se \\(K\\) (number of clusters) specify nahi karna padta, aur yeh arbitrary (non-spherical) shapes aur outliers ko easily handle kar leta hai.</p><img src=\"dbscan-diagram.jpg\" alt=\"DBSCAN Core, Border, and Noise points diagram\" style=\"max-width: 100%; border-radius: 8px; margin: 8px 0;\"><p><strong>Core Parameters &amp; Point Types</strong><br>Interview mein do hyperparameters mention karna zaroori hai:</p><ul><li><strong>\\(\\epsilon\\) (Epsilon):</strong> Ek point ke aas-paas ka neighborhood radius.</li><li><strong>\\(MinPts\\):</strong> Ek dense region kehlane ke liye \\(\\epsilon\\)-radius ke andar minimum points ki ginti.</li></ul><p>Points ko teen categories mein classify kiya jaata hai:</p><ul><li><strong>Core Point (Dark Blue):</strong> Jiske \\(\\epsilon\\)-neighborhood mein kam se kam \\(MinPts\\) points hon.</li><li><strong>Border Point (Light Blue):</strong> Jiske khud ke radius mein \\(MinPts\\) se kam points hon, par woh kisi Core Point ke neighborhood mein aata ho.</li><li><strong>Noise Point / Outlier (Grey):</strong> Jo na Core hai aur na hi kisi Core Point ke reachable distance mein hai.</li></ul><p><strong>How It Discovers Clusters (Step-by-Step)</strong><br>Algorithm density-reachability aur chaining par kaam karta hai:</p><ol><li>Kisi unvisited point se start karke uska \\(\\epsilon\\)-neighborhood check kiya jaata hai.</li><li>Agar woh Core Point hai, toh ek naya cluster initialize hota hai aur uske saare neighbors us cluster mein add ho jaate hain.</li><li>Un neighbors mein se jo bhi points khud Core Points nikalte hain, unke neighborhoods ko bhi recursively usi cluster mein merge kiya jaata hai (chain reaction).</li><li>Jab cluster ke edges par sirf Border Points bachte hain, toh expansion ruk jaata hai aur algorithm next unvisited point par move karta hai.</li></ol>"
       ],
       [
         "What do eps and min_samples mean?",
-        "<p>DBSCAN uses eps for neighborhood radius and min_samples for the core-point density threshold.</p><ul><li><strong>eps:</strong> Defines how close points must be to count as neighbors.</li><li><strong>min_samples:</strong> Counts required nearby points, including the point itself in scikit-learn.</li><li><strong>Extent:</strong> The radius is not a maximum cluster diameter; connected neighborhoods can extend farther.</li></ul><p><strong>Remember:</strong> eps sets closeness; min_samples sets density.</p>"
+        "<ul><li><strong>eps (Epsilon) — \"Kitni Door Tak Dekhna Hai\":</strong><br><strong>Matlab:</strong> Yeh ek data point ke charon taraf khinche gaye circle ka maximum radius (distance) hota hai.</li><li><strong>min_samples (MinPts) — \"Kitne Log Chahiye\":</strong><br><strong>Matlab:</strong> Yeh <code>eps</code> radius ke andar aane wale minimum data points ki ginti hai (khud us center point ko milakar).</li></ul><img src=\"dbscan-diagram.jpg\" alt=\"DBSCAN eps and MinPts diagram\" style=\"max-width: 100%; border-radius: 8px; margin-top: 8px;\">"
       ],
       [
         "What is the difference between core, border, and noise points?",
-        "<p>DBSCAN distinguishes core points, border points, and noise by neighborhood density.</p><ul><li><strong>Core:</strong> Has at least min_samples points, including itself, within eps.</li><li><strong>Border:</strong> Is not core but lies within eps of a core point.</li><li><strong>Noise:</strong> Belongs to no cluster; scikit-learn uses label -1.</li></ul><p><strong>Remember:</strong> Core points grow clusters; border points join; noise stays out.</p>"
+        "<p>Points ko teen categories mein classify kiya jaata hai:</p><ul><li><strong>Core Point (Dark Blue):</strong> Jiske \\(\\epsilon\\)-neighborhood mein kam se kam \\(MinPts\\) points hon.</li><li><strong>Border Point (Light Blue):</strong> Jiske khud ke radius mein \\(MinPts\\) se kam points hon, par woh kisi Core Point ke neighborhood mein aata ho.</li><li><strong>Noise Point / Outlier (Grey):</strong> Jo na Core hai aur na hi kisi Core Point ke reachable distance mein hai (scikit-learn mein iska label <code>-1</code> hota hai).</li></ul><img src=\"dbscan-diagram.jpg\" alt=\"DBSCAN Core, Border, and Noise points diagram\" style=\"max-width: 100%; border-radius: 8px; margin-top: 8px;\">"
       ],
       [
         "Can you work through a DBSCAN neighborhood example?",
@@ -61,47 +63,47 @@ const topics = [
       ],
       [
         "What happens if eps is too small or too large?",
-        "<p>A small eps can fragment clusters; a large eps can merge distinct groups.</p><ul><li><strong>Too small:</strong> Many points fail the density threshold and become noise.</li><li><strong>Too large:</strong> Neighborhoods can connect groups that should remain separate.</li><li><strong>Selection:</strong> Choose eps together with scaling, distance metric, and min_samples.</li></ul><p><strong>Remember:</strong> Small radius fragments; large radius merges.</p>"
+        "<p>Agar <code>eps</code> bahut chhota ho toh clusters toot kar noise ban jaate hain, aur agar bahut bada ho toh alag-alag clusters aapas mein merge ho jaate hain.</p><ul><li><strong>Bahut Chhota (Too small):</strong> Circle itna chhota hota hai ki points ko <code>min_samples</code> jitne neighbors nahi milte—isliye zyada-tar points <strong>noise (<code>-1</code>)</strong> ban jaate hain ya clusters tukdon mein toot jaate hain.</li><li><strong>Bahut Bada (Too large):</strong> Circle itna bada ho jaata hai ki alag-alag groups aur outliers bhi ek hi neighborhood mein aa kar <strong>ek bade cluster mein merge</strong> ho jaate hain.</li><li><strong>Sahi Selection:</strong> <code>eps</code> ko hamesha feature scaling, distance metric, aur <code>min_samples</code> ke saath milakar choose karein (jaise k-distance graph se).</li></ul><p><strong>Remember:</strong> Chhota radius clusters ko todta aur noise banata hai; bada radius alag groups ko merge kar deta hai.</p>"
       ],
       [
-        "How do scaling and high-dimensional embeddings affect DBSCAN?",
+        reviewLater("How do scaling and high-dimensional embeddings affect DBSCAN?"),
         "<p>Scaling and high dimensionality change which points DBSCAN considers neighbors.</p><ul><li><strong>Scaling:</strong> eps must match feature units and preprocessing.</li><li><strong>Dimensions:</strong> Distances can become less discriminative in high dimensions.</li><li><strong>Embeddings:</strong> Choose an appropriate representation and metric, then validate neighborhoods.</li></ul><p><strong>Remember:</strong> A radius is meaningful only relative to the feature space.</p>"
       ],
       [
-        "How do I identify DBSCAN clusters and noise in Python?",
+        reviewLater("How do I identify DBSCAN clusters and noise in Python?"),
         "<p>Use DBSCAN's fitted labels and core-point indices to inspect clusters and noise.</p><ol><li><strong>Fit:</strong> Run fit_predict with chosen eps and min_samples.</li><li><strong>Inspect:</strong> core_sample_indices_ identifies core points.</li><li><strong>Noise:</strong> Rows with label -1 are unassigned noise points.</li></ol><pre><code class=\"language-python\">import numpy as np\nfrom sklearn.cluster import DBSCAN\n\nX = np.array([[0.], [0.1], [0.2], [3.]])\nmodel = DBSCAN(eps=0.15, min_samples=3)\nlabels = model.fit_predict(X)\nprint(labels)  # [0, 0, 0, -1]\nprint(model.core_sample_indices_)  # [1]\nprint(X[labels == -1])  # [[3.]]</code></pre><p><strong>Remember:</strong> Cluster labels show membership; core indices show density anchors.</p><p><a href=\"https://scikit-learn.org/stable/modules/generated/sklearn.cluster.DBSCAN.html\" target=\"_blank\" rel=\"noopener noreferrer\">Reference: DBSCAN</a></p>"
       ]
-    ]
+    ] 
   },
   {
     "title": "PCA - dimensionality reduction and embeddings",
     "questions": [
       [
-        "What is PCA, and how does it reduce dimensions?",
+        reviewLater("What is PCA, and how does it reduce dimensions?"),
         "<p>PCA reduces dimensions by projecting data onto directions of maximum variance.</p><ul><li><strong>Components:</strong> New coordinates are linear combinations of original features.</li><li><strong>Order:</strong> The first component captures the most variance; later ones capture remaining orthogonal variation.</li><li><strong>Compression:</strong> Keeping fewer components discards variation outside their subspace.</li></ul><p><strong>Remember:</strong> PCA keeps high-variance directions, not necessarily task-relevant ones.</p>"
       ],
       [
-        "How is a point projected onto principal components?",
+        reviewLater("How is a point projected onto principal components?"),
         "<p>Project a point in PCA by centering it and applying the fitted component directions.</p><ol><li><strong>Center:</strong> Subtract the mean learned during fitting.</li><li><strong>Project:</strong> Take dot products with the retained principal-component directions.</li><li><strong>Reuse:</strong> Transform new data with the same fitted mean and components.</li></ol><div class=\"formula\">\\[Z=(X-\\mathbf{1}\\mu^{\\mathsf T})W_k\\]</div><p><strong>Symbols:</strong> Subtract the fitted mean from each input; multiply by the transpose of the matrix whose columns are retained component directions.</p><p><strong>Remember:</strong> Subtract the training mean, then project.</p>"
       ],
       [
-        "Can you show a simple PCA projection?",
+        reviewLater("Can you show a simple PCA projection?"),
         "<p>For points on the line x equals y, PCA can represent their variation with one diagonal component.</p><ol><li><strong>Center:</strong> Points (1,1), (2,2), and (3,3) have mean (2,2).</li><li><strong>Direction:</strong> Use the unit direction (1,1) divided by square root of two.</li><li><strong>Projection:</strong> The coordinates are negative square root of two, zero, and positive square root of two.</li></ol><div class=\"formula\">\\[-\\sqrt{2},\\quad0,\\quad\\sqrt{2}\\]</div><p><strong>Remember:</strong> Data on a straight line can have two features but one varying dimension.</p>"
       ],
       [
-        "How do I choose the number of PCA components?",
+        reviewLater("How do I choose the number of PCA components?"),
         "<p>Choose PCA component count using retained variance and downstream performance.</p><ul><li><strong>Variance:</strong> Inspect the cumulative explained-variance ratio.</li><li><strong>Budget:</strong> Balance storage and computation against information loss.</li><li><strong>Task:</strong> Validate performance; preserving variance does not guarantee preserving useful signal.</li></ul><div class=\"formula\">\\[r_k=\\frac{\\sum_{j=1}^{k}\\lambda_j}{\\sum_{j=1}^{d}\\lambda_j}\\]</div><p><strong>Symbols:</strong> Lambda values are component variances in descending order; r_k is the fraction of total variance retained by the first k components.</p><p><strong>Remember:</strong> Keep enough components for the task, not just a variance target.</p>"
       ],
       [
-        "Should I standardize features before PCA?",
+        reviewLater("Should I standardize features before PCA?"),
         "<p>PCA centers features, but scaling to unit variance is a separate decision.</p><ul><li><strong>Different units:</strong> Standardization can prevent large-scale features from dominating.</li><li><strong>Meaningful scales:</strong> Preserve them when their magnitudes carry useful information.</li><li><strong>Embeddings:</strong> Do not assume per-coordinate standardization is always appropriate.</li></ul><p><strong>Remember:</strong> Centering is built into PCA; scaling requires judgment.</p>"
       ],
       [
-        "How does PCA compress embeddings, and what can be lost?",
+        reviewLater("How does PCA compress embeddings, and what can be lost?"),
         "<p>PCA compresses embeddings by retaining only selected linear directions.</p><ul><li><strong>Benefit:</strong> Fewer coordinates can reduce storage and distance-computation cost.</li><li><strong>Loss:</strong> Information outside the retained subspace is discarded.</li><li><strong>Evaluation:</strong> Check retrieval or downstream performance after compression.</li></ul><p><strong>Remember:</strong> Less storage can mean lost signal; measure the tradeoff.</p>"
       ],
       [
-        "How do I fit PCA and reuse the projection for new embeddings?",
+        reviewLater("How do I fit PCA and reuse the projection for new embeddings?"),
         "<p>Fit PCA once and reuse its learned projection for incoming embeddings.</p><ol><li><strong>Fit:</strong> Learn the mean and component directions on suitable training data.</li><li><strong>Transform:</strong> Apply the same fitted model to new vectors.</li><li><strong>Check:</strong> Compare input and output shapes; the demo uses random vectors, not semantic embeddings.</li></ol><pre><code class=\"language-python\">import numpy as np\nfrom sklearn.decomposition import PCA\n\nrng = np.random.default_rng(42)\nreference_embeddings = rng.normal(size=(200, 384))\nnew_embeddings = rng.normal(size=(5, 384))\n\npca = PCA(n_components=50, svd_solver=\"full\")\nreference_reduced = pca.fit_transform(reference_embeddings)\nnew_reduced = pca.transform(new_embeddings)\nprint(reference_reduced.shape)  # (200, 50)\nprint(new_reduced.shape)  # (5, 50)\nprint(pca.explained_variance_ratio_.sum())</code></pre><p><strong>Remember:</strong> Fit once; reuse the same coordinate system.</p><p><a href=\"https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html\" target=\"_blank\" rel=\"noopener noreferrer\">Reference: PCA</a></p>"
       ]
     ]
@@ -110,31 +112,31 @@ const topics = [
     "title": "t-SNE / UMAP - high-dimensional embedding visualization",
     "questions": [
       [
-        "Why use t-SNE or UMAP to visualize high-dimensional embeddings?",
+        reviewLater("Why use t-SNE or UMAP to visualize high-dimensional embeddings?"),
         "<p>t-SNE and UMAP create low-dimensional views for inspecting high-dimensional neighborhood patterns.</p><ul><li><strong>Purpose:</strong> Turn many coordinates into a two- or three-dimensional visualization.</li><li><strong>Limitation:</strong> A projection cannot preserve every original-space relationship.</li><li><strong>Validation:</strong> Inspect original examples and neighbors before interpreting visible groups.</li></ul><p><strong>Remember:</strong> A visualization summarizes geometry; it does not prove clusters.</p>"
       ],
       [
-        "What does UMAP do differently from PCA?",
+        reviewLater("What does UMAP do differently from PCA?"),
         "<p>UMAP models neighborhood relationships nonlinearly, while PCA uses a linear projection.</p><ul><li><strong>PCA:</strong> Retains high-variance linear directions.</li><li><strong>UMAP:</strong> Optimizes a lower-dimensional layout based on neighborhood structure.</li><li><strong>Interpretation:</strong> UMAP can reveal nonlinear structure but depends on settings and randomness.</li></ul><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Concept</th><th scope=\"col\">Explanation</th></tr></thead><tbody><tr><th scope=\"row\">PCA</th><td>Retains high-variance linear directions.</td></tr><tr><th scope=\"row\">UMAP</th><td>Optimizes a lower-dimensional layout based on neighborhood structure.</td></tr><tr><th scope=\"row\">Interpretation</th><td>UMAP can reveal nonlinear structure but depends on settings and randomness.</td></tr></tbody></table></div><p><strong>Remember:</strong> PCA projects linearly; UMAP organizes neighborhoods.</p>"
       ],
       [
-        "What does t-SNE perplexity control?",
+        reviewLater("What does t-SNE perplexity control?"),
         "<p>t-SNE perplexity controls the effective neighborhood scale used in the visualization.</p><ul><li><strong>Smaller values:</strong> Emphasize finer local relationships.</li><li><strong>Larger values:</strong> Consider broader neighborhoods; perplexity must remain below sample count.</li><li><strong>Comparison:</strong> Try multiple valid settings and seeds before trusting a pattern.</li></ul><p><strong>Remember:</strong> Perplexity changes the neighborhood view, not the true number of clusters.</p>"
       ],
       [
-        "What do UMAP n_neighbors, min_dist, and metric control?",
+        reviewLater("What do UMAP n_neighbors, min_dist, and metric control?"),
         "<p>UMAP's n_neighbors, min_dist, and metric control neighborhoods, packing, and input similarity.</p><ul><li><strong>n_neighbors:</strong> Balances finer local detail against broader neighborhood structure.</li><li><strong>min_dist:</strong> Controls how tightly points can pack in the low-dimensional layout.</li><li><strong>metric:</strong> Defines input-space similarity; choose one suited to the embeddings.</li></ul><p><strong>Remember:</strong> Neighbors choose context; minimum distance affects packing; metric defines closeness.</p><p><a href=\"https://umap-learn.readthedocs.io/en/latest/parameters.html\" target=\"_blank\" rel=\"noopener noreferrer\">Reference: UMAP parameters</a></p>"
       ],
       [
-        "Should I use PCA, t-SNE, or UMAP for new incoming embeddings?",
+        reviewLater("Should I use PCA, t-SNE, or UMAP for new incoming embeddings?"),
         "<p>For new vectors, use a fitted method that supports transforming unseen data.</p><ul><li><strong>PCA:</strong> Applies a fixed fitted linear projection.</li><li><strong>UMAP:</strong> The standard implementation supports transforming new vectors.</li><li><strong>t-SNE:</strong> scikit-learn TSNE has no transform method; refitting can move existing points.</li></ul><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Concept / approach</th><th scope=\"col\">Explanation</th></tr></thead><tbody><tr><th scope=\"row\">PCA</th><td>has a fixed fitted linear projection and supports transforming new vectors.</td></tr><tr><th scope=\"row\">UMAP</th><td>the standard umap-learn implementation can transform new vectors using a fitted model.</td></tr><tr><th scope=\"row\">t-SNE</th><td>scikit-learn TSNE has <strong>no transform method</strong> for new samples. Refitting with new data can move existing points, making maps difficult to compare directly.</td></tr></tbody></table></div><p><strong>Remember:</strong> Stable incoming-data maps need a reusable fitted transformation.</p>"
       ],
       [
-        "Can I treat separated islands in a 2D plot as proven clusters?",
+        reviewLater("Can I treat separated islands in a 2D plot as proven clusters?"),
         "<p>Separated islands in a two-dimensional projection are not proof of real clusters.</p><ul><li><strong>Distortion:</strong> Projection settings can create, compress, or separate groups.</li><li><strong>Inspection:</strong> Check neighbors and example contents in the original space.</li><li><strong>Evidence:</strong> Evaluate clustering separately if reliable cluster assignments are needed.</li></ul><p><strong>Remember:</strong> Visible separation is a hypothesis to investigate, not a conclusion.</p><p><a href=\"https://scikit-learn.org/stable/modules/manifold.html#t-sne\" target=\"_blank\" rel=\"noopener noreferrer\">Reference: t-SNE</a></p>"
       ],
       [
-        "How do I plot the same high-dimensional vectors with t-SNE and UMAP?",
+        reviewLater("How do I plot the same high-dimensional vectors with t-SNE and UMAP?"),
         "<p>Plot the same vectors with t-SNE and UMAP to compare their neighborhood visualizations.</p><ol><li><strong>Prepare:</strong> Use the same input vectors and optional PCA preprocessing.</li><li><strong>Project:</strong> Fit both methods with recorded settings and random seeds.</li><li><strong>Interpret:</strong> Labels color the demonstration only; apparent islands still need validation.</li></ol><pre><code class=\"language-python\">import matplotlib.pyplot as plt\nimport umap\nfrom sklearn.datasets import make_blobs\nfrom sklearn.decomposition import PCA\nfrom sklearn.manifold import TSNE\n\nX, labels = make_blobs(\n    n_samples=200, n_features=64, centers=4, random_state=42)\nX_small = PCA(n_components=30).fit_transform(X)\n\nlayouts = {\n    \"t-SNE\": TSNE(\n        n_components=2, perplexity=30, init=\"pca\",\n        learning_rate=\"auto\", random_state=42\n    ).fit_transform(X_small),\n    \"UMAP\": umap.UMAP(\n        n_components=2, n_neighbors=15, min_dist=0.1,\n        metric=\"euclidean\", random_state=42\n    ).fit_transform(X_small),\n}\nfig, axes = plt.subplots(1, 2, figsize=(10, 4))\nfor ax, (name, coordinates) in zip(axes, layouts.items()):\n    ax.scatter(coordinates[:, 0], coordinates[:, 1],\n               c=labels, s=14, cmap=\"tab10\")\n    ax.set_title(name)\nplt.tight_layout()\nplt.show()</code></pre><p><strong>Remember:</strong> Compare maps, then check the original data.</p>"
       ]
     ]
