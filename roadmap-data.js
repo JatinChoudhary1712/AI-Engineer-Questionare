@@ -1821,7 +1821,7 @@ window.RECALL_ROADMAP = {
         },
         {
           "id": "2.4",
-          "title": "2.4 Optimization",
+          "title": "2.4 Optimization (Important)",
           "topics": [
             {
               "id": "2.4-topic-0",

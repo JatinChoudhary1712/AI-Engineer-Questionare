@@ -1,4 +1,4 @@
-# 2.4 Optimization
+# 2.4 Optimization (Important)
 
 Status: Not started
 
