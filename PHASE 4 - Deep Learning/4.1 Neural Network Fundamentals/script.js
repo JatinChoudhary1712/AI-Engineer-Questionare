@@ -101,7 +101,7 @@ const topics = [
         "<p>Backpropagation aur optimizer alag kaam karte hain: pehla gradients calculate karta hai, doosra update apply karta hai.</p><ul><li><strong>Backpropagation:</strong> Batata hai ki parameter badalne se loss kaise change hoga.</li><li><strong>Optimizer:</strong> Gradients ke basis par update choose aur apply karta hai.</li><li><strong>Order:</strong> Loss calculate karo → backpropagate karo → optimizer step lo.</li></ul><p><strong>Yaad rakho:</strong> Backprop direction ka signal calculate karta hai; optimizer us signal ke basis par step leta hai.</p>"
       ],
       [
-        "Why do we call zero_grad() before backward() in a training loop?",
+        reviewLater("Why do we call zero_grad() before backward() in a training loop?"),
         "<p>PyTorch jaise frameworks mein gradients by default overwrite nahi hote, balki accumulate (add) hote jaate hain.</p><ul><li><strong>Without zero_grad():</strong> Pichhle batch ke gradients naye batch ke gradients mein jud jaayenge, jisse weight updates galat ho jaayenge.</li><li><strong>Exception:</strong> Gradient accumulation use karte waqt jaan-boojh kar kai mini-batches ke baad <code>zero_grad()</code> call kiya jaata hai.</li></ul><p><strong>Yaad rakho:</strong> Har naye optimizer step se pehle purane gradients clear karna zaroori hai.</p>"
       ]
     ]

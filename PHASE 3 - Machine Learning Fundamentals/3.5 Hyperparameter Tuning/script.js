@@ -76,7 +76,7 @@ const topics = [
       ],
       [
         "What is an epoch, and how is it different from a training step?",
-        "<p><strong>Epoch Kya Hai?</strong><br>Jab model poore training dataset ko ek baar shuru se aakhir tak dekh leta hai, toh use <strong>1 Epoch</strong> kehte hain. (Jaise ek poori kitaab ko ek baar cover-to-cover padh lena).</p><p><strong>Training Step (Iteration) Kya Hai?</strong><br>Model poora data ek saath nahi padhta, balki chhote-chhote batches mein padhta hai. Ek single batch ko process karke weights ko ek baar update karna <strong>1 Training Step</strong> kehlata hai. (Jaise kitaab ka ek chapter padh kar notes update karna).</p>"
+        "<p><strong>Epoch Kya Hai?</strong><br>Jab model poore training dataset ko ek baar shuru se aakhir tak dekh leta hai, toh use <strong>1 Epoch</strong> kehte hain. (Jaise ek poori kitaab ko ek baar cover-to-cover padh lena).</p><p><strong>Note:</strong> One forward propagation + one backward propagation (on all training examples) = <strong>1 Epoch</strong>.</p><p><strong>Training Step (Iteration) Kya Hai?</strong><br>Model poora data ek saath nahi padhta, balki chhote-chhote batches mein padhta hai. Ek single batch ko process karke weights ko ek baar update karna <strong>1 Training Step</strong> kehlata hai. (Jaise kitaab ka ek chapter padh kar notes update karna).</p>"
       ],
       [
         "How do layer count and layer width affect a neural network?",
