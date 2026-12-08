@@ -61,11 +61,52 @@
   window.RecallTheme = {
     get current() { return document.documentElement.dataset.theme; },
     get mode() { return selected; },
-    set(value) {
+    set(value, originEl) {
       if (!valid(value)) return;
-      selected = value;
-      try { localStorage.setItem(key, value); } catch { /* The selection still works for this visit. */ }
-      apply();
+      const prevResolved = document.documentElement.dataset.theme;
+      const nextResolved = resolve(value);
+      const commit = () => {
+        selected = value;
+        try { localStorage.setItem(key, value); } catch { /* The selection still works for this visit. */ }
+        apply();
+      };
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced || prevResolved === nextResolved || typeof document.startViewTransition !== 'function') {
+        commit();
+        return;
+      }
+      const target = originEl || document.querySelector('.topbar-theme') || document.activeElement;
+      let x = window.innerWidth / 2;
+      let y = 0;
+      if (target && typeof target.getBoundingClientRect === 'function') {
+        const rect = target.getBoundingClientRect();
+        if (rect.width > 0 || rect.height > 0) {
+          x = rect.left + rect.width / 2;
+          y = rect.top + rect.height / 2;
+        }
+      }
+      const maxRadius = Math.hypot(
+        Math.max(x, window.innerWidth - x),
+        Math.max(y, window.innerHeight - y)
+      );
+      const transition = document.startViewTransition(() => {
+        commit();
+      });
+      transition.ready.then(() => {
+        document.documentElement.animate(
+          {
+            clipPath: [
+              `circle(0px at ${x}px ${y}px)`,
+              `circle(${maxRadius}px at ${x}px ${y}px)`
+            ]
+          },
+          {
+            duration: 1000,
+            easing: 'ease-in-out',
+            pseudoElement: '::view-transition-new(root)'
+          }
+        );
+      }).catch(() => {});
     }
   };
   preference.addEventListener('change', () => { if (selected === 'system') apply(); });

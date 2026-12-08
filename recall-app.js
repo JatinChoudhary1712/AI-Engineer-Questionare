@@ -226,7 +226,7 @@
   };
   const theme=el('div','theme-control');theme.innerHTML=icon('sun')+'<label class="sr-only" for="product-theme">Color theme</label><select id="product-theme"><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select>';
   const themeSelect=theme.querySelector('select');themeSelect.value=window.RecallTheme?.mode||'system';
-  themeSelect.addEventListener('change',()=>window.RecallTheme?.set(themeSelect.value));
+  themeSelect.addEventListener('change',()=>window.RecallTheme?.set(themeSelect.value, themeSelect));
   window.addEventListener('recall:theme',()=>{themeSelect.value=window.RecallTheme?.mode||'system';});
   sidebar.append(brandRow,nav,theme);
   const header=el('header','recall-topbar');
@@ -237,7 +237,7 @@
   const avatar=el('span','user-avatar','J');avatar.setAttribute('aria-label','Jatin');
   const themeShortcut=el('button','topbar-theme');themeShortcut.type='button';
   const syncThemeShortcut=()=>{const dark=window.RecallTheme?.current==='dark';const label=dark?'Switch to light theme':'Switch to dark theme';themeShortcut.innerHTML=icon(dark?'sun':'moon');themeShortcut.setAttribute('aria-label',label);themeShortcut.title=label;};
-  themeShortcut.addEventListener('click',()=>window.RecallTheme?.set(window.RecallTheme.current==='dark'?'light':'dark'));
+  themeShortcut.addEventListener('click',()=>window.RecallTheme?.set(window.RecallTheme.current==='dark'?'light':'dark', themeShortcut));
   window.addEventListener('recall:theme',syncThemeShortcut);syncThemeShortcut();
   header.append(menu,topbarSection,global,themeShortcut,avatar);
   const scrim=el('button','drawer-scrim');scrim.setAttribute('aria-label','Close navigation');
