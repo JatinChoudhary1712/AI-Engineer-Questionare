@@ -36,7 +36,7 @@
   const questionURL = q => new URL(sheets.find(s=>s.id===q.chapterId).href+'?view=reading#'+q.id,root).href;
   const sheetURL = s => new URL(s.href+'?view=reading',root).href;
   const load = (key,fallback) => {try {const value=JSON.parse(localStorage.getItem(key));return value&&typeof value==='object'&&!Array.isArray(value)?value:fallback;} catch{return fallback;}};
-  let reviewed=load('recall.reviewed.v1',{}), bookmarks=load('recall.bookmarks.v1',{}), projects=load('recall.projects.v1',{});
+  let reviewed=load('recall.reviewed.v1',{}), bookmarks=load('recall.bookmarks.v1',{}), projects=load('recall.projects.v1',{}), checklistDone=load('recall.checklist.v1',{});
   const notebookKey='recall.notebooks.v1',draftKey='recall.notebook-drafts.v1';
   let notebookEntries=load(notebookKey,{}), notebookDrafts=load(draftKey,{});
   const notebookTypes={
@@ -197,18 +197,32 @@
   brandRow.append(brand,collapseBtn);
   const nav=el('nav','product-nav');nav.setAttribute('aria-label','Main navigation');
   nav.append(el('p','nav-group-label','LEARNING'));
-  const navItems=[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['bookmarks','Bookmarks'],['projects','Projects'],...Object.entries(notebookTypes).map(([key,config])=>[key,config.title])];
+  const navItems=[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['bookmarks','Bookmarks'],['projects','Projects'],['checklist','Checklist'],...Object.entries(notebookTypes).map(([key,config])=>[key,config.title])];
+  const checklistSections = () => Array.isArray(window.RECALL_CHECKLIST) ? window.RECALL_CHECKLIST : [];
+  const checklistKey = (secId, item) => `${secId}::${item}`;
+  const checklistTotals = () => {
+    const secs = checklistSections();
+    let total = 0, done = 0;
+    for (const s of secs) {
+      total += s.items.length;
+      for (const item of s.items) if (checklistDone[checklistKey(s.id, item)] === true) done++;
+    }
+    return { total, done };
+  };
   for(const [key,title]of navItems){
     if(key==='resources')nav.append(el('p','personal-nav-label','PERSONAL SPACE'));
     const a=el('a');a.href=url(key);a.dataset.page=key;a.dataset.tooltip=title;
-    a.innerHTML=icon(key==='questions'?'search':key)+`<span>${title}</span>`;
+    a.innerHTML=icon(key==='questions'?'search':key==='checklist'?'check':key)+`<span>${title}</span>`;
     if(key==='bookmarks'){const b=el('span','nav-badge',String(Object.keys(bookmarks).filter(k=>bookmarks[k]).length));b.dataset.badgeFor='bookmarks';if(b.textContent==='0')b.hidden=true;a.append(b);}
+    if(key==='checklist'){const {done,total}=checklistTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='checklist';if(!total)b.hidden=true;a.append(b);}
     nav.append(a);
   }
   const syncBadges=(animate=false)=>{
     const bCount=Object.keys(bookmarks).filter(k=>bookmarks[k]).length;
     const bEl=nav.querySelector('[data-badge-for="bookmarks"]');
     if(bEl){bEl.textContent=String(bCount);bEl.hidden=bCount===0;if(animate&&bCount>0)popElement(bEl);}
+    const cEl=nav.querySelector('[data-badge-for="checklist"]');
+    if(cEl){const {done,total}=checklistTotals();cEl.textContent=`${done}/${total}`;cEl.hidden=!total;if(animate&&done>0)popElement(cEl);}
   };
   const theme=el('div','theme-control');theme.innerHTML=icon('sun')+'<label class="sr-only" for="product-theme">Color theme</label><select id="product-theme"><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select>';
   const themeSelect=theme.querySelector('select');themeSelect.value=window.RecallTheme?.mode||'system';
@@ -638,11 +652,172 @@
       }section.append(grid);main.append(section);
     }if(params.get('project'))document.getElementById('project-'+params.get('project'))?.scrollIntoView({block:'center'});
   }
-  function render(){const params=new URL(location.href).searchParams;let view=params.get('page');if(!view)view=document.body.dataset.page||(document.body.dataset.phase?'roadmap':'overview');if(view!=='phase'&&!navItems.some(([k])=>k===view))view='overview';updateNav(view==='phase'?'roadmap':view);const sectionTitle=view==='phase'?'Roadmap Phase':navItems.find(([k])=>k===view)[1];topbarSection.innerHTML=`<span>Recall</span><small>/</small><span>${esc(sectionTitle)}</span>`;main.replaceChildren();main.classList.remove('resources-table-page','is-entering');void main.offsetWidth;main.classList.add('is-entering');document.title=sectionTitle+' | Recall';
-    if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
+  function checklistPage(){
+    main.classList.add('checklist-page');
+    const secs=checklistSections();
+    const head=el('div','page-head');
+    head.innerHTML='<div><h1>AI Engineer Checklist</h1><p>Track your progress across 9 core engineering pillars and concepts.</p></div>';
+    const actions=el('div','head-actions');
+    const expandAllBtn=el('button','outline-button','Expand all');expandAllBtn.type='button';
+    const collapseAllBtn=el('button','outline-button','Collapse all');collapseAllBtn.type='button';
+    const resetBtn=el('button','outline-button checklist-reset-btn','Reset all');resetBtn.type='button';
+    actions.append(expandAllBtn,collapseAllBtn,resetBtn);
+    head.append(actions);
+    main.append(head);
+
+    if(!secs.length){
+      main.append(el('p','empty-state','Checklist data could not be loaded.'));
+      return;
+    }
+
+    const summaryCard=el('section','checklist-summary');
+    const summaryTop=el('div','checklist-summary-top');
+    const summaryLabel=el('strong','checklist-summary-label','');
+    const summaryPct=el('span','checklist-summary-pct','');
+    summaryTop.append(summaryLabel,summaryPct);
+    const barTrack=el('div','checklist-bar-track');
+    const barFill=el('div','checklist-bar-fill');
+    barTrack.append(barFill);
+    summaryCard.append(summaryTop,barTrack);
+    main.append(summaryCard);
+
+    const controls=el('div','checklist-controls');
+    const searchBox=el('input','checklist-search');
+    searchBox.type='search';
+    searchBox.placeholder='Filter concepts (e.g. FastAPI, LoRA, MCP)...';
+    searchBox.setAttribute('aria-label','Filter checklist concepts');
+    const statusGroup=el('div','checklist-status-filter');
+    statusGroup.setAttribute('role','group');
+    statusGroup.setAttribute('aria-label','Filter by completion status');
+    let statusFilter='all';
+    const statusButtons=[['all','All'],['todo','Remaining'],['done','Completed']].map(([val,label])=>{
+      const btn=el('button','checklist-filter-btn',label);
+      btn.type='button';
+      btn.setAttribute('aria-pressed',String(val===statusFilter));
+      btn.onclick=()=>{
+        statusFilter=val;
+        statusButtons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+        applyFilter();
+      };
+      statusGroup.append(btn);
+      return btn;
+    });
+    const visibleCount=el('span','checklist-visible-count','');
+    controls.append(searchBox,statusGroup,visibleCount);
+    main.append(controls);
+
+    const container=el('div','checklist-sections');
+    const empty=el('p','empty-state','No matching concepts. Try another keyword or filter.');
+    empty.hidden=true;
+    main.append(container,empty);
+
+    const groupEntries=[];
+    const syncSummary=()=>{
+      const {done,total}=checklistTotals();
+      const pct=total?Math.round((done/total)*100):0;
+      summaryLabel.textContent=`${done} of ${total} concepts completed`;
+      summaryPct.textContent=`${pct}%`;
+      barFill.style.width=`${pct}%`;
+      for(const g of groupEntries){
+        const gDone=g.items.filter(it=>checklistDone[it.key]===true).length;
+        const gTotal=g.items.length;
+        const gPct=gTotal?Math.round((gDone/gTotal)*100):0;
+        g.badge.textContent=`${gDone}/${gTotal}`;
+        g.fill.style.width=`${gPct}%`;
+        g.details.classList.toggle('is-complete',gDone===gTotal&&gTotal>0);
+      }
+      syncBadges(false);
+    };
+
+    secs.forEach((sec,secIdx)=>{
+      const details=el('details','checklist-group');
+      details.open=true;
+      const summary=el('summary','checklist-group-head');
+      const left=el('div','checklist-group-title');
+      left.innerHTML=`<span class="checklist-num">${String(secIdx+1).padStart(2,'0')}</span><span>${esc(sec.title)}</span>`;
+      const right=el('div','checklist-group-meta');
+      const gBadge=el('span','checklist-group-badge','');
+      const gTrack=el('span','checklist-mini-track');
+      const gFill=el('span','checklist-mini-fill');
+      gTrack.append(gFill);
+      const chev=el('span','chevron');chev.innerHTML=icon('chevron');
+      right.append(gBadge,gTrack,chev);
+      summary.append(left,right);
+      details.append(summary);
+
+      const grid=el('div','checklist-grid');
+      const itemEntries=[];
+      sec.items.forEach((itemText,itemIdx)=>{
+        const key=checklistKey(sec.id,itemText);
+        const label=el('label','checklist-item');
+        const cb=el('input');
+        cb.type='checkbox';
+        cb.checked=checklistDone[key]===true;
+        label.classList.toggle('is-done',cb.checked);
+        const num=el('span','checklist-item-num',`${itemIdx+1}.`);
+        const txt=el('span','checklist-item-text',itemText);
+        cb.onchange=()=>{
+          if(cb.checked)checklistDone[key]=true;
+          else delete checklistDone[key];
+          label.classList.toggle('is-done',cb.checked);
+          save('recall.checklist.v1',checklistDone);
+          syncSummary();
+          if(statusFilter!=='all')applyFilter();
+          announce.textContent=`${itemText} marked ${cb.checked?'completed':'not completed'}.`;
+          if(cb.checked)showToast('Concept completed');
+        };
+        label.append(cb,num,txt);
+        grid.append(label);
+        itemEntries.push({key,label,cb,text:itemText.toLowerCase(),secTitle:sec.title.toLowerCase()});
+      });
+      details.append(grid);
+      container.append(details);
+      groupEntries.push({details,badge:gBadge,fill:gFill,items:itemEntries});
+    });
+
+    const applyFilter=()=>{
+      const terms=searchBox.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      let shown=0;
+      for(const g of groupEntries){
+        let gShown=0;
+        for(const it of g.items){
+          const isDone=checklistDone[it.key]===true;
+          const matchesStatus=statusFilter==='all'||(statusFilter==='done'&&isDone)||(statusFilter==='todo'&&!isDone);
+          const matchesSearch=!terms.length||terms.every(t=>it.text.includes(t)||it.secTitle.includes(t));
+          const vis=matchesStatus&&matchesSearch;
+          it.label.hidden=!vis;
+          if(vis){gShown++;shown++;}
+        }
+        g.details.hidden=gShown===0;
+        if(terms.length&&gShown>0)g.details.open=true;
+      }
+      visibleCount.textContent=`Showing ${shown} concepts`;
+      empty.hidden=shown>0;
+    };
+
+    searchBox.addEventListener('input',applyFilter);
+    expandAllBtn.onclick=()=>groupEntries.forEach(g=>{if(!g.details.hidden)g.details.open=true;});
+    collapseAllBtn.onclick=()=>groupEntries.forEach(g=>{if(!g.details.hidden)g.details.open=false;});
+    resetBtn.onclick=()=>{
+      const {done}=checklistTotals();
+      if(!done)return;
+      if(!confirm(`Reset all ${done} checked concepts in your checklist?`))return;
+      checklistDone={};
+      save('recall.checklist.v1',checklistDone);
+      for(const g of groupEntries)for(const it of g.items){it.cb.checked=false;it.label.classList.remove('is-done');}
+      syncSummary();
+      applyFilter();
+      showToast('Checklist reset');
+    };
+
+    syncSummary();
+    applyFilter();
+  }
+  function render(){const params=new URL(location.href).searchParams;let view=params.get('page');if(!view)view=document.body.dataset.page||(document.body.dataset.phase?'roadmap':'overview');if(view!=='phase'&&!navItems.some(([k])=>k===view))view='overview';updateNav(view==='phase'?'roadmap':view);const sectionTitle=view==='phase'?'Roadmap Phase':navItems.find(([k])=>k===view)[1];topbarSection.innerHTML=`<span>Recall</span><small>/</small><span>${esc(sectionTitle)}</span>`;main.replaceChildren();main.classList.remove('resources-table-page','checklist-page','is-entering');void main.offsetWidth;main.classList.add('is-entering');document.title=sectionTitle+' | Recall';
+    if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='checklist')checklistPage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
   }
   document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const dest=new URL(a.href);if(dest.origin===home.origin&&dest.pathname===home.pathname&&dest.searchParams.has('page')){e.preventDefault();const go=()=>{history.pushState({},'',dest);closeDrawer();results.hidden=true;render();if(!dest.searchParams.has('topic')&&!dest.searchParams.has('project'))window.scrollTo(0,0);main.focus({preventScroll:true});};if(document.startViewTransition&&!reducedMotion())document.startViewTransition(go);else go();}});
   window.addEventListener('popstate',render);
-  window.addEventListener('storage',e=>{if(e.key===notebookKey){notebookEntries=load(notebookKey,{});if(!Object.keys(notebookTypes).includes(new URL(location.href).searchParams.get('page')))render();return;}if(e.key===null||['recall.reviewed.v1','recall.bookmarks.v1','recall.projects.v1'].includes(e.key)){reviewed=load('recall.reviewed.v1',{});bookmarks=load('recall.bookmarks.v1',{});projects=load('recall.projects.v1',{});if(e.key===null){notebookEntries=load(notebookKey,{});notebookDrafts=load(draftKey,{});}render();}});
+  window.addEventListener('storage',e=>{if(e.key===notebookKey){notebookEntries=load(notebookKey,{});if(!Object.keys(notebookTypes).includes(new URL(location.href).searchParams.get('page')))render();return;}if(e.key===null||['recall.reviewed.v1','recall.bookmarks.v1','recall.projects.v1','recall.checklist.v1'].includes(e.key)){reviewed=load('recall.reviewed.v1',{});bookmarks=load('recall.bookmarks.v1',{});projects=load('recall.projects.v1',{});checklistDone=load('recall.checklist.v1',{});if(e.key===null){notebookEntries=load(notebookKey,{});notebookDrafts=load(draftKey,{});}syncBadges(false);render();}});
   render();
 })();
