@@ -28,6 +28,7 @@
     interviews:'M4 5h16v12H9l-5 4V5m4 4h8m-8 4h5',
     ux:'M3 3h8v8H3V3m10 0h8v5h-8V3m0 7h8v11h-8V10M3 13h8v8H3v-8',
     miscellaneous:'M8 4h8m-7-2h6v4H9V2M6 4H4v18h16V4h-2M8 11h8m-8 5h6',
+    jobs:'M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M3 7h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z',
     menu:'M3 6h18M3 12h18M3 18h18', arrow:'M4 12h16m-6-6 6 6-6 6',chevron:'m9 5 7 7-7 7',
     panel:'M15 18l-6-6 6-6'
   };
@@ -197,7 +198,7 @@
   brandRow.append(brand,collapseBtn);
   const nav=el('nav','product-nav');nav.setAttribute('aria-label','Main navigation');
   nav.append(el('p','nav-group-label','LEARNING'));
-  const navItems=[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['bookmarks','Bookmarks'],['projects','Projects'],['checklist','Checklist'],...Object.entries(notebookTypes).map(([key,config])=>[key,config.title])];
+  const navItems=[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['bookmarks','Bookmarks'],['projects','Projects'],['checklist','Checklist'],['jobs','Job Websites'],...Object.entries(notebookTypes).map(([key,config])=>[key,config.title])];
   const checklistSections = () => Array.isArray(window.RECALL_CHECKLIST) ? window.RECALL_CHECKLIST : [];
   const checklistKey = (secId, item) => `${secId}::${item}`;
   const checklistTotals = () => {
@@ -813,8 +814,85 @@
     syncSummary();
     applyFilter();
   }
-  function render(){const params=new URL(location.href).searchParams;let view=params.get('page');if(!view)view=document.body.dataset.page||(document.body.dataset.phase?'roadmap':'overview');if(view!=='phase'&&!navItems.some(([k])=>k===view))view='overview';updateNav(view==='phase'?'roadmap':view);const sectionTitle=view==='phase'?'Roadmap Phase':navItems.find(([k])=>k===view)[1];topbarSection.innerHTML=`<span>Recall</span><small>/</small><span>${esc(sectionTitle)}</span>`;main.replaceChildren();main.classList.remove('resources-table-page','checklist-page','is-entering');void main.offsetWidth;main.classList.add('is-entering');document.title=sectionTitle+' | Recall';
-    if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='checklist')checklistPage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
+  const defaultJobWebsites=[
+    {id:'remotejobsrightnow',name:'Remote Jobs Right Now',url:'https://remotejobsrightnow.com/',tag:'Remote Jobs',description:'Curated remote tech and engineering job listings.'},
+    {id:'skillmeet',name:'SkillMeet',url:'https://skillmeet.ai/?tab=jobs',tag:'AI / Tech Jobs',description:'Live tech & AI/ML job openings matched with interview prep.'}
+  ];
+  const loadJobSites=()=>{
+    try{
+      const saved=JSON.parse(localStorage.getItem('recall.job-websites.v1'));
+      if(Array.isArray(saved)&&saved.length)return saved;
+    }catch{}
+    return [...defaultJobWebsites];
+  };
+  let jobSites=loadJobSites();
+  function jobsPage(){
+    main.classList.add('jobs-page');
+    const head=el('div','page-head');
+    head.innerHTML='<div><h1>Job Websites</h1><p>Quick access to your curated AI/ML &amp; remote job boards.</p></div>';
+    main.append(head);
+
+    const form=el('form','job-add-form');
+    form.innerHTML='<input type="text" name="name" placeholder="Website name (e.g. Wellfound)" required aria-label="Website name"><input type="url" name="url" placeholder="https://..." required aria-label="Website URL"><input type="text" name="tag" placeholder="Tag (e.g. Remote, AI/ML)" aria-label="Category tag"><button type="submit" class="primary-button">Add Website</button>';
+    main.append(form);
+
+    const grid=el('div','jobs-grid');
+    main.append(grid);
+
+    const saveJobs=()=>{
+      try{localStorage.setItem('recall.job-websites.v1',JSON.stringify(jobSites));}catch{}
+    };
+    const renderJobs=()=>{
+      grid.replaceChildren();
+      if(!jobSites.length){
+        grid.append(el('p','empty-state','No job websites saved yet. Add one above.'));
+        return;
+      }
+      for(const site of jobSites){
+        const card=el('article','job-site-card');
+        let host='';
+        try{host=new URL(site.url).hostname.replace(/^www\./,'');}catch{host=site.url;}
+        const top=el('div','job-site-top');
+        const tag=el('span','job-site-tag',site.tag||'Job Board');
+        top.append(tag);
+        const title=el('h3','',site.name);
+        const domain=el('p','job-site-domain',host);
+        const desc=el('p','job-site-desc',site.description||'Saved job website');
+        const actions=el('div','job-site-actions');
+        const openLink=el('a','primary-button','Open site ↗');
+        openLink.href=site.url;
+        openLink.target='_blank';
+        openLink.rel='noopener noreferrer';
+        const delBtn=el('button','outline-button job-del-btn','Remove');
+        delBtn.type='button';
+        delBtn.onclick=()=>{
+          jobSites=jobSites.filter(s=>s.id!==site.id);
+          saveJobs();
+          renderJobs();
+          showToast('Website removed');
+        };
+        actions.append(openLink,delBtn);
+        card.append(top,title,domain,desc,actions);
+        grid.append(card);
+      }
+    };
+    form.onsubmit=e=>{
+      e.preventDefault();
+      const fd=new FormData(form);
+      const name=String(fd.get('name')||'').trim();
+      const rawUrl=String(fd.get('url')||'').trim();
+      const tag=String(fd.get('tag')||'').trim()||'Job Board';
+      if(!name||!rawUrl)return;
+      jobSites.push({id:'job-'+Date.now(),name,url:rawUrl,tag,description:'Saved job board'});
+      saveJobs();
+      form.reset();
+      renderJobs();
+      showToast('Job website added');
+    };
+    renderJobs();
+  }
+  function render(){const params=new URL(location.href).searchParams;let view=params.get('page');if(!view)view=document.body.dataset.page||(document.body.dataset.phase?'roadmap':'overview');if(view!=='phase'&&!navItems.some(([k])=>k===view))view='overview';updateNav(view==='phase'?'roadmap':view);const sectionTitle=view==='phase'?'Roadmap Phase':navItems.find(([k])=>k===view)[1];topbarSection.innerHTML=`<span>Recall</span><small>/</small><span>${esc(sectionTitle)}</span>`;main.replaceChildren();main.classList.remove('resources-table-page','checklist-page','jobs-page','is-entering');void main.offsetWidth;main.classList.add('is-entering');document.title=sectionTitle+' | Recall';
+    if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='checklist')checklistPage();else if(view==='jobs')jobsPage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
   }
   document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const dest=new URL(a.href);if(dest.origin===home.origin&&dest.pathname===home.pathname&&dest.searchParams.has('page')){e.preventDefault();const go=()=>{history.pushState({},'',dest);closeDrawer();results.hidden=true;render();if(!dest.searchParams.has('topic')&&!dest.searchParams.has('project'))window.scrollTo(0,0);main.focus({preventScroll:true});};if(document.startViewTransition&&!reducedMotion())document.startViewTransition(go);else go();}});
   window.addEventListener('popstate',render);

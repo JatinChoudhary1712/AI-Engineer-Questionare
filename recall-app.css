@@ -1953,3 +1953,88 @@ details[open] > summary > .chevron svg { transform: rotate(90deg); }
 ::view-transition-new(root) {
   z-index: 9999;
 }
+
+/* ==================== JOB WEBSITES MODULE ==================== */
+.job-add-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+}
+.job-add-form input {
+  flex: 1 1 180px;
+  min-width: 0;
+  height: 36px;
+  padding: 6px 12px;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-sm);
+  background: var(--background-subtle);
+  color: var(--foreground);
+  font-size: 13.5px;
+}
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 14px;
+}
+.job-site-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+}
+.job-site-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.job-site-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+.job-site-card h3 {
+  margin: 4px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+.job-site-domain {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--muted-foreground);
+  font-family: var(--ui-mono);
+}
+.job-site-desc {
+  margin: 4px 0 8px;
+  font-size: 13.5px;
+  color: var(--muted-foreground);
+  flex: 1;
+}
+.job-site-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+.job-site-actions a.primary-button {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.job-del-btn {
+  margin-left: auto;
+  color: var(--destructive);
+}
