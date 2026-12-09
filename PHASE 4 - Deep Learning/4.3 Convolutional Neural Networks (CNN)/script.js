@@ -79,6 +79,18 @@ const topics = [
     "title": "Applications: image classification, object detection",
     "questions": [
       [
+        "What are the major applications of CNNs?",
+        "<p><strong>1. Major applications</strong></p>" + [
+          ["app-image-classification.jpg", "Image Classification", "Puri image ko ek category mein classify karna.", "Cat vs Dog, handwritten digit recognition."],
+          ["app-object-detection.jpg", "Object Detection", "Image mein kaunsa object hai aur kahan hai, dono identify karna.", "Self-driving cars, CCTV surveillance."],
+          ["app-image-segmentation.jpg", "Image Segmentation", "Image ke har pixel ko ek particular category assign karna.", "Road segmentation, tumour segmentation."],
+          ["app-facial-recognition.jpg", "Facial Recognition", "Face ke unique features extract karke identity match karna.", "Face unlock, biometric attendance."],
+          ["app-medical-imaging.jpg", "Medical Image Analysis", "Medical images mein abnormalities detect karna.", "Cancer detection, pneumonia screening, dental X-ray analysis."],
+          ["app-ocr.jpg", "Optical Character Recognition (OCR)", "Images aur scanned documents se characters recognize karna.", "Aadhaar extraction, handwritten forms, scanned PDFs."],
+          ["app-image-enhancement.jpg", "Image Enhancement", "Image ki quality aur resolution improve karna.", "Super-resolution, noise removal, deblurring."]
+        ].map(([src, title, desc, example], idx, arr) => `<div style="display:flex;align-items:center;gap:16px;padding:14px 0;${idx < arr.length - 1 ? "border-bottom:1px solid rgba(128,128,128,0.2);" : ""}"><img src="${src}" alt="${title}" style="width:120px;height:86px;object-fit:cover;border-radius:10px;flex-shrink:0;"><div><p style="margin:0 0 4px;"><strong>${title}</strong></p><p style="margin:0 0 4px;">${desc}</p><p style="margin:0;"><em>Example:</em> ${example}</p></div></div>`).join("")
+      ],
+      [
         "What are image classification and object detection, and how do their outputs differ?",
         "<p>Image classification labels an image; object detection identifies individual objects and their locations.</p><ul><li><strong>Classification:</strong> Usually returns image-level labels or scores without object locations.</li><li><strong>Detection:</strong> Returns a class, location such as a bounding box, and confidence for each detected object.</li><li><strong>Use:</strong> Detection supports locating and counting instances; classification alone usually does not.</li></ul><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Task</th><th scope=\"col\">Typical output</th><th scope=\"col\">Example</th></tr></thead><tbody><tr><th scope=\"row\">Classification</th><td>Image-level class scores or labels</td><td>This image contains a dog</td></tr><tr><th scope=\"row\">Detection</th><td>One class, location, and confidence per detected object</td><td>Two dogs with two bounding boxes</td></tr></tbody></table></div><p><strong>Remember:</strong> Classification says what is present; detection also says where.</p>"
       ],
