@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-labelledby="seq2seq-dec-title">
+  <title id="seq2seq-dec-title">Seq2Seq Encoder-Decoder Inference Flow</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9333ea"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="600" height="340" rx="10" fill="#ffffff"/>
+
+  <!-- Input tokens -->
+  <g fill="#f1f5f9" stroke="#64748b" stroke-width="1.6">
+    <rect x="30" y="18" width="146" height="36" rx="8"/>
+    <rect x="227" y="18" width="146" height="36" rx="8"/>
+    <rect x="424" y="18" width="146" height="36" rx="8"/>
+  </g>
+  <g font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">
+    <text x="103" y="41">You</text>
+    <text x="300" y="41">are</text>
+    <text x="497" y="41">beautiful</text>
+  </g>
+
+  <!-- Arrows from inputs to Encoder -->
+  <g stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)">
+    <line x1="103" y1="54" x2="103" y2="74"/>
+    <line x1="300" y1="54" x2="300" y2="74"/>
+    <line x1="497" y1="54" x2="497" y2="74"/>
+  </g>
+
+  <!-- Encoder box -->
+  <rect x="30" y="78" width="540" height="42" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="300" y="104" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">Encoder</text>
+
+  <!-- Arrow Encoder to Context Vector -->
+  <line x1="300" y1="120" x2="300" y2="142" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Context Vector -->
+  <rect x="190" y="146" width="220" height="38" rx="10" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.8"/>
+  <text x="300" y="170" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#6b21a8">Context Vector</text>
+
+  <!-- Context Vector to Decoder 1 -->
+  <polyline points="300,184 300,204 103,204 103,234" fill="none" stroke="#9333ea" stroke-width="1.8" marker-end="url(#arrow-purple)"/>
+
+  <!-- Decoder input tokens -->
+  <g font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">
+    <text x="103" y="226">&lt;sos&gt;</text>
+    <text x="300" y="226">Ты</text>
+    <text x="497" y="226">прекрасна</text>
+  </g>
+
+  <!-- Decoder cells -->
+  <g fill="#dcfce7" stroke="#16a34a" stroke-width="1.8">
+    <rect x="30" y="238" width="146" height="42" rx="10"/>
+    <rect x="227" y="238" width="146" height="42" rx="10"/>
+    <rect x="424" y="238" width="146" height="42" rx="10"/>
+  </g>
+  <g font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#14532d" text-anchor="middle">
+    <text x="103" y="264">Decoder 1</text>
+    <text x="300" y="264">Decoder 2</text>
+    <text x="497" y="264">Decoder 3</text>
+  </g>
+
+  <!-- Horizontal arrows between decoders -->
+  <line x1="176" y1="259" x2="223" y2="259" stroke="#16a34a" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <line x1="373" y1="259" x2="420" y2="259" stroke="#16a34a" stroke-width="2" marker-end="url(#arrow-green)"/>
+
+  <!-- Output arrows & tokens -->
+  <g stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)">
+    <line x1="103" y1="280" x2="103" y2="304"/>
+    <line x1="300" y1="280" x2="300" y2="304"/>
+    <line x1="497" y1="280" x2="497" y2="304"/>
+  </g>
+  <g font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="103" y="324">Ты</text>
+    <text x="300" y="324">прекрасна</text>
+    <text x="497" y="324">&lt;eos&gt;</text>
+  </g>
+</svg>
