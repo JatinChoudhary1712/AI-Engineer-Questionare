@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-labelledby="gru-title">
+  <title id="gru-title">GRU Cell Architecture</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="640" height="340" rx="12" fill="#ffffff"/>
+
+  <text x="320" y="34" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#0f172a">GRU Cell</text>
+
+  <!-- Outer dashed GRU cell container -->
+  <rect x="85" y="54" width="470" height="230" rx="22" fill="#f8fafc" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5"/>
+
+  <!-- Labels for h_{t-1}, h_t, x_t -->
+  <text x="38" y="88" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" font-style="italic" fill="#0f172a">h<tspan dy="4" font-size="11">t−1</tspan></text>
+  <text x="602" y="88" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" font-style="italic" fill="#0f172a">h<tspan dy="4" font-size="11">t</tspan></text>
+  <text x="275" y="324" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" font-style="italic" fill="#0f172a">x<tspan dy="4" font-size="11">t</tspan></text>
+
+  <!-- Top memory flow line -->
+  <line x1="60" y1="84" x2="480" y2="84" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="516" y1="84" x2="582" y2="84" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="355" y="75" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#334155">Memory flow</text>
+
+  <!-- Branch from h_{t-1} down to Reset Gate & Candidate -->
+  <polyline points="118,84 118,215 150,215" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Branch from Memory flow down to Update Gate -->
+  <polyline points="295,84 295,120 355,120" fill="none" stroke="#475569" stroke-width="2"/>
+  <rect x="305" y="106" width="138" height="32" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="374" y="127" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#92400e">Update Gate (σ)</text>
+
+  <!-- Update Gate to + node -->
+  <polyline points="443,122 498,122 498,104" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- x_t input up into Reset Gate, Update Gate, Candidate -->
+  <line x1="255" y1="306" x2="255" y2="245" stroke="#475569" stroke-width="2"/>
+  <polyline points="255,260 415,260 415,245" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <polyline points="255,215 280,215 280,160 374,160 374,140" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Reset Gate box -->
+  <rect x="152" y="186" width="124" height="58" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="214" y="211" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a">Reset Gate</text>
+  <text x="214" y="231" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e3a8a">σ</text>
+
+  <!-- Reset Gate to Candidate -->
+  <line x1="276" y1="215" x2="352" y2="215" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Candidate tanh box -->
+  <rect x="354" y="186" width="124" height="58" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="416" y="211" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#14532d">Candidate</text>
+  <text x="416" y="231" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#14532d">tanh</text>
+
+  <!-- Candidate to + node -->
+  <polyline points="416,186 416,162 498,162 498,104" fill="none" stroke="#475569" stroke-width="2"/>
+
+  <!-- Plus (+) combine node -->
+  <circle cx="498" cy="84" r="18" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="498" y="90" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="700" fill="#92400e">+</text>
+</svg>
