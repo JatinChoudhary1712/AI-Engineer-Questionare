@@ -4,7 +4,7 @@ const topics = [
     "questions": [
       [
         "What is a Bag of Words representation?",
-        "<p>Bag of Words represents text using counts or presence of vocabulary items.</p><ul><li><strong>Vocabulary:</strong> Assign one feature position to each known term.</li><li><strong>Values:</strong> Store how often a term appears, or whether it appears.</li><li><strong>Limitation:</strong> Ordinary unigram BoW does not preserve word order.</li></ul><p class=\"example\"><strong>Example:</strong> With vocabulary [cat, dog], the document cat cat dog has count vector [2, 1].</p><p><strong>Remember:</strong> BoW counts what appears, not the sequence it appears in.</p>"
+        "<p><strong>Bag of Words (BoW)</strong> NLP ki ek text representation technique hai jo text ko numerical vectors mein convert karti hai, based on the occurrence or frequency of words.</p><figure><img src=\"bag-of-words.png\" alt=\"Bag of Words representation example converting D1 ('I love AI'), D2 ('I love Python'), D3 ('AI is AI') into a 3x5 document-term frequency matrix.\" loading=\"lazy\" style=\"display:block;max-width:520px;width:100%;height:auto;border-radius:8px;margin:12px 0;\"></figure><ul><li><strong>Vocabulary:</strong> Assign one feature position to each known term.</li><li><strong>Values:</strong> Store how often a term appears, or whether it appears.</li><li><strong>Limitation:</strong> Ordinary unigram BoW does not preserve word order.</li></ul><p><strong>Remember:</strong> BoW counts what appears, not the sequence it appears in.</p>"
       ],
       [
         "Can Bag of Words distinguish sentences with the same words in different orders?",
