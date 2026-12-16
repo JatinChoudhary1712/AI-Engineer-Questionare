@@ -38,7 +38,8 @@
       check: '<path d="m5 12 4 4L19 6"/>',
       arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
       sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>',
-      moon: '<path d="M20.5 13.1A8.5 8.5 0 0 1 10.9 3.5 8.5 8.5 0 1 0 20.5 13.1Z"/>'
+      moon: '<path d="M20.5 13.1A8.5 8.5 0 0 1 10.9 3.5 8.5 8.5 0 1 0 20.5 13.1Z"/>',
+      eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/>'
     };
     const element = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     for (const [key, value] of Object.entries({width: 19, height: 19, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.7, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true', focusable: 'false'})) element.setAttribute(key, value);
@@ -135,14 +136,17 @@
   if (window.RecallTheme) {
     const themeToggle = create('button', 'theme-toggle');
     themeToggle.type = 'button';
-    themeToggle.setAttribute('aria-label', 'Dark theme');
+    const nextTheme = (cur) => cur === 'light' ? 'dark' : cur === 'dark' ? 'eye' : 'light';
     const refreshTheme = () => {
-      const dark = window.RecallTheme.current === 'dark';
-      themeToggle.setAttribute('aria-pressed', String(dark));
-      themeToggle.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
-      themeToggle.replaceChildren(icon(dark ? 'sun' : 'moon'));
+      const cur = window.RecallTheme.current || 'light';
+      const next = nextTheme(cur);
+      const label = next === 'dark' ? 'Switch to dark theme' : next === 'eye' ? 'Switch to eye-protection theme' : 'Switch to light theme';
+      themeToggle.setAttribute('aria-label', label);
+      themeToggle.setAttribute('aria-pressed', String(cur !== 'light'));
+      themeToggle.title = label;
+      themeToggle.replaceChildren(icon(next === 'dark' ? 'moon' : next === 'eye' ? 'eye' : 'sun'));
     };
-    themeToggle.addEventListener('click', () => window.RecallTheme.set(window.RecallTheme.current === 'dark' ? 'light' : 'dark'));
+    themeToggle.addEventListener('click', () => window.RecallTheme.set(nextTheme(window.RecallTheme.current), themeToggle));
     window.addEventListener('recall:theme', refreshTheme);
     refreshTheme();
     headerActions.append(themeToggle);

@@ -44,18 +44,18 @@
   } catch { /* Keep learning available when storage is unavailable. */ }
   const key = 'recall.theme.v1';
   const preference = window.matchMedia('(prefers-color-scheme: dark)');
-  const valid = value => value === 'dark' || value === 'light' || value === 'system';
+  const valid = value => value === 'dark' || value === 'light' || value === 'eye' || value === 'system';
   let selected = 'system';
   try {
     const stored = localStorage.getItem(key);
     if (valid(stored)) selected = stored;
   } catch { /* Use device preference when storage is unavailable. */ }
-  const resolve = value => (value === 'dark' || value === 'light') ? value : (preference.matches ? 'dark' : 'light');
+  const resolve = value => (value === 'dark' || value === 'light' || value === 'eye') ? value : (preference.matches ? 'dark' : 'light');
   const apply = () => {
     const resolved = resolve(selected);
     document.documentElement.dataset.theme = resolved;
     document.documentElement.dataset.themeMode = selected;
-    document.documentElement.style.colorScheme = resolved;
+    document.documentElement.style.colorScheme = resolved === 'dark' ? 'dark' : 'light';
     window.dispatchEvent(new Event('recall:theme'));
   };
   window.RecallTheme = {

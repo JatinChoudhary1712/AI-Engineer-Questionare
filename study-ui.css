@@ -79,6 +79,41 @@
     --ui-shadow-md: 0 6px 16px -2px rgb(0 0 0 / 0.5);
     --ui-shadow-lg: 0 18px 40px -8px rgb(0 0 0 / 0.7);
   }
+
+  :root[data-theme=eye],:root[data-theme="eye"] {
+    color-scheme: light;
+    --ui-bg: #efe6d0;
+    --ui-surface: #f8f2e4;
+    --ui-ink: #2c251d;
+    --ui-muted: #6b5d4d;
+    --ui-line: #dcd0b4;
+    --ui-control: #8b7b66;
+    --ui-accent: #8c5a2b;
+    --ui-accent-soft: rgba(140, 90, 43, 0.12);
+    --ui-success: #2e6f40;
+    --ui-success-soft: #e3ecd8;
+    --ui-active: rgba(140, 90, 43, 0.12);
+    --ui-hover: #e5d8bc;
+    --ui-primary-bg: #8c5a2b;
+    --ui-primary-hover: #734820;
+    --ui-primary-ink: #fffaf0;
+    --ui-answer: #3b3228;
+    --ui-code-bg: #e7dbc0;
+    --ui-code-ink: #2c251d;
+    --ui-example-bg: #f6e7c1;
+    --ui-example-line: #dfc27d;
+    --ui-open-line: #8c5a2b;
+    --ui-hover-line: #c8b996;
+    --ui-formula-line: #8c5a2b;
+    --ui-success-line: #b4cca0;
+    --ui-number-line: #d4c39e;
+    --ui-row-hover: #f3ead4;
+    --ui-backdrop: #2c251d80;
+    --ui-shadow-sm: 0 1px 2px 0 rgb(44 37 29 / 0.05);
+    --ui-shadow: 0 1px 3px 0 rgb(44 37 29 / 0.07), 0 1px 2px -1px rgb(44 37 29 / 0.05);
+    --ui-shadow-md: 0 4px 12px -2px rgb(44 37 29 / 0.09);
+    --ui-shadow-lg: 0 16px 38px -8px rgb(44 37 29 / 0.14);
+  }
 }
 
 * { box-sizing: border-box; }

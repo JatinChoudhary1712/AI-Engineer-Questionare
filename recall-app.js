@@ -24,6 +24,7 @@
     chart:'M3 22v-7h4v7M10 22V8h4v14M17 22V2h4v20',
     sun:'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
     moon:'M21 13a9 9 0 0 1-10-10 9 9 0 1 0 10 10',
+    eye:'M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z',
     resources:'M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2',
     interviews:'M4 5h16v12H9l-5 4V5m4 4h8m-8 4h5',
     ux:'M3 3h8v8H3V3m10 0h8v5h-8V3m0 7h8v11h-8V10M3 13h8v8H3v-8',
@@ -225,7 +226,7 @@
     const cEl=nav.querySelector('[data-badge-for="checklist"]');
     if(cEl){const {done,total}=checklistTotals();cEl.textContent=`${done}/${total}`;cEl.hidden=!total;if(animate&&done>0)popElement(cEl);}
   };
-  const theme=el('div','theme-control');theme.innerHTML=icon('sun')+'<label class="sr-only" for="product-theme">Color theme</label><select id="product-theme"><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select>';
+  const theme=el('div','theme-control');theme.innerHTML=icon('sun')+'<label class="sr-only" for="product-theme">Color theme</label><select id="product-theme"><option value="light">Light</option><option value="dark">Dark</option><option value="eye">Eye Protection</option><option value="system">System</option></select>';
   const themeSelect=theme.querySelector('select');themeSelect.value=window.RecallTheme?.mode||'system';
   themeSelect.addEventListener('change',()=>window.RecallTheme?.set(themeSelect.value, themeSelect));
   window.addEventListener('recall:theme',()=>{themeSelect.value=window.RecallTheme?.mode||'system';});
@@ -237,8 +238,15 @@
   const searchInput=global.querySelector('input');
   const avatar=el('span','user-avatar','J');avatar.setAttribute('aria-label','Jatin');
   const themeShortcut=el('button','topbar-theme');themeShortcut.type='button';
-  const syncThemeShortcut=()=>{const dark=window.RecallTheme?.current==='dark';const label=dark?'Switch to light theme':'Switch to dark theme';themeShortcut.innerHTML=icon(dark?'sun':'moon');themeShortcut.setAttribute('aria-label',label);themeShortcut.title=label;};
-  themeShortcut.addEventListener('click',()=>window.RecallTheme?.set(window.RecallTheme.current==='dark'?'light':'dark', themeShortcut));
+  const nextTheme=(cur)=>cur==='light'?'dark':cur==='dark'?'eye':'light';
+  const syncThemeShortcut=()=>{
+    const cur=window.RecallTheme?.current||'light';
+    const next=nextTheme(cur);
+    const label=next==='dark'?'Switch to dark theme':next==='eye'?'Switch to eye-protection theme':'Switch to light theme';
+    const iconName=next==='dark'?'moon':next==='eye'?'eye':'sun';
+    themeShortcut.innerHTML=icon(iconName);themeShortcut.setAttribute('aria-label',label);themeShortcut.title=label;
+  };
+  themeShortcut.addEventListener('click',()=>window.RecallTheme?.set(nextTheme(window.RecallTheme.current), themeShortcut));
   window.addEventListener('recall:theme',syncThemeShortcut);syncThemeShortcut();
   header.append(menu,topbarSection,global,themeShortcut,avatar);
   const scrim=el('button','drawer-scrim');scrim.setAttribute('aria-label','Close navigation');
