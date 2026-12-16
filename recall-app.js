@@ -30,6 +30,8 @@
     ux:'M3 3h8v8H3V3m10 0h8v5h-8V3m0 7h8v11h-8V10M3 13h8v8H3v-8',
     miscellaneous:'M8 4h8m-7-2h6v4H9V2M6 4H4v18h16V4h-2M8 11h8m-8 5h6',
     jobs:'M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M3 7h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z',
+    inference:'M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
+    'inference-map':'M13 2 3 14h9l-1 8 10-12h-9l1-8z',
     menu:'M3 6h18M3 12h18M3 18h18', arrow:'M4 12h16m-6-6 6 6-6 6',chevron:'m9 5 7 7-7 7',
     panel:'M15 18l-6-6 6-6'
   };
@@ -38,7 +40,7 @@
   const questionURL = q => new URL(sheets.find(s=>s.id===q.chapterId).href+'?view=reading#'+q.id,root).href;
   const sheetURL = s => new URL(s.href+'?view=reading',root).href;
   const load = (key,fallback) => {try {const value=JSON.parse(localStorage.getItem(key));return value&&typeof value==='object'&&!Array.isArray(value)?value:fallback;} catch{return fallback;}};
-  let reviewed=load('recall.reviewed.v1',{}), bookmarks=load('recall.bookmarks.v1',{}), projects=load('recall.projects.v1',{}), checklistDone=load('recall.checklist.v1',{});
+  let reviewed=load('recall.reviewed.v1',{}), bookmarks=load('recall.bookmarks.v1',{}), projects=load('recall.projects.v1',{}), checklistDone=load('recall.checklist.v1',{}), inferenceDone=load('recall.inference.v1',{});
   const notebookKey='recall.notebooks.v1',draftKey='recall.notebook-drafts.v1';
   let notebookEntries=load(notebookKey,{}), notebookDrafts=load(draftKey,{});
   const notebookTypes={
@@ -199,7 +201,35 @@
   brandRow.append(brand,collapseBtn);
   const nav=el('nav','product-nav');nav.setAttribute('aria-label','Main navigation');
   nav.append(el('p','nav-group-label','LEARNING'));
-  const navItems=[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['bookmarks','Bookmarks'],['projects','Projects'],['checklist','Checklist'],['jobs','Job Websites'],...Object.entries(notebookTypes).map(([key,config])=>[key,config.title])];
+  const navItems=[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['bookmarks','Bookmarks'],['projects','Projects'],['inference','Inference Engine'],['inference-map','LLM Inference P&S'],['checklist','Checklist'],['jobs','Job Websites'],...Object.entries(notebookTypes).map(([key,config])=>[key,config.title])];
+  const inferenceWeeks=[
+    {id:'w1',title:'Week 1 — From Matmul to Text',summary:'Build the core Qwen3 transformer forward pass and text generation loop using raw array operations.',items:[
+      'Implement Attention & Grouped-Query Attention (GQA) from raw array ops',
+      'Implement RoPE (Rotary Position Embedding), RMSNorm, and SwiGLU MLP layers',
+      'Load Qwen3 model weights and tokenizer without high-level abstractions',
+      'Build token decoding and sampling loop to generate text'
+    ]},
+    {id:'w2',title:'Week 2 — A Faster Single Request',summary:'Profile bottlenecks and speed up single-request prefill and decode.',items:[
+      'Profile single-request prefill vs. decode latency',
+      'Implement KV Cache to avoid recomputing past key/value tensors',
+      'Add packed 4-bit weight quantization for memory-bandwidth speedup',
+      'Optimize decode matvec kernels and tiled prefill attention'
+    ]},
+    {id:'w3',title:'Week 3 — Build a Mini vLLM',summary:'Add production LLM serving features for concurrent multi-request throughput.',items:[
+      'Implement Continuous Batching across concurrent requests',
+      'Add Chunked Prefill to balance TTFT and inter-token latency',
+      'Build Paged KV Cache to eliminate memory fragmentation',
+      'Implement Paged FlashAttention kernel'
+    ]},
+    {id:'w4',title:'Week 4 — Local Coding Agent',summary:'Reuse your inference engine to power a local tool-using coding agent.',items:[
+      'Connect the inference engine to a local coding agent loop',
+      'Implement tool-calling and execution handling',
+      'Add conversation history compaction and context management',
+      'Run agent evaluation benchmarks'
+    ]}
+  ];
+  const inferenceKey=(wId,item)=>`${wId}::${item}`;
+  const inferenceTotals=()=>{let total=0,done=0;for(const w of inferenceWeeks){total+=w.items.length;for(const it of w.items)if(inferenceDone[inferenceKey(w.id,it)]===true)done++;}return{total,done};};
   const checklistSections = () => Array.isArray(window.RECALL_CHECKLIST) ? window.RECALL_CHECKLIST : [];
   const checklistKey = (secId, item) => `${secId}::${item}`;
   const checklistTotals = () => {
@@ -217,6 +247,7 @@
     a.innerHTML=icon(key==='questions'?'search':key==='checklist'?'check':key)+`<span>${title}</span>`;
     if(key==='bookmarks'){const b=el('span','nav-badge',String(Object.keys(bookmarks).filter(k=>bookmarks[k]).length));b.dataset.badgeFor='bookmarks';if(b.textContent==='0')b.hidden=true;a.append(b);}
     if(key==='checklist'){const {done,total}=checklistTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='checklist';if(!total)b.hidden=true;a.append(b);}
+    if(key==='inference'){const {done,total}=inferenceTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='inference';if(!total)b.hidden=true;a.append(b);}
     nav.append(a);
   }
   const syncBadges=(animate=false)=>{
@@ -225,6 +256,8 @@
     if(bEl){bEl.textContent=String(bCount);bEl.hidden=bCount===0;if(animate&&bCount>0)popElement(bEl);}
     const cEl=nav.querySelector('[data-badge-for="checklist"]');
     if(cEl){const {done,total}=checklistTotals();cEl.textContent=`${done}/${total}`;cEl.hidden=!total;if(animate&&done>0)popElement(cEl);}
+    const iEl=nav.querySelector('[data-badge-for="inference"]');
+    if(iEl){const {done,total}=inferenceTotals();iEl.textContent=`${done}/${total}`;iEl.hidden=!total;if(animate&&done>0)popElement(iEl);}
   };
   const theme=el('div','theme-control');theme.innerHTML=icon('sun')+'<label class="sr-only" for="product-theme">Color theme</label><select id="product-theme"><option value="light">Light</option><option value="dark">Dark</option><option value="eye">Eye Protection</option><option value="system">System</option></select>';
   const themeSelect=theme.querySelector('select');themeSelect.value=window.RecallTheme?.mode||'system';
@@ -836,6 +869,152 @@
     return [...defaultJobWebsites];
   };
   let jobSites=loadJobSites();
+  function inferencePage(){
+    main.classList.add('checklist-page');
+    const head=el('div','page-head');
+    head.innerHTML='<div><h1>Build an Inference Engine</h1><p><strong>skyzh/tiny-llm</strong> — Build a tiny vLLM + Qwen3 inference &amp; serving engine from scratch (Apple Silicon / MLX).</p></div>';
+    const actions=el('div','head-actions');
+    const repoLink=el('a','primary-button','GitHub Repo ↗');repoLink.href='https://github.com/skyzh/tiny-llm';repoLink.target='_blank';repoLink.rel='noopener noreferrer';
+    const bookLink=el('a','outline-button','Course Book ↗');bookLink.href='https://skyzh.github.io/tiny-llm/';bookLink.target='_blank';bookLink.rel='noopener noreferrer';
+    const resetBtn=el('button','outline-button checklist-reset-btn','Reset all');resetBtn.type='button';
+    actions.append(repoLink,bookLink,resetBtn);
+    head.append(actions);
+    main.append(head);
+
+    const summaryCard=el('section','checklist-summary');
+    const summaryTop=el('div','checklist-summary-top');
+    const summaryLabel=el('strong','checklist-summary-label','');
+    const summaryPct=el('span','checklist-summary-pct','');
+    summaryTop.append(summaryLabel,summaryPct);
+    const barTrack=el('div','checklist-bar-track');
+    const barFill=el('div','checklist-bar-fill');
+    barTrack.append(barFill);
+    summaryCard.append(summaryTop,barTrack);
+    main.append(summaryCard);
+
+    const container=el('div','checklist-sections');
+    main.append(container);
+
+    const syncSummary=()=>{
+      const {done,total}=inferenceTotals();
+      const pct=total?Math.round((done/total)*100):0;
+      summaryLabel.textContent=`${done} of ${total} milestones completed`;
+      summaryPct.textContent=`${pct}%`;
+      barFill.style.width=`${pct}%`;
+    };
+
+    const groupEntries=[];
+    for(const w of inferenceWeeks){
+      const group=el('details','checklist-group');
+      group.open=true;
+      const sum=el('summary','checklist-group-head');
+      const countBadge=el('span','checklist-group-count','');
+      sum.innerHTML=`<span class="chevron">${icon('chevron')}</span><div><strong>${esc(w.title)}</strong><small style="display:block;color:var(--muted-foreground);font-weight:400;margin-top:2px;">${esc(w.summary)}</small></div>`;
+      sum.append(countBadge);
+      const grid=el('div','checklist-grid');
+      const updateGroupCount=()=>{
+        let d=0;for(const it of w.items)if(inferenceDone[inferenceKey(w.id,it)]===true)d++;
+        countBadge.textContent=`${d}/${w.items.length}`;
+        countBadge.classList.toggle('is-complete',d===w.items.length);
+      };
+      for(const it of w.items){
+        const k=inferenceKey(w.id,it);
+        const label=el('label','checklist-item');
+        const cb=el('input');cb.type='checkbox';cb.checked=inferenceDone[k]===true;
+        label.classList.toggle('is-checked',cb.checked);
+        const span=el('span','',it);
+        cb.onchange=()=>{
+          if(cb.checked)inferenceDone[k]=true;else delete inferenceDone[k];
+          label.classList.toggle('is-checked',cb.checked);
+          save('recall.inference.v1',inferenceDone);
+          updateGroupCount();
+          syncSummary();
+          syncBadges(true);
+        };
+        label.append(cb,span);
+        grid.append(label);
+      }
+      updateGroupCount();
+      group.append(sum,grid);
+      container.append(group);
+      groupEntries.push({group,updateGroupCount});
+    }
+
+    resetBtn.onclick=()=>{
+      if(!Object.keys(inferenceDone).length)return;
+      inferenceDone={};
+      save('recall.inference.v1',inferenceDone);
+      container.querySelectorAll('input[type="checkbox"]').forEach(cb=>{cb.checked=false;cb.closest('.checklist-item')?.classList.remove('is-checked');});
+      groupEntries.forEach(g=>g.updateGroupCount());
+      syncSummary();
+      syncBadges(true);
+      showToast('Inference Engine progress reset');
+    };
+
+    syncSummary();
+  }
+  function inferenceMapPage(){
+    main.classList.add('checklist-page');
+    const head=el('div','page-head');
+    head.innerHTML='<div><h1>LLM Inference Engineering — Problem &amp; Solution</h1><p>Core bottlenecks in LLM serving and the systems optimizations that solve them. Keep Learning, Keep Sharing, and Keep Growing.</p></div>';
+    const actions=el('div','head-actions');
+    const expandAllBtn=el('button','outline-button','Expand all');expandAllBtn.type='button';
+    const collapseAllBtn=el('button','outline-button','Collapse all');collapseAllBtn.type='button';
+    actions.append(expandAllBtn,collapseAllBtn);
+    head.append(actions);
+    main.append(head);
+
+    const pairs=[
+      {problem:'LLMs are slow',solution:'KV Cache',detail:'Avoid recomputing previous tokens.'},
+      {problem:'KV Cache consumes huge memory',solution:'PagedAttention',detail:'Manage KV memory efficiently.'},
+      {problem:'GPU is underutilized',solution:'Continuous Batching',detail:'Dynamically add/remove requests.'},
+      {problem:'Token generation is sequential',solution:'Speculative Decoding',detail:'Generate and verify multiple tokens together.'},
+      {problem:'Attention requires large memory usage and expensive memory movement',solution:'FlashAttention',detail:'Reduce memory usage and memory movement during attention.'},
+      {problem:'KV Cache is still large',solution:'MQA / GQA',detail:'Share K/V across multiple query heads.'},
+      {problem:'Many optimizations need to work together',solution:'vLLM',detail:'Build an efficient inference engine.'},
+      {problem:'Applications repeatedly process the same prefixes',solution:'RadixAttention / Prefix Caching',detail:'Reuse previously computed work.'},
+      {problem:'Models are too large',solution:'Quantization',detail:'Reduce model memory and computation.'},
+      {problem:'Large models are expensive',solution:'Distillation / SLMs / MoE',detail:'Make inference itself cheaper.'}
+    ];
+
+    const controls=el('div','checklist-controls');
+    const filterInput=el('input','checklist-search');
+    filterInput.type='search';
+    filterInput.placeholder='Filter problems or solutions (e.g. KV Cache, FlashAttention, vLLM)...';
+    filterInput.setAttribute('aria-label','Filter LLM inference problems and solutions');
+    const countEl=el('span','checklist-visible-count',`${pairs.length} of ${pairs.length} items`);
+    controls.append(filterInput,countEl);
+    main.append(controls);
+
+    const list=el('div','checklist-sections');
+    main.append(list);
+
+    const renderPairs=()=>{
+      const q=filterInput.value.toLowerCase().trim();
+      const filtered=q?pairs.filter(p=>`${p.problem} ${p.solution} ${p.detail}`.toLowerCase().includes(q)):pairs;
+      list.replaceChildren();
+      countEl.textContent=`${filtered.length} of ${pairs.length} items`;
+      if(!filtered.length){
+        list.append(el('p','empty-state','No matching problem or solution. Try another keyword.'));
+        return;
+      }
+      filtered.forEach((p,idx)=>{
+        const row=el('details','checklist-group');
+        const sum=el('summary','checklist-group-head');
+        sum.innerHTML=`<span class="chevron">${icon('chevron')}</span><span class="job-site-tag">#${String(idx+1).padStart(2,'0')}</span><strong style="flex:1;">Problem: ${esc(p.problem)}</strong><span class="availability available">${esc(p.solution)}</span>`;
+        const body=el('div','');
+        body.style.cssText='padding:12px 16px 14px;border-top:1px solid var(--border);background:var(--background-subtle);';
+        body.innerHTML=`<div style="padding:10px 12px;border-radius:8px;background:var(--success-soft);border:1px solid var(--success-border);"><strong style="color:var(--success);display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:4px;">Solution: ${esc(p.solution)}</strong><span style="font-size:14px;color:var(--foreground);">${esc(p.detail)}</span></div>`;
+        row.append(sum,body);
+        list.append(row);
+      });
+    };
+
+    expandAllBtn.onclick=()=>{list.querySelectorAll('details.checklist-group').forEach(d=>{d.open=true;});};
+    collapseAllBtn.onclick=()=>{list.querySelectorAll('details.checklist-group').forEach(d=>{d.open=false;});};
+    filterInput.addEventListener('input',renderPairs);
+    renderPairs();
+  }
   function jobsPage(){
     main.classList.add('jobs-page');
     const head=el('div','page-head');
@@ -902,7 +1081,7 @@
     renderJobs();
   }
   function render(){const params=new URL(location.href).searchParams;let view=params.get('page');if(!view)view=document.body.dataset.page||(document.body.dataset.phase?'roadmap':'overview');if(view!=='phase'&&!navItems.some(([k])=>k===view))view='overview';updateNav(view==='phase'?'roadmap':view);const sectionTitle=view==='phase'?'Roadmap Phase':navItems.find(([k])=>k===view)[1];topbarSection.innerHTML=`<span>Recall</span><small>/</small><span>${esc(sectionTitle)}</span>`;main.replaceChildren();main.classList.remove('resources-table-page','checklist-page','jobs-page','is-entering');void main.offsetWidth;main.classList.add('is-entering');document.title=sectionTitle+' | Recall';
-    if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='checklist')checklistPage();else if(view==='jobs')jobsPage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
+    if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='inference')inferencePage();else if(view==='inference-map')inferenceMapPage();else if(view==='checklist')checklistPage();else if(view==='jobs')jobsPage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
   }
   document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const dest=new URL(a.href);if(dest.origin===home.origin&&dest.pathname===home.pathname&&dest.searchParams.has('page')){e.preventDefault();const go=()=>{history.pushState({},'',dest);closeDrawer();results.hidden=true;render();if(!dest.searchParams.has('topic')&&!dest.searchParams.has('project'))window.scrollTo(0,0);main.focus({preventScroll:true});};if(document.startViewTransition&&!reducedMotion())document.startViewTransition(go);else go();}});
   window.addEventListener('popstate',render);
