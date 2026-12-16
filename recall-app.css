@@ -982,6 +982,34 @@ details[open] > summary > .chevron svg { transform: rotate(90deg); }
   cursor: pointer;
 }
 .chapter-row-detail > summary > strong { flex: 1; font-size: 14px; font-weight: 600; }
+.chapter-row-detail.chapter-later > summary {
+  background: rgba(239, 68, 68, 0.12);
+  color: #dc2626;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  margin: 4px 0;
+}
+:root[data-theme="dark"] .chapter-row-detail.chapter-later > summary {
+  background: rgba(239, 68, 68, 0.16);
+  color: #fca5a5;
+  border-color: rgba(239, 68, 68, 0.35);
+}
+.chapter-row-detail.chapter-later > summary .chapter-count,
+.chapter-row-detail.chapter-later > summary .chevron {
+  color: inherit;
+}
+.chapter-row-detail.chapter-later > summary .chapter-count { opacity: 0.85; }
+.availability.later {
+  color: #dc2626;
+  background: rgba(239, 68, 68, 0.18);
+  border-color: rgba(239, 68, 68, 0.35);
+}
+:root[data-theme="dark"] .availability.later {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.22);
+  border-color: rgba(239, 68, 68, 0.4);
+}
 .chapter-count { font-size: 12px; color: var(--muted-foreground); font-weight: 500; }
 .chapter-topics { padding: 8px 10px 16px; }
 .chapter-topics > .primary-button { margin-bottom: 12px; }

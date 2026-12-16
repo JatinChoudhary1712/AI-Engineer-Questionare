@@ -329,10 +329,12 @@
     const summary=el('div','phase-link-content');summary.innerHTML=`<span class="phase-number">${p.id==='capstone'?'C':p.id}</span><strong>${esc(phaseName(p))} — ${esc(p.title)}</strong><span class="phase-count">${available} chapters <span>·</span> ${qs.length} questions${qs.length&&countDone(qs)?` · ${percent(qs)}%`:''}</span>${badge(qs.length)}<span class="chevron">${icon('chevron')}</span>`;
     row.append(summary);return row;
   }
+  const laterChapters=new Set(['4.6']);
   function phaseChapters(p){
     const body=el('div','phase-chapter-list');
-      for(const c of p.chapters){const cq=questions.filter(q=>q.chapterId===c.id);const chapterDetail=el('details','chapter-row-detail');chapterDetail.id='chapter-'+c.id;
-        const s=el('summary');s.innerHTML=`<strong>${esc(c.title)}</strong><span class="chapter-count">${cq.length?`${cq.length} questions · ${percent(cq)}% reviewed`:''}</span>${badge(cq.length)}<span class="chevron">${icon('chevron')}</span>`;chapterDetail.append(s);
+      for(const c of p.chapters){const cq=questions.filter(q=>q.chapterId===c.id);const isLater=laterChapters.has(c.id);const chapterDetail=el('details',isLater?'chapter-row-detail chapter-later':'chapter-row-detail');chapterDetail.id='chapter-'+c.id;
+        const statusBadge=isLater?'<span class="availability later">Do later</span>':badge(cq.length);
+        const s=el('summary');s.innerHTML=`<strong>${esc(c.title)}</strong><span class="chapter-count">${cq.length?`${cq.length} questions · ${percent(cq)}% reviewed`:''}</span>${statusBadge}<span class="chevron">${icon('chevron')}</span>`;chapterDetail.append(s);
         const content=el('div','chapter-topics');
         if(cq.length){const a=el('a','primary-button',`Open learning sheet ${c.id} →`);a.href=sheetURL(sheets.find(s=>s.id===c.id));content.append(a);}else content.append(placeholder());
         if(c.lines.filter(l=>l.trim()).length)content.append(notes(c.lines,c.topics.length>0));
