@@ -65,6 +65,7 @@ const topics = [
   },
   {
     "title": "Using HuggingFace pretrained models",
+    "later": true,
     "questions": [
       [
         "How do you use a pretrained HuggingFace model and tokenizer for a downstream task?",
@@ -91,7 +92,7 @@ const entries = [];
 
 for (const [index, topic] of topics.entries()) {
   const section = document.createElement('section');
-  section.className = 'topic';
+  section.className = topic.later ? 'topic topic-later' : 'topic';
   const heading = document.createElement('h2');
   heading.id = `topic-${index}`;
   heading.innerHTML = `<span class="topic-number">${String(index + 1).padStart(2, '0')}</span>${escapeText(topic.title)}`;
