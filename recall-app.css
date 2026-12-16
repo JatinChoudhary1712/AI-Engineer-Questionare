@@ -140,10 +140,10 @@
   --card-foreground: #2c251d;
   --popover: #f8f2e4;
   --popover-foreground: #2c251d;
-  --primary: #8c5a2b;
-  --primary-hover: #734820;
+  --primary: #b91c1c;
+  --primary-hover: #991b1b;
   --primary-foreground: #fffaf0;
-  --primary-soft: rgba(140, 90, 43, 0.12);
+  --primary-soft: rgba(185, 28, 28, 0.12);
   --secondary: #e9dec4;
   --secondary-foreground: #2c251d;
   --muted: #e9dec4;
@@ -156,7 +156,7 @@
   --border: #dcd0b4;
   --border-strong: #c8b996;
   --input: #dcd0b4;
-  --ring: #8c5a2b;
+  --ring: #b91c1c;
   --sidebar: #efe6d0;
   --sidebar-foreground: #2c251d;
   --sidebar-muted: #6b5d4d;
@@ -178,9 +178,9 @@
   --ui-code-bg: #e7dbc0;
   --ui-code-ink: #2c251d;
   --ui-control: #8b7b66;
-  --lavender: rgba(140, 90, 43, 0.08);
-  --lavender-border: #d4c39e;
-  --lavender-ink: #734820;
+  --lavender: rgba(185, 28, 28, 0.08);
+  --lavender-border: #e5b4b4;
+  --lavender-ink: #991b1b;
 }
 
 body.recall-app {
