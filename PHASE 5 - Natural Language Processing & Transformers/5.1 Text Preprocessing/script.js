@@ -17,7 +17,7 @@ const topics = [
     "questions": [
       [
         "What is text normalization?",
-        "<p>Text normalization makes selected text variations consistent before processing.</p><ul><li><strong>Case:</strong> Lowercasing can merge words that differ only in capitalization.</li><li><strong>Punctuation:</strong> Remove it only if the task does not need its information.</li><li><strong>Whitespace:</strong> Standardize spaces or line breaks when their differences are irrelevant.</li></ul><p><strong>Remember:</strong> Normalize what is irrelevant; preserve what carries meaning.</p>"
+        "<p><strong>Text normalization</strong> is the process of converting raw text into a standardized and consistent format. It reduces unnecessary variations in text and improves consistency during NLP processing. Common techniques include <strong>lowercasing</strong>, <strong>contraction expansion</strong>, <strong>stemming</strong>, and <strong>lemmatization</strong>.</p><ul><li><strong>Case:</strong> Lowercasing can merge words that differ only in capitalization.</li><li><strong>Punctuation:</strong> Remove it only if the task does not need its information.</li><li><strong>Whitespace:</strong> Standardize spaces or line breaks when their differences are irrelevant.</li></ul><p><strong>Remember:</strong> Normalize what is irrelevant; preserve what carries meaning.</p>"
       ],
       [
         "Should every NLP pipeline lowercase text and remove punctuation?",
