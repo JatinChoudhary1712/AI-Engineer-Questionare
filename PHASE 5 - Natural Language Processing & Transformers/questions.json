@@ -45,7 +45,7 @@
       "bullet": "Stopword removal - when to and when not to",
       "type": "conceptual",
       "question": "What are stopwords, and why might we remove them?",
-      "answer": "<p>Stopwords are frequent words that some traditional pipelines exclude to reduce unhelpful features.</p><ul><li><strong>Examples:</strong> Lists often include words such as the, a, and is.</li><li><strong>Traditional uses:</strong> Removal may help some keyword-search or bag-of-words tasks.</li><li><strong>Decision:</strong> Frequency alone does not prove a word is irrelevant.</li></ul><p><strong>Remember:</strong> A common word can still carry important information.</p>"
+      "answer": "<p><strong>Stopwords</strong> aise commonly occurring words hote hain jo kuch NLP tasks mein relatively kam useful information provide karte hain. Inhe remove karne ka purpose important words par focus karna aur unnecessary processing reduce karna hota hai.</p><ul><li><strong>Examples:</strong> <code>is</code>, <code>am</code>, <code>the</code>, <code>a</code>, <code>an</code>, <code>of</code>, <code>in</code>, <code>and</code>.</li><li><strong>Traditional uses:</strong> Removal may help some keyword-search or bag-of-words tasks.</li><li><strong>Decision:</strong> Frequency alone does not prove a word is irrelevant.</li></ul><p><strong>Remember:</strong> A common word can still carry important information.</p>"
     },
     {
       "id": 6,
@@ -54,7 +54,7 @@
       "bullet": "Stopword removal - when to and when not to",
       "type": "conceptual",
       "question": "When should we keep stopwords?",
-      "answer": "<p>Keep stopwords when they affect meaning or are expected by the model.</p><ul><li><strong>Negation:</strong> Removing not can reverse a sentiment statement.</li><li><strong>Sequence models:</strong> Pretrained language models usually expect natural text with function words.</li><li><strong>Tasks:</strong> Translation and grammatical analysis depend on words that a stopword list may remove.</li></ul><p class=\"example\"><strong>Example:</strong> I like it and I do not like it should not become equivalent because not was removed.</p><p><strong>Remember:</strong> Keep small words when the meaning depends on them.</p>"
+      "answer": "<p><strong>Stopwords should be retained</strong> when they contribute to semantic meaning, context, negation, or grammatical structure. Context-sensitive NLP tasks and modern Transformer-based models generally benefit from preserving stopwords.</p><figure><img src=\"5.1 Text Preprocessing/stopwords-keep-example.png\" alt=\"Stopword removal example: 'Flight from Delhi to Mumbai' and 'Flight to Delhi from Mumbai' both collapse to 'Flight Delhi Mumbai' when 'from' and 'to' are removed, losing travel direction.\" loading=\"lazy\" style=\"display:block;max-width:520px;width:100%;height:auto;border-radius:8px;margin:12px 0;\"></figure><ul><li><strong>Negation:</strong> Removing <code>not</code> can reverse a sentiment statement.</li><li><strong>Sequence models:</strong> Pretrained language models usually expect natural text with function words.</li><li><strong>Tasks:</strong> Translation, routing, and grammatical analysis depend on words that a stopword list may remove.</li></ul><p><strong>Remember:</strong> Keep small words when the meaning depends on them.</p>"
     },
     {
       "id": 7,
