@@ -36,7 +36,7 @@
       "bullet": "Lowercasing, punctuation removal, whitespace normalization",
       "type": "conceptual",
       "question": "Should every NLP pipeline lowercase text and remove punctuation?",
-      "answer": "<p>No; preprocessing must match the task and the model's expected inputs.</p><ul><li><strong>Meaning:</strong> Capitalization and punctuation can change interpretation.</li><li><strong>Pretrained models:</strong> Follow the checkpoint's tokenizer rather than cleaning blindly.</li><li><strong>Validation:</strong> Compare preprocessing choices on representative examples.</li></ul><p class=\"example\"><strong>Example:</strong> Removing punctuation from C++ or lowercasing a named entity can discard information the task needs.</p><p><strong>Remember:</strong> Cleaning is a task-dependent choice, not a universal checklist.</p>"
+      "answer": "<p><strong>No, every NLP pipeline should not lowercase text and remove punctuation.</strong> Ye task aur model ki requirements par depend karta hai. Lowercasing aur punctuation removal kabhi noise reduce karte hain, lekin kabhi important semantic information bhi destroy kar dete hain.</p><ul><li><strong>Meaning:</strong> Capitalization and punctuation can change interpretation.</li><li><strong>Pretrained models:</strong> Follow the checkpoint's tokenizer rather than cleaning blindly.</li><li><strong>Validation:</strong> Compare preprocessing choices on representative examples.</li></ul><p class=\"example\"><strong>Example:</strong> Removing punctuation from C++ or lowercasing a named entity can discard information the task needs.</p><p><strong>Remember:</strong> Cleaning is a task-dependent choice, not a universal checklist.</p>"
     },
     {
       "id": 5,
