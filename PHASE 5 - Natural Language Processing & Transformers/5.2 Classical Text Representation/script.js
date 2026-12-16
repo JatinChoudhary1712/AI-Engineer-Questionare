@@ -8,7 +8,8 @@ const topics = [
       ],
       [
         "Can Bag of Words distinguish sentences with the same words in different orders?",
-        "<p>Unigram BoW cannot distinguish them when their word counts are identical.</p><ul><li><strong>Example:</strong> Dog bites man and man bites dog contain the same unigram counts.</li><li><strong>Missing information:</strong> The representation loses who acted on whom.</li><li><strong>Extension:</strong> Word n-grams can preserve some local ordering information.</li></ul><p><strong>Remember:</strong> Identical counts can hide different meanings.</p>"
+        "<p>Unigram BoW cannot distinguish them when their word counts are identical.</p><ul><li><strong>Example:</strong> Dog bites man and man bites dog contain the same unigram counts.</li><li><strong>Missing information:</strong> The representation loses who acted on whom.</li><li><strong>Extension:</strong> Word n-grams can preserve some local ordering information.</li></ul><p><strong>Remember:</strong> Identical counts can hide different meanings.</p>",
+        true
       ]
     ]
   },
@@ -17,7 +18,7 @@ const topics = [
     "questions": [
       [
         "What is TF-IDF?",
-        "<p>TF-IDF weights a term by its frequency in a document and its rarity across documents.</p><ul><li><strong>TF:</strong> Measure how strongly the term occurs within the document.</li><li><strong>IDF:</strong> Give less weight to terms found in many documents.</li><li><strong>Variants:</strong> Implementations can use smoothing, logarithmic TF, and vector normalization.</li></ul><p class=\"formula\"><strong>Formula:</strong> <code>TF-IDF(term, doc) = TF(term, doc) * IDF(term)</code></p><p><strong>Remember:</strong> Frequent here but rare across documents often means informative.</p>"
+        "<p><strong>TF-IDF (Term Frequency – Inverse Document Frequency)</strong> NLP ki ek numerical text representation technique hai jo measure karti hai ki koi word ek particular document mein kitna important hai, compared to the entire collection of documents (corpus).</p><p><strong>Mathematical Formula</strong></p><p><strong>TF (Term Frequency):</strong> Ek document mein word kitni baar appear hua hai.</p><math class=\"activation-equation\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"TF(t,d) = Occurrences of term t divided by Total words in document d\"><mrow><mi>TF</mi><mo>(</mo><mi>t</mi><mo>,</mo><mi>d</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mtext>Occurrences of term </mtext><mi>t</mi></mrow><mrow><mtext>Total words in document </mtext><mi>d</mi></mrow></mfrac></mrow></math><p><strong>IDF (Inverse Document Frequency):</strong> Word poore corpus mein kitna rare hai (where <code>N</code> is the total number of documents and <code>DF(t)</code> is the number of documents containing the term):</p><math class=\"activation-equation\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"IDF(t) = log(N / DF(t))\"><mrow><mi>IDF</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mi>log</mi><mo>(</mo><mfrac><mrow><mi>N</mi></mrow><mrow><mi>DF</mi><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mfrac><mo>)</mo></mrow></math><math class=\"activation-equation\" xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"TF-IDF = TF times IDF\"><mrow><mi>TF-IDF</mi><mo>=</mo><mi>TF</mi><mo>×</mo><mi>IDF</mi></mrow></math><figure><img src=\"tfidf-example.jpg\" alt=\"TF-IDF complete worked example on D1 ('AI is powerful'), D2 ('AI is useful'), D3 ('Python is popular').\" loading=\"lazy\" style=\"display:block;max-width:520px;width:100%;height:auto;border-radius:8px;margin:12px 0;\"></figure><p><strong>Step 6: Complete TF-IDF Matrix</strong><br>Agar poore corpus ki vocabulary consider karein, toh final matrix hogi:</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Document</th><th scope=\"col\">AI</th><th scope=\"col\">is</th><th scope=\"col\">powerful</th><th scope=\"col\">useful</th><th scope=\"col\">Python</th><th scope=\"col\">popular</th></tr></thead><tbody><tr><th scope=\"row\">D1</th><td>0.1352</td><td>0</td><td>0.3662</td><td>0</td><td>0</td><td>0</td></tr><tr><th scope=\"row\">D2</th><td>0.1352</td><td>0</td><td>0</td><td>0.3662</td><td>0</td><td>0</td></tr><tr><th scope=\"row\">D3</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0.3662</td><td>0.3662</td></tr></tbody></table></div><p><strong>Conclusion</strong></p><ul><li><code>is → 0</code>: Har document mein present hai, isliye distinguishing information nahi deta.</li><li><code>AI → 0.1352</code>: Do documents mein present hai, isliye relatively kam weight.</li><li><code>powerful → 0.3662</code>: Sirf ek document mein present hai, isliye higher weight.</li></ul>"
       ],
       [
         "Why does TF-IDF downweight words that appear in nearly every document?",
@@ -85,8 +86,9 @@ for (const [index, topic] of topics.entries()) {
   heading.innerHTML = `<span class="topic-number">${String(index + 1).padStart(2, '0')}</span>${escapeText(topic.title)}`;
   section.setAttribute('aria-labelledby', heading.id);
   section.append(heading);
-  for (const [question, answer] of topic.questions) {
+  for (const [question, answer, later] of topic.questions) {
     const detail = document.createElement('details');
+    if (later) detail.className = 'question-later';
     number++;
     detail.innerHTML = `<summary><span class="q-number">${String(number).padStart(2, '0')}</span><span>${escapeText(question)}</span></summary><div class="answer">${answer}</div>`;
     section.append(detail);
