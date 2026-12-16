@@ -956,11 +956,12 @@
   function inferenceMapPage(){
     main.classList.add('checklist-page');
     const head=el('div','page-head');
-    head.innerHTML='<div><h1>LLM Inference Engineering — Problem &amp; Solution</h1><p>Core bottlenecks in LLM serving and the systems optimizations that solve them. Keep Learning, Keep Sharing, and Keep Growing.</p></div>';
+    head.innerHTML='<div><h1>LLM Inference Engineering — Problem &amp; Solution</h1><p>Core LLM serving optimizations + 53 real-world agent/inference harness failure modes (with examples &amp; fixes; see linked PRs in <code>iii-hq/workers</code>).</p></div>';
     const actions=el('div','head-actions');
+    const gistLink=el('a','primary-button','GitHub Gist (iii-hq/workers) ↗');gistLink.href='https://gist.github.com/mfpiccolo/de46eaae0f62bc1513dbb8fe5b944516';gistLink.target='_blank';gistLink.rel='noopener noreferrer';
     const expandAllBtn=el('button','outline-button','Expand all');expandAllBtn.type='button';
     const collapseAllBtn=el('button','outline-button','Collapse all');collapseAllBtn.type='button';
-    actions.append(expandAllBtn,collapseAllBtn);
+    actions.append(gistLink,expandAllBtn,collapseAllBtn);
     head.append(actions);
     main.append(head);
 
@@ -976,13 +977,16 @@
       {problem:'Models are too large',solution:'Quantization',detail:'Reduce model memory and computation.'},
       {problem:'Large models are expensive',solution:'Distillation / SLMs / MoE',detail:'Make inference itself cheaper.'}
     ];
+    const bugGroups=Array.isArray(window.RECALL_INFERENCE_BUGS)?window.RECALL_INFERENCE_BUGS:[];
+    const totalBugs=bugGroups.reduce((sum,g)=>sum+g.items.length,0);
+    const totalAll=pairs.length+totalBugs;
 
     const controls=el('div','checklist-controls');
     const filterInput=el('input','checklist-search');
     filterInput.type='search';
-    filterInput.placeholder='Filter problems or solutions (e.g. KV Cache, FlashAttention, vLLM)...';
-    filterInput.setAttribute('aria-label','Filter LLM inference problems and solutions');
-    const countEl=el('span','checklist-visible-count',`${pairs.length} of ${pairs.length} items`);
+    filterInput.placeholder='Filter problems, bugs, or solutions (e.g. KV Cache, deadlock, #1175)...';
+    filterInput.setAttribute('aria-label','Filter LLM inference problems, bugs, and solutions');
+    const countEl=el('span','checklist-visible-count',`${totalAll} of ${totalAll} items`);
     controls.append(filterInput,countEl);
     main.append(controls);
 
@@ -991,23 +995,52 @@
 
     const renderPairs=()=>{
       const q=filterInput.value.toLowerCase().trim();
-      const filtered=q?pairs.filter(p=>`${p.problem} ${p.solution} ${p.detail}`.toLowerCase().includes(q)):pairs;
+      const filteredPairs=q?pairs.filter(p=>`${p.problem} ${p.solution} ${p.detail}`.toLowerCase().includes(q)):pairs;
+      const filteredGroups=bugGroups.map(g=>({
+        group:g.group,
+        items:q?g.items.filter(b=>`${g.group} ${b.title} ${b.ref} ${b.example} ${b.fix}`.toLowerCase().includes(q)):g.items
+      })).filter(g=>g.items.length>0);
+
+      const visibleCount=filteredPairs.length+filteredGroups.reduce((s,g)=>s+g.items.length,0);
       list.replaceChildren();
-      countEl.textContent=`${filtered.length} of ${pairs.length} items`;
-      if(!filtered.length){
-        list.append(el('p','empty-state','No matching problem or solution. Try another keyword.'));
+      countEl.textContent=`${visibleCount} of ${totalAll} items`;
+      if(!visibleCount){
+        list.append(el('p','empty-state','No matching problem, bug, or solution. Try another keyword.'));
         return;
       }
-      filtered.forEach((p,idx)=>{
-        const row=el('details','checklist-group');
-        const sum=el('summary','checklist-group-head');
-        sum.innerHTML=`<span class="chevron">${icon('chevron')}</span><span class="job-site-tag">#${String(idx+1).padStart(2,'0')}</span><strong style="flex:1;">Problem: ${esc(p.problem)}</strong><span class="availability available">${esc(p.solution)}</span>`;
-        const body=el('div','');
-        body.style.cssText='padding:12px 16px 14px;border-top:1px solid var(--border);background:var(--background-subtle);';
-        body.innerHTML=`<div style="padding:10px 12px;border-radius:8px;background:var(--success-soft);border:1px solid var(--success-border);"><strong style="color:var(--success);display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:4px;">Solution: ${esc(p.solution)}</strong><span style="font-size:14px;color:var(--foreground);">${esc(p.detail)}</span></div>`;
-        row.append(sum,body);
-        list.append(row);
-      });
+
+      if(filteredPairs.length){
+        const secHead=el('h2','',`Core LLM Serving Optimizations (${filteredPairs.length})`);
+        secHead.style.cssText='margin:8px 0 4px;font-size:15px;font-weight:700;color:var(--foreground);';
+        list.append(secHead);
+        filteredPairs.forEach((p,idx)=>{
+          const row=el('details','checklist-group');
+          const sum=el('summary','checklist-group-head');
+          sum.innerHTML=`<span class="chevron">${icon('chevron')}</span><span class="job-site-tag">#${String(idx+1).padStart(2,'0')}</span><strong style="flex:1;">Problem: ${esc(p.problem)}</strong><span class="availability available">${esc(p.solution)}</span>`;
+          const body=el('div','');
+          body.style.cssText='padding:12px 16px 14px;border-top:1px solid var(--border);background:var(--background-subtle);';
+          body.innerHTML=`<div style="padding:10px 12px;border-radius:8px;background:var(--success-soft);border:1px solid var(--success-border);"><strong style="color:var(--success);display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:4px;">Solution: ${esc(p.solution)}</strong><span style="font-size:14px;color:var(--foreground);">${esc(p.detail)}</span></div>`;
+          row.append(sum,body);
+          list.append(row);
+        });
+      }
+
+      for(const g of filteredGroups){
+        const gHead=el('h2','',`${g.group} (${g.items.length})`);
+        gHead.style.cssText='margin:18px 0 4px;font-size:15px;font-weight:700;color:var(--foreground);';
+        list.append(gHead);
+        for(const b of g.items){
+          const row=el('details','checklist-group');
+          const sum=el('summary','checklist-group-head');
+          const refHtml=b.ref?`<span class="availability upcoming">${esc(b.ref)}</span>`:'';
+          sum.innerHTML=`<span class="chevron">${icon('chevron')}</span><span class="job-site-tag">#${String(b.num).padStart(2,'0')}</span><strong style="flex:1;">${esc(b.title)}</strong>${refHtml}`;
+          const body=el('div','');
+          body.style.cssText='padding:12px 16px 14px;border-top:1px solid var(--border);background:var(--background-subtle);display:grid;gap:8px;';
+          body.innerHTML=`<div style="padding:10px 12px;border-radius:8px;background:var(--warning-soft);border:1px solid var(--warning-border);"><strong style="color:var(--warning);display:block;font-size:12px;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:3px;">Example</strong><span style="font-size:13.5px;color:var(--foreground);">${esc(b.example)}</span></div><div style="padding:10px 12px;border-radius:8px;background:var(--success-soft);border:1px solid var(--success-border);"><strong style="color:var(--success);display:block;font-size:12px;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:3px;">Fix</strong><span style="font-size:13.5px;color:var(--foreground);">${esc(b.fix)}</span></div>`;
+          row.append(sum,body);
+          list.append(row);
+        }
+      }
     };
 
     expandAllBtn.onclick=()=>{list.querySelectorAll('details.checklist-group').forEach(d=>{d.open=true;});};
