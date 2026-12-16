@@ -70,11 +70,13 @@ const topics = [
     "questions": [
       [
         "How should a preprocessing pipeline handle URLs, emails, and hashtags?",
-        "<p>Choose whether to preserve, replace, or split these patterns according to the task.</p><ul><li><strong>Preserve:</strong> Keep exact values when they carry useful information.</li><li><strong>Replace:</strong> Use consistent placeholders when only the pattern matters.</li><li><strong>Hashtags:</strong> Consider whether the marker, text, or both matter for the task.</li></ul><p><strong>Remember:</strong> Handle patterns intentionally instead of deleting them blindly.</p>"
+        "<p>Choose whether to preserve, replace, or split these patterns according to the task.</p><ul><li><strong>Preserve:</strong> Keep exact values when they carry useful information.</li><li><strong>Replace:</strong> Use consistent placeholders when only the pattern matters.</li><li><strong>Hashtags:</strong> Consider whether the marker, text, or both matter for the task.</li></ul><p><strong>Remember:</strong> Handle patterns intentionally instead of deleting them blindly.</p>",
+        true
       ],
       [
         "Why might we replace a URL with a placeholder?",
-        "<p>A placeholder can retain the presence of a link without treating every address as a separate feature.</p><ul><li><strong>Generalization:</strong> Merge many task-irrelevant link strings.</li><li><strong>Information:</strong> Keep that a URL occurred in the message.</li><li><strong>Limitation:</strong> Replacement loses address details that could matter for phishing or domain analysis.</li></ul><p><strong>Remember:</strong> A placeholder keeps the pattern but removes its specific value.</p>"
+        "<p>A placeholder can retain the presence of a link without treating every address as a separate feature.</p><ul><li><strong>Generalization:</strong> Merge many task-irrelevant link strings.</li><li><strong>Information:</strong> Keep that a URL occurred in the message.</li><li><strong>Limitation:</strong> Replacement loses address details that could matter for phishing or domain analysis.</li></ul><p><strong>Remember:</strong> A placeholder keeps the pattern but removes its specific value.</p>",
+        true
       ]
     ]
   },
@@ -87,7 +89,8 @@ const topics = [
       ],
       [
         "What causes garbled text or decoding errors?",
-        "<p>Encoding mismatches and damaged byte sequences can make text unreadable or invalid.</p><ul><li><strong>Mismatch:</strong> Decoding bytes with the wrong encoding can produce incorrect characters.</li><li><strong>Errors:</strong> Invalid byte sequences can raise exceptions instead of yielding text.</li><li><strong>Handling:</strong> Use the correct encoding and inspect errors rather than silently discarding data.</li></ul><p><strong>Remember:</strong> Decode with the right encoding before cleaning the text.</p>"
+        "<p>Encoding mismatches and damaged byte sequences can make text unreadable or invalid.</p><ul><li><strong>Mismatch:</strong> Decoding bytes with the wrong encoding can produce incorrect characters.</li><li><strong>Errors:</strong> Invalid byte sequences can raise exceptions instead of yielding text.</li><li><strong>Handling:</strong> Use the correct encoding and inspect errors rather than silently discarding data.</li></ul><p><strong>Remember:</strong> Decode with the right encoding before cleaning the text.</p>",
+        true
       ]
     ]
   }
