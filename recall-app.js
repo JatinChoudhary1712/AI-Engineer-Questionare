@@ -32,6 +32,7 @@
     jobs:'M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M3 7h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z',
     inference:'M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
     'inference-map':'M13 2 3 14h9l-1 8 10-12h-9l1-8z',
+    'interview-experience':'M23 7l-7 5 7 5V7zM14 5H3a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z',
     menu:'M3 6h18M3 12h18M3 18h18', arrow:'M4 12h16m-6-6 6 6-6 6',chevron:'m9 5 7 7-7 7',
     panel:'M15 18l-6-6 6-6'
   };
@@ -201,7 +202,7 @@
   brandRow.append(brand,collapseBtn);
   const nav=el('nav','product-nav');nav.setAttribute('aria-label','Main navigation');
   nav.append(el('p','nav-group-label','LEARNING'));
-  const navItems=[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['bookmarks','Bookmarks'],['projects','Projects'],['inference','Inference Engine'],['inference-map','LLM Inference P&S'],['checklist','Checklist'],['jobs','Job Websites'],...Object.entries(notebookTypes).map(([key,config])=>[key,config.title])];
+  const navItems=[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['bookmarks','Bookmarks'],['projects','Projects'],['inference','Inference Engine'],['inference-map','LLM Inference P&S'],['checklist','Checklist'],['jobs','Job Websites'],['interview-experience','Interview Experience'],...Object.entries(notebookTypes).map(([key,config])=>[key,config.title])];
   const inferenceWeeks=[
     {id:'w1',title:'Week 1 — From Matmul to Text',summary:'Build the core Qwen3 transformer forward pass and text generation loop using raw array operations.',items:[
       'Implement Attention & Grouped-Query Attention (GQA) from raw array ops',
@@ -815,6 +816,20 @@
         itemEntries.push({key,label,cb,text:itemText.toLowerCase(),secTitle:sec.title.toLowerCase()});
       });
       details.append(grid);
+      if(Array.isArray(sec.readings)&&sec.readings.length){
+        const rWrap=el('div','');
+        rWrap.style.cssText='padding:12px 16px 16px;border-top:1px solid var(--border);background:var(--background-subtle);display:grid;gap:8px;';
+        const rHead=el('strong','','Recommended Reading');
+        rHead.style.cssText='font-size:12.5px;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted-foreground);';
+        rWrap.append(rHead);
+        for(const r of sec.readings){
+          const rCard=el('div','');
+          rCard.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:8px;background:var(--card);border:1px solid var(--border);';
+          rCard.innerHTML=`<div style="min-width:0;"><strong style="display:block;font-size:13.5px;color:var(--foreground);">${esc(r.title)}</strong><span style="font-size:12.5px;color:var(--muted-foreground);">${esc(r.note)}</span></div><a class="outline-button" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" style="flex-shrink:0;">Read ↗</a>`;
+          rWrap.append(rCard);
+        }
+        details.append(rWrap);
+      }
       container.append(details);
       groupEntries.push({details,badge:gBadge,fill:gFill,items:itemEntries});
     });
@@ -1113,8 +1128,76 @@
     };
     renderJobs();
   }
+  const defaultInterviewExp=[
+    {id:'ie-1',name:'AI Engineer Interview Experience Playlist',url:'https://youtu.be/QqagUPASVQc',tag:'YouTube Playlist',description:'Real interview experiences and walkthroughs.'}
+  ];
+  let interviewExpItems=(()=>{try{const raw=JSON.parse(localStorage.getItem('recall.interview-experience.v1'));return Array.isArray(raw)&&raw.length?raw:defaultInterviewExp;}catch{return defaultInterviewExp;}})();
+  function interviewExperiencePage(){
+    main.classList.add('jobs-page');
+    const head=el('div','page-head');
+    head.innerHTML='<div><h1>Interview Experience</h1><p>Curated real interview experiences, playlists, and walkthroughs.</p></div>';
+    main.append(head);
+
+    const form=el('form','job-add-form');
+    form.innerHTML='<input type="text" name="name" placeholder="Title (e.g. Google ML Interview Experience)" required aria-label="Title"><input type="url" name="url" placeholder="https://..." required aria-label="Link URL"><input type="text" name="tag" placeholder="Tag (e.g. YouTube, Blog)" aria-label="Tag"><button type="submit" class="primary-button">Add Link</button>';
+    main.append(form);
+
+    const grid=el('div','jobs-grid');
+    main.append(grid);
+
+    const saveExp=()=>{
+      try{localStorage.setItem('recall.interview-experience.v1',JSON.stringify(interviewExpItems));}catch{}
+    };
+    const renderExp=()=>{
+      grid.replaceChildren();
+      if(!interviewExpItems.length){
+        grid.append(el('p','empty-state','No interview experience links saved yet. Add one above.'));
+        return;
+      }
+      for(const item of interviewExpItems){
+        const card=el('article','job-site-card');
+        let host='';
+        try{host=new URL(item.url).hostname.replace(/^www\./,'');}catch{host=item.url;}
+        const top=el('div','job-site-top');
+        top.append(el('span','job-site-tag',item.tag||'Resource'));
+        const title=el('h3','',item.name);
+        const domain=el('p','job-site-domain',host);
+        const desc=el('p','job-site-desc',item.description||'Saved interview experience');
+        const actions=el('div','job-site-actions');
+        const openLink=el('a','primary-button','Watch / Open ↗');
+        openLink.href=item.url;
+        openLink.target='_blank';
+        openLink.rel='noopener noreferrer';
+        const delBtn=el('button','outline-button job-del-btn','Remove');
+        delBtn.type='button';
+        delBtn.onclick=()=>{
+          interviewExpItems=interviewExpItems.filter(s=>s.id!==item.id);
+          saveExp();
+          renderExp();
+          showToast('Item removed');
+        };
+        actions.append(openLink,delBtn);
+        card.append(top,title,domain,desc,actions);
+        grid.append(card);
+      }
+    };
+    form.onsubmit=e=>{
+      e.preventDefault();
+      const fd=new FormData(form);
+      const name=String(fd.get('name')||'').trim();
+      const rawUrl=String(fd.get('url')||'').trim();
+      const tag=String(fd.get('tag')||'').trim()||'Resource';
+      if(!name||!rawUrl)return;
+      interviewExpItems.push({id:'ie-'+Date.now(),name,url:rawUrl,tag,description:'Saved interview experience'});
+      saveExp();
+      form.reset();
+      renderExp();
+      showToast('Interview experience added');
+    };
+    renderExp();
+  }
   function render(){const params=new URL(location.href).searchParams;let view=params.get('page');if(!view)view=document.body.dataset.page||(document.body.dataset.phase?'roadmap':'overview');if(view!=='phase'&&!navItems.some(([k])=>k===view))view='overview';updateNav(view==='phase'?'roadmap':view);const sectionTitle=view==='phase'?'Roadmap Phase':navItems.find(([k])=>k===view)[1];topbarSection.innerHTML=`<span>Recall</span><small>/</small><span>${esc(sectionTitle)}</span>`;main.replaceChildren();main.classList.remove('resources-table-page','checklist-page','jobs-page','is-entering');void main.offsetWidth;main.classList.add('is-entering');document.title=sectionTitle+' | Recall';
-    if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='inference')inferencePage();else if(view==='inference-map')inferenceMapPage();else if(view==='checklist')checklistPage();else if(view==='jobs')jobsPage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
+    if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='inference')inferencePage();else if(view==='inference-map')inferenceMapPage();else if(view==='checklist')checklistPage();else if(view==='jobs')jobsPage();else if(view==='interview-experience')interviewExperiencePage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
   }
   document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const dest=new URL(a.href);if(dest.origin===home.origin&&dest.pathname===home.pathname&&dest.searchParams.has('page')){e.preventDefault();const go=()=>{history.pushState({},'',dest);closeDrawer();results.hidden=true;render();if(!dest.searchParams.has('topic')&&!dest.searchParams.has('project'))window.scrollTo(0,0);main.focus({preventScroll:true});};if(document.startViewTransition&&!reducedMotion())document.startViewTransition(go);else go();}});
   window.addEventListener('popstate',render);
