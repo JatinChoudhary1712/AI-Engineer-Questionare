@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One-Hot Encoding Visualizer</title>
+  <script src="../../../theme.js"></script>
+  <link rel="stylesheet" href="../../../study-ui.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="ohe-body">
+  <main class="ohe-shell">
+    <section class="ohe-card" aria-label="One-Hot Encoding Visualizer">
+      <header class="ohe-header">
+        <div>
+          <span class="ohe-eyebrow">Interactive Technical Diagram</span>
+          <h1 class="ohe-title">One-Hot Encoding Visualizer</h1>
+        </div>
+        <div class="ohe-vocab-pill" aria-live="polite">
+          <span>Vocabulary Size (V)</span>
+          <strong id="stat-vocab-top">4</strong>
+        </div>
+      </header>
+
+      <div class="ohe-controls">
+        <label class="ohe-label" for="ohe-sentence">Input Sentence</label>
+        <input
+          id="ohe-sentence"
+          class="ohe-input"
+          type="text"
+          value="I love machine learning"
+          placeholder="Enter a sentence (e.g. I love machine learning)..."
+          autocomplete="off"
+        >
+        <p id="ohe-trunc-note" class="ohe-trunc-note" hidden></p>
+      </div>
+
+      <section class="ohe-block" aria-label="Vocabulary and token selection">
+        <div class="ohe-block-head">
+          <h2>1. Unique Vocabulary (Select a Token)</h2>
+          <span id="ohe-vocab-summary" class="ohe-meta">4 unique tokens</span>
+        </div>
+        <div id="ohe-vocab-grid" class="ohe-vocab-grid" role="listbox" aria-label="Select token"></div>
+      </section>
+
+      <section class="ohe-block" aria-label="One-hot vector visualization">
+        <div class="ohe-block-head">
+          <h2>2. One-Hot Vector</h2>
+          <code id="ohe-vector-text" class="ohe-vector-code">[0, 1, 0, 0]</code>
+        </div>
+        <div id="ohe-vector-strip" class="ohe-vector-strip"></div>
+      </section>
+
+      <section class="ohe-block" aria-label="Complete encoding matrix">
+        <div class="ohe-block-head">
+          <h2>3. Complete V × V Encoding Matrix</h2>
+          <span class="ohe-meta">Click any row to select token</span>
+        </div>
+        <div id="ohe-matrix-wrap" class="ohe-matrix-wrap"></div>
+      </section>
+
+      <section class="ohe-stats-grid" aria-label="Dynamic statistics">
+        <div class="ohe-stat"><span>Vocabulary Size</span><strong id="st-vocab">4</strong></div>
+        <div class="ohe-stat"><span>Vector Dimensions</span><strong id="st-dims">4</strong></div>
+        <div class="ohe-stat"><span>Active Elements (1)</span><strong id="st-active">1</strong></div>
+        <div class="ohe-stat"><span>Inactive Elements (0)</span><strong id="st-inactive">3</strong></div>
+        <div class="ohe-stat"><span>Sparsity</span><strong id="st-sparsity">75.0%</strong></div>
+        <div class="ohe-stat"><span>Matrix Dimensions</span><strong id="st-matrix">4 × 4</strong></div>
+      </section>
+
+      <p id="ohe-explanation" class="ohe-explanation" aria-live="polite"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
