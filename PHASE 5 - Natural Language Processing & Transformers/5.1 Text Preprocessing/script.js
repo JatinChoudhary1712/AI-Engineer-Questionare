@@ -8,7 +8,7 @@ const topics = [
       ],
       [
         "How do word, subword, and character tokenization differ?",
-        "<p>They choose different-sized units and therefore different vocabulary and sequence lengths.</p><ul><li><strong>Word tokens:</strong> Easy to interpret but can leave unfamiliar words outside the vocabulary.</li><li><strong>Subword tokens:</strong> Reuse pieces to represent many unfamiliar words.</li><li><strong>Character tokens:</strong> Need a small character inventory but usually create more steps.</li></ul><p><strong>Remember:</strong> Smaller units improve coverage but often lengthen sequences.</p>"
+        "<p>Word, Subword aur Character tokenization mein main difference text ko kis level par divide kiya jata hai:</p><ul><li><strong>Word:</strong> Poore word ko ek token banata hai (easy to interpret, par unfamiliar/OOV words handle nahi kar paata).</li><li><strong>Subword:</strong> Word ko chhote, frequently occurring parts mein divide karta hai (vocabulary size aur sequence length ke beech best balance).</li><li><strong>Character:</strong> Har individual character ko ek token banata hai (tiny vocabulary, par sequences bahut lambi ho jaati hain).</li></ul><figure><img src=\"tokenization-levels.jpg\" alt=\"Comparison of Word, Subword, and Character tokenization on 'I love playing' (3, 4, and 14 tokens).\" loading=\"lazy\" style=\"display:block;max-width:480px;width:100%;height:auto;border-radius:8px;margin:12px 0;\"></figure><p><strong>Remember:</strong> Smaller units improve coverage but often lengthen sequences.</p>"
       ]
     ]
   },
