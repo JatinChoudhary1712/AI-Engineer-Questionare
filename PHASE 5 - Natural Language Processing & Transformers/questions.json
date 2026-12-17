@@ -279,7 +279,7 @@
       "bullet": "GloVe - global co-occurrence statistics",
       "type": "conceptual",
       "question": "How does GloVe differ from Word2Vec at a basic level?",
-      "answer": "<p>GloVe explicitly fits global co-occurrence statistics, while Word2Vec trains local prediction tasks.</p><ul><li><strong>GloVe:</strong> Learn from a matrix summarizing corpus co-occurrences.</li><li><strong>Word2Vec:</strong> Learn through context-word prediction objectives.</li><li><strong>Common result:</strong> Both can yield useful static vectors with context-independent lookup.</li></ul><p><strong>Remember:</strong> Global statistics versus local prediction, both yielding word vectors.</p>"
+      "answer": "<p>GloVe explicitly fits global co-occurrence statistics, while Word2Vec trains local prediction tasks.</p><div class=\"example\"><p style=\"margin:0 0 6px 0;\"><strong>Real-life analogy:</strong> Socho do students hain jo words ka meaning seekh rahe hain:</p><ul style=\"margin:0;\"><li><strong>Word2Vec:</strong> Pehla student fill-in-the-blanks solve karke words ke relationships seekhta hai.</li><li><strong>GloVe:</strong> Doosra student saari books mein count karta hai ki kaun se words kitni baar ek doosre ke aas-paas aaye hain.</li></ul></div><ul><li><strong>GloVe:</strong> Learn from a matrix summarizing corpus co-occurrences.</li><li><strong>Word2Vec:</strong> Learn through context-word prediction objectives.</li><li><strong>Common result:</strong> Both can yield useful static vectors with context-independent lookup.</li></ul><p><strong>Remember:</strong> Global statistics versus local prediction, both yielding word vectors.</p>"
     },
     {
       "id": 31,

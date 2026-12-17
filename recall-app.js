@@ -342,6 +342,51 @@
   });
   let main;
   const updateNav=view=>nav.querySelectorAll('a').forEach(a=>{if(a.dataset.page===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+  function setGloveStep(root,step){
+    const s=Math.max(1,Math.min(6,step));
+    root.dataset.step=String(s);
+    root.querySelectorAll('[data-glove-step]').forEach(b=>b.setAttribute('aria-selected',String(Number(b.dataset.gloveStep)===s)));
+    root.querySelectorAll('[data-glove-panel]').forEach(p=>p.classList.toggle('is-active',Number(p.dataset.glovePanel)===s));
+    const badge=root.querySelector('[data-glove-badge]');
+    if(badge)badge.textContent=`Step ${s} of 6`;
+    const prev=root.querySelector('[data-glove-nav="prev"]');
+    const next=root.querySelector('[data-glove-nav="next"]');
+    if(prev)prev.disabled=s<=1;
+    if(next)next.disabled=s>=6;
+  }
+  function setGloveWindow(root,idx){
+    const sents=[['I','drink','tea'],['I','drink','coffee'],['I','like','tea']];
+    const i=((idx%9)+9)%9;
+    root.dataset.win=String(i);
+    const sIdx=Math.floor(i/3),tIdx=i%3,words=sents[sIdx],center=words[tIdx],ctx=[];
+    if(tIdx>0)ctx.push(words[tIdx-1]);
+    if(tIdx<words.length-1)ctx.push(words[tIdx+1]);
+    root.querySelectorAll('[data-glove-win]').forEach(b=>{
+      const bi=Number(b.dataset.gloveWin),bs=Math.floor(bi/3),bt=bi%3;
+      b.classList.toggle('is-center',bi===i);
+      b.classList.toggle('is-ctx',bs===sIdx&&Math.abs(bt-tIdx)===1);
+    });
+    const note=root.querySelector('[data-glove-win-note]');
+    if(note)note.textContent=`Center word: "${center}" | Window (size = 1) neighbors: ${ctx.join(', ')} -> Co-occurrence pairs: ${ctx.map(c=>`(${center}, ${c})`).join(', ')}`;
+  }
+  document.addEventListener('click',e=>{
+    const tab=e.target.closest('[data-glove-step]');
+    if(tab){const root=tab.closest('.glove-viz');if(root)setGloveStep(root,Number(tab.dataset.gloveStep));return;}
+    const nav=e.target.closest('[data-glove-nav]');
+    if(nav){const root=nav.closest('.glove-viz');if(!root)return;const cur=Number(root.dataset.step||1);setGloveStep(root,cur+(nav.dataset.gloveNav==='next'?1:-1));return;}
+    const winBtn=e.target.closest('[data-glove-win]');
+    if(winBtn){const root=winBtn.closest('.glove-viz');if(root)setGloveWindow(root,Number(winBtn.dataset.gloveWin));return;}
+    const winNav=e.target.closest('[data-glove-win-nav]');
+    if(winNav){const root=winNav.closest('.glove-viz');if(!root)return;const cur=Number(root.dataset.win||0);setGloveWindow(root,(cur+(winNav.dataset.gloveWinNav==='next'?1:-1)+9)%9);return;}
+    const coBtn=e.target.closest('[data-glove-cell]');
+    if(coBtn){
+      const root=coBtn.closest('.glove-viz');if(!root)return;
+      root.querySelectorAll('[data-glove-cell].is-selected').forEach(b=>b.classList.remove('is-selected'));
+      coBtn.classList.add('is-selected');
+      const note=root.querySelector('[data-glove-co-note]');
+      if(note)note.textContent=coBtn.dataset.gloveNote||'';
+    }
+  });
   if(reading){
     updateNav('roadmap');
     topbarSection.innerHTML=`<span>Phase ${current.phase}</span><small>/</small><span>${esc(current.id)} ${esc(current.title)}</span>`;
@@ -1227,50 +1272,5 @@
   document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const dest=new URL(a.href);if(dest.origin===home.origin&&dest.pathname===home.pathname&&dest.searchParams.has('page')){e.preventDefault();history.pushState({},'',dest);closeDrawer();results.hidden=true;render();if(!dest.searchParams.has('topic')&&!dest.searchParams.has('project'))window.scrollTo(0,0);main.focus({preventScroll:true});}});
   window.addEventListener('popstate',render);
   window.addEventListener('storage',e=>{if(e.key===notebookKey){notebookEntries=load(notebookKey,{});if(!Object.keys(notebookTypes).includes(new URL(location.href).searchParams.get('page')))render();return;}if(e.key===null||['recall.reviewed.v1','recall.bookmarks.v1','recall.projects.v1','recall.checklist.v1'].includes(e.key)){reviewed=load('recall.reviewed.v1',{});bookmarks=load('recall.bookmarks.v1',{});projects=load('recall.projects.v1',{});checklistDone=load('recall.checklist.v1',{});if(e.key===null){notebookEntries=load(notebookKey,{});notebookDrafts=load(draftKey,{});}syncBadges(false);render();}});
-  document.addEventListener('click',e=>{
-    const tab=e.target.closest('[data-glove-step]');
-    if(tab){const root=tab.closest('.glove-viz');if(root)setGloveStep(root,Number(tab.dataset.gloveStep));return;}
-    const nav=e.target.closest('[data-glove-nav]');
-    if(nav){const root=nav.closest('.glove-viz');if(!root)return;const cur=Number(root.dataset.step||1);setGloveStep(root,cur+(nav.dataset.gloveNav==='next'?1:-1));return;}
-    const winBtn=e.target.closest('[data-glove-win]');
-    if(winBtn){const root=winBtn.closest('.glove-viz');if(root)setGloveWindow(root,Number(winBtn.dataset.gloveWin));return;}
-    const winNav=e.target.closest('[data-glove-win-nav]');
-    if(winNav){const root=winNav.closest('.glove-viz');if(!root)return;const cur=Number(root.dataset.win||0);setGloveWindow(root,(cur+(winNav.dataset.gloveWinNav==='next'?1:-1)+9)%9);return;}
-    const coBtn=e.target.closest('[data-glove-cell]');
-    if(coBtn){
-      const root=coBtn.closest('.glove-viz');if(!root)return;
-      root.querySelectorAll('[data-glove-cell].is-selected').forEach(b=>b.classList.remove('is-selected'));
-      coBtn.classList.add('is-selected');
-      const note=root.querySelector('[data-glove-co-note]');
-      if(note)note.textContent=coBtn.dataset.gloveNote||'';
-    }
-  });
-  function setGloveStep(root,step){
-    const s=Math.max(1,Math.min(6,step));
-    root.dataset.step=String(s);
-    root.querySelectorAll('[data-glove-step]').forEach(b=>b.setAttribute('aria-selected',String(Number(b.dataset.gloveStep)===s)));
-    root.querySelectorAll('[data-glove-panel]').forEach(p=>p.classList.toggle('is-active',Number(p.dataset.glovePanel)===s));
-    const badge=root.querySelector('[data-glove-badge]');
-    if(badge)badge.textContent=`Step ${s} of 6`;
-    const prev=root.querySelector('[data-glove-nav="prev"]');
-    const next=root.querySelector('[data-glove-nav="next"]');
-    if(prev)prev.disabled=s<=1;
-    if(next)next.disabled=s>=6;
-  }
-  function setGloveWindow(root,idx){
-    const sents=[['I','drink','tea'],['I','drink','coffee'],['I','like','tea']];
-    const i=((idx%9)+9)%9;
-    root.dataset.win=String(i);
-    const sIdx=Math.floor(i/3),tIdx=i%3,words=sents[sIdx],center=words[tIdx],ctx=[];
-    if(tIdx>0)ctx.push(words[tIdx-1]);
-    if(tIdx<words.length-1)ctx.push(words[tIdx+1]);
-    root.querySelectorAll('[data-glove-win]').forEach(b=>{
-      const bi=Number(b.dataset.gloveWin),bs=Math.floor(bi/3),bt=bi%3;
-      b.classList.toggle('is-center',bi===i);
-      b.classList.toggle('is-ctx',bs===sIdx&&Math.abs(bt-tIdx)===1);
-    });
-    const note=root.querySelector('[data-glove-win-note]');
-    if(note)note.textContent=`Center word: "${center}" | Window (size = 1) neighbors: ${ctx.join(', ')} -> Co-occurrence pairs: ${ctx.map(c=>`(${center}, ${c})`).join(', ')}`;
-  }
   render();
 })();
