@@ -17,7 +17,7 @@ const topics = [
     "questions": [
       [
         "What is Word2Vec?",
-        "<p>Word2Vec is a neural network-based technique that converts words into dense numerical vectors (word embeddings) by learning the context in which words appear in a large text corpus.</p><p>Words with similar meanings or usage tend to have similar vector representations.</p><ul><li><strong>Core idea:</strong> Words that appear in similar surrounding contexts end up with similar vector representations.</li><li><strong>Semantic geometry:</strong> Vectors capture meaning and relationships (for example, <em>king</em> &minus; <em>man</em> + <em>woman</em> &approx; <em>queen</em>).</li><li><strong>Result:</strong> Each vocabulary word maps to a compact, reusable numerical vector.</li></ul><p><strong>Remember:</strong> Word2Vec turns words into dense vectors by learning from the company they keep.</p>"
+        "<p>Word2Vec is a neural network-based technique that converts words into dense numerical vectors (word embeddings) by learning the context in which words appear in a large text corpus.</p><p><strong>Real-life analogy:</strong></p><p>Socho ek bachha newspaper padh raha hai. Usse initially words ka meaning nahi pata, lekin woh repeatedly kuch sentences dekhta hai:</p><ul><li><em>I drink tea every morning.</em></li><li><em>I drink coffee every morning.</em></li><li><em>I drink milk every morning.</em></li></ul><p>Bachha samajhne lagta hai ki <em>tea</em>, <em>coffee</em> aur <em>milk</em> somehow related hain, kyunki ye similar context mein appear ho rahe hain. Word2Vec bhi isi principle par kaam karta hai: words ka context observe karke unki numerical representation learn karta hai.</p>"
       ],
       [
         "How do CBOW and Skip-gram differ in Word2Vec?",
