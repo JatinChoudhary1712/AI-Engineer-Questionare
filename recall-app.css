@@ -2022,6 +2022,13 @@ details[open] > summary > .chevron svg { transform: rotate(90deg); }
 }
 
 /* ==================== ANIMATED THEME TOGGLER (VIEW TRANSITION) ==================== */
+::view-transition,
+::view-transition-group(*),
+::view-transition-image-pair(*),
+::view-transition-old(*),
+::view-transition-new(*) {
+  pointer-events: none !important;
+}
 ::view-transition-old(root),
 ::view-transition-new(root) {
   animation: none;

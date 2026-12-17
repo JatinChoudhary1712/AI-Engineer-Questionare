@@ -58,6 +58,7 @@
     document.documentElement.style.colorScheme = resolved === 'dark' ? 'dark' : 'light';
     window.dispatchEvent(new Event('recall:theme'));
   };
+  let activeTransition = null;
   window.RecallTheme = {
     get current() { return document.documentElement.dataset.theme; },
     get mode() { return selected; },
@@ -72,8 +73,13 @@
       };
       const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (reduced || prevResolved === nextResolved || typeof document.startViewTransition !== 'function') {
+        if (activeTransition) { try { activeTransition.skipTransition(); } catch {} activeTransition = null; }
         commit();
         return;
+      }
+      if (activeTransition) {
+        try { activeTransition.skipTransition(); } catch {}
+        activeTransition = null;
       }
       const target = originEl || document.querySelector('.topbar-theme') || document.activeElement;
       let x = window.innerWidth / 2;
@@ -92,6 +98,10 @@
       const transition = document.startViewTransition(() => {
         commit();
       });
+      activeTransition = transition;
+      transition.finished.finally(() => {
+        if (activeTransition === transition) activeTransition = null;
+      });
       transition.ready.then(() => {
         document.documentElement.animate(
           {
@@ -101,7 +111,7 @@
             ]
           },
           {
-            duration: 1000,
+            duration: 550,
             easing: 'ease-in-out',
             pseudoElement: '::view-transition-new(root)'
           }

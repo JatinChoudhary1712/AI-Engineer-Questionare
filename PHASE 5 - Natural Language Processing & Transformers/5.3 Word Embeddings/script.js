@@ -4,7 +4,7 @@ const topics = [
     "questions": [
       [
         "What is a word embedding?",
-        "<p>A word embedding is a learned dense vector representing a word in a numerical space.</p><ul><li><strong>Learning:</strong> Training determines which relationships the coordinates capture.</li><li><strong>Similarity:</strong> Related usages may produce nearby vectors.</li><li><strong>Use:</strong> Supply numerical inputs or similarity features for downstream tasks.</li></ul><p><strong>Remember:</strong> An embedding is a learned representation, not a dictionary definition.</p>"
+        "<p>A <strong>word embedding</strong> is a dense numerical vector representation of a word that captures its semantic meaning, context, and relationships with other words.</p><ul><li><strong>Learning:</strong> Training determines which relationships the coordinates capture.</li><li><strong>Similarity:</strong> Related usages may produce nearby vectors.</li><li><strong>Use:</strong> Supply numerical inputs or similarity features for downstream tasks.</li></ul><p><strong>Remember:</strong> An embedding is a learned representation, not a dictionary definition.</p>"
       ],
       [
         "Why use embeddings instead of raw token IDs?",
@@ -16,8 +16,12 @@ const topics = [
     "title": "Word2Vec - CBOW vs Skip-gram",
     "questions": [
       [
-        "What is Word2Vec, and how do CBOW and Skip-gram differ?",
-        "<p>Word2Vec learns word vectors from local word-prediction tasks.</p><ul><li><strong>CBOW:</strong> Predict a target word using surrounding context words.</li><li><strong>Skip-gram:</strong> Predict surrounding context words using a target word.</li><li><strong>Result:</strong> Reuse learned vectors as static word representations.</li></ul><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Word2Vec variant</th><th scope=\"col\">Input signal</th><th scope=\"col\">Prediction target</th></tr></thead><tbody><tr><th scope=\"row\">CBOW</th><td>Surrounding context words</td><td>A target word</td></tr><tr><th scope=\"row\">Skip-gram</th><td>A target word</td><td>Surrounding context words</td></tr></tbody></table></div><p><strong>Remember:</strong> CBOW uses context to predict a word; Skip-gram uses a word to predict context.</p>"
+        "What is Word2Vec?",
+        "<p>Word2Vec is a neural network-based technique that converts words into dense numerical vectors (word embeddings) by learning the context in which words appear in a large text corpus.</p><p>Words with similar meanings or usage tend to have similar vector representations.</p><ul><li><strong>Core idea:</strong> Words that appear in similar surrounding contexts end up with similar vector representations.</li><li><strong>Semantic geometry:</strong> Vectors capture meaning and relationships (for example, <em>king</em> &minus; <em>man</em> + <em>woman</em> &approx; <em>queen</em>).</li><li><strong>Result:</strong> Each vocabulary word maps to a compact, reusable numerical vector.</li></ul><p><strong>Remember:</strong> Word2Vec turns words into dense vectors by learning from the company they keep.</p>"
+      ],
+      [
+        "How do CBOW and Skip-gram differ in Word2Vec?",
+        "<p>Word2Vec has two training architectures that flip the prediction direction between a target word and its surrounding context:</p><ul><li><strong>CBOW (Continuous Bag of Words):</strong> Predict a target word using its surrounding context words. Faster to train and works well for frequent words.</li><li><strong>Skip-gram:</strong> Predict surrounding context words using a single target word. Slower, but captures rare words better.</li></ul><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Word2Vec variant</th><th scope=\"col\">Input signal</th><th scope=\"col\">Prediction target</th></tr></thead><tbody><tr><th scope=\"row\">CBOW</th><td>Surrounding context words</td><td>A target word</td></tr><tr><th scope=\"row\">Skip-gram</th><td>A target word</td><td>Surrounding context words</td></tr></tbody></table></div><p><strong>Remember:</strong> CBOW uses context to predict a word; Skip-gram uses a word to predict context.</p>"
       ],
       [
         "Are Word2Vec vectors contextual embeddings?",

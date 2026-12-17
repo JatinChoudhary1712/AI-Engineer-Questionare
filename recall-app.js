@@ -37,8 +37,20 @@
     panel:'M15 18l-6-6 6-6'
   };
   const icon = name => `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[name]||paths.book}"/></svg>`;
+  const sheetById = new Map(sheets.map(s => [s.id, s]));
+  const qsByPhase = new Map();
+  const qsByChapter = new Map();
+  const qsByTopic = new Map();
+  for (const q of questions) {
+    if (!qsByPhase.has(q.phase)) qsByPhase.set(q.phase, []);
+    qsByPhase.get(q.phase).push(q);
+    if (!qsByChapter.has(q.chapterId)) qsByChapter.set(q.chapterId, []);
+    qsByChapter.get(q.chapterId).push(q);
+    if (!qsByTopic.has(q.topicId)) qsByTopic.set(q.topicId, []);
+    qsByTopic.get(q.topicId).push(q);
+  }
   const url = (view, extra={}) => {const separate=view==='phase'||(view==='resources'&&!extra.new&&!extra.edit);const u=separate?new URL(view==='phase'?'phase.html':'resources.html',root):new URL(home);if(!separate)u.searchParams.set('page',view);for(const [k,v] of Object.entries(extra))u.searchParams.set(k,v);return u.href;};
-  const questionURL = q => new URL(sheets.find(s=>s.id===q.chapterId).href+'?view=reading#'+q.id,root).href;
+  const questionURL = q => new URL((sheetById.get(q.chapterId)?.href||'')+'?view=reading#'+q.id,root).href;
   const sheetURL = s => new URL(s.href+'?view=reading',root).href;
   const load = (key,fallback) => {try {const value=JSON.parse(localStorage.getItem(key));return value&&typeof value==='object'&&!Array.isArray(value)?value:fallback;} catch{return fallback;}};
   let reviewed=load('recall.reviewed.v1',{}), bookmarks=load('recall.bookmarks.v1',{}), projects=load('recall.projects.v1',{}), checklistDone=load('recall.checklist.v1',{}), inferenceDone=load('recall.inference.v1',{});
@@ -187,7 +199,14 @@
   const badge = count => `<span class="availability ${count?'available':'upcoming'}">${count?'Available':'Coming Soon'}</span>`;
   const phaseName = p => p.id==='capstone'?'Capstone':`Phase ${p.id}`;
   const allNodes = c => [...c.topics.flatMap(t=>[t,...t.points]),...(c.supplements||[])];
-  const nodeQuestions = (c,t) => {const ids=new Set([t.id,...t.points.map(p=>p.id)]);return questions.filter(q=>q.chapterId===c.id&&ids.has(q.topicId));};
+  const nodeQuestions = (c,t) => {
+    const out = [];
+    for (const id of [t.id, ...t.points.map(p => p.id)]) {
+      const arr = qsByTopic.get(id);
+      if (arr) for (const q of arr) if (q.chapterId === c.id) out.push(q);
+    }
+    return out;
+  };
   document.body.classList.add('recall-app');
   if(!reading) document.body.classList.add('portal-page');
   try{if(localStorage.getItem('recall.sidebar-collapsed.v1')==='1')document.body.classList.add('sidebar-collapsed');}catch{}
@@ -289,21 +308,27 @@
   document.body.prepend(sidebar,header,scrim);document.body.append(announce,toastNotice);
   attachRubberBand(sidebar);
   const results=el('section','search-results');results.id='search-results';results.hidden=true;results.setAttribute('aria-label','Search results');global.append(results);
-  const searchIndex=[];
-  for(const p of data.phases) {
-    searchIndex.push({title:`${phaseName(p)} — ${p.title}`,context:'Roadmap',href:url('phase',{phase:p.id}),count:questions.filter(q=>q.phase===p.id).length});
-    for(const c of p.chapters){searchIndex.push({title:c.title,context:`${phaseName(p)} · ${p.title}`,href:url('phase',{phase:p.id,chapter:c.id}),count:questions.filter(q=>q.chapterId===c.id).length});
-      for(const t of allNodes(c))searchIndex.push({title:t.title,context:c.title,href:url('phase',{phase:p.id,chapter:c.id,topic:t.id}),count:nodeQuestions(c,t).length});
+  let searchIndex=null;
+  const getSearchIndex=()=>{
+    if(searchIndex)return searchIndex;
+    searchIndex=[];
+    for(const p of data.phases) {
+      searchIndex.push({title:`${phaseName(p)} — ${p.title}`,context:'Roadmap',href:url('phase',{phase:p.id}),count:(qsByPhase.get(p.id)||[]).length});
+      for(const c of p.chapters){searchIndex.push({title:c.title,context:`${phaseName(p)} · ${p.title}`,href:url('phase',{phase:p.id,chapter:c.id}),count:(qsByChapter.get(c.id)||[]).length});
+        for(const t of allNodes(c))searchIndex.push({title:t.title,context:c.title,href:url('phase',{phase:p.id,chapter:c.id,topic:t.id}),count:nodeQuestions(c,t).length});
+      }
+      for(const project of p.projects)searchIndex.push({title:project.title,context:`${phaseName(p)} · ${project.difficulty} project`,href:url('projects',{project:project.id}),project:true});
     }
-    for(const project of p.projects)searchIndex.push({title:project.title,context:`${phaseName(p)} · ${project.difficulty} project`,href:url('projects',{project:project.id}),project:true});
-  }
-  for(const q of questions)searchIndex.push({title:q.text,context:`${q.chapterId} ${sheets.find(s=>s.id===q.chapterId).title} · ${q.sourceTopic}`,href:questionURL(q),count:1});
+    for(const q of questions)searchIndex.push({title:q.text,context:`${q.chapterId} ${sheetById.get(q.chapterId)?.title||''} · ${q.sourceTopic}`,href:questionURL(q),count:1});
+    return searchIndex;
+  };
   let searchTimer;
+  searchInput.addEventListener('focus',()=>getSearchIndex(),{once:true});
   searchInput.addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{
     results.replaceChildren();const terms=searchInput.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
     results.hidden=!terms.length;searchInput.setAttribute('aria-expanded',String(Boolean(terms.length)));if(!terms.length)return;
     const personalResults=notebookItems().map(item=>({title:item.title,context:notebookTypes[item.category].title,searchText:[item.notes,item.content,item.source].join(' '),href:url(item.category,{item:item.id}),personal:true}));
-    const matches=searchIndex.concat(personalResults).filter(r=>terms.every(t=>(r.title+' '+r.context+' '+(r.searchText||'')).toLowerCase().includes(t)));
+    const matches=getSearchIndex().concat(personalResults).filter(r=>terms.every(t=>(r.title+' '+r.context+' '+(r.searchText||'')).toLowerCase().includes(t)));
     results.append(el('p','search-caption',`${matches.length} results${matches.length>40?' · showing first 40':''}`));
     if(!matches.length)results.append(el('p','empty-state','No results. Try another question, topic, or chapter.'));
     for(const r of matches.slice(0,40)){const a=el('a','search-result');a.href=r.href;a.innerHTML=`<span><strong>${esc(r.title)}</strong><small>${esc(r.context)}</small></span>${r.personal?'<span class="availability">Personal note</span>':r.project?'<span class="availability">Project</span>':badge(r.count)}`;results.append(a);}
@@ -1199,7 +1224,7 @@
   function render(){const params=new URL(location.href).searchParams;let view=params.get('page');if(!view)view=document.body.dataset.page||(document.body.dataset.phase?'roadmap':'overview');if(view!=='phase'&&!navItems.some(([k])=>k===view))view='overview';updateNav(view==='phase'?'roadmap':view);const sectionTitle=view==='phase'?'Roadmap Phase':navItems.find(([k])=>k===view)[1];topbarSection.innerHTML=`<span>Recall</span><small>/</small><span>${esc(sectionTitle)}</span>`;main.replaceChildren();main.classList.remove('resources-table-page','checklist-page','jobs-page','is-entering');void main.offsetWidth;main.classList.add('is-entering');document.title=sectionTitle+' | Recall';
     if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='inference')inferencePage();else if(view==='inference-map')inferenceMapPage();else if(view==='checklist')checklistPage();else if(view==='jobs')jobsPage();else if(view==='interview-experience')interviewExperiencePage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
   }
-  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const dest=new URL(a.href);if(dest.origin===home.origin&&dest.pathname===home.pathname&&dest.searchParams.has('page')){e.preventDefault();const go=()=>{history.pushState({},'',dest);closeDrawer();results.hidden=true;render();if(!dest.searchParams.has('topic')&&!dest.searchParams.has('project'))window.scrollTo(0,0);main.focus({preventScroll:true});};if(document.startViewTransition&&!reducedMotion())document.startViewTransition(go);else go();}});
+  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const dest=new URL(a.href);if(dest.origin===home.origin&&dest.pathname===home.pathname&&dest.searchParams.has('page')){e.preventDefault();history.pushState({},'',dest);closeDrawer();results.hidden=true;render();if(!dest.searchParams.has('topic')&&!dest.searchParams.has('project'))window.scrollTo(0,0);main.focus({preventScroll:true});}});
   window.addEventListener('popstate',render);
   window.addEventListener('storage',e=>{if(e.key===notebookKey){notebookEntries=load(notebookKey,{});if(!Object.keys(notebookTypes).includes(new URL(location.href).searchParams.get('page')))render();return;}if(e.key===null||['recall.reviewed.v1','recall.bookmarks.v1','recall.projects.v1','recall.checklist.v1'].includes(e.key)){reviewed=load('recall.reviewed.v1',{});bookmarks=load('recall.bookmarks.v1',{});projects=load('recall.projects.v1',{});checklistDone=load('recall.checklist.v1',{});if(e.key===null){notebookEntries=load(notebookKey,{});notebookDrafts=load(draftKey,{});}syncBadges(false);render();}});
   render();
