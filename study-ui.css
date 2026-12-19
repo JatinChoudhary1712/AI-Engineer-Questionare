@@ -2133,6 +2133,10 @@ dialog.mobile-navigation[open] {
   --mha-purple-bg: rgba(139, 92, 246, 0.12);
   --mha-purple-bd: rgba(124, 58, 237, 0.4);
   --mha-purple-ink: #5b21b6;
+  --mha-amber-bg: rgba(245, 158, 11, 0.14);
+  --mha-amber-bd: rgba(217, 119, 6, 0.42);
+  --mha-amber-ink: #92400e;
+  box-sizing: border-box;
   margin: 14px 0;
   padding: 16px;
   border-radius: var(--ui-radius-lg);
@@ -2140,6 +2144,12 @@ dialog.mobile-navigation[open] {
   background: var(--ui-surface);
   color: var(--ui-ink);
   font-family: var(--ui-font);
+}
+
+.mha-box *,
+.mha-box *::before,
+.mha-box *::after {
+  box-sizing: border-box;
 }
 
 :root[data-theme="dark"] .mha-box {
@@ -2152,6 +2162,9 @@ dialog.mobile-navigation[open] {
   --mha-purple-bg: rgba(167, 139, 250, 0.16);
   --mha-purple-bd: rgba(167, 139, 250, 0.4);
   --mha-purple-ink: #ddd6fe;
+  --mha-amber-bg: rgba(251, 191, 36, 0.14);
+  --mha-amber-bd: rgba(251, 191, 36, 0.4);
+  --mha-amber-ink: #fcd34d;
 }
 
 :root[data-theme="eye"] .mha-box {
@@ -2164,6 +2177,9 @@ dialog.mobile-navigation[open] {
   --mha-purple-bg: rgba(109, 40, 217, 0.11);
   --mha-purple-bd: rgba(109, 40, 217, 0.35);
   --mha-purple-ink: #4c1d95;
+  --mha-amber-bg: rgba(180, 83, 9, 0.12);
+  --mha-amber-bd: rgba(180, 83, 9, 0.36);
+  --mha-amber-ink: #78350f;
 }
 
 .mha-heads {
@@ -2244,6 +2260,7 @@ dialog.mobile-navigation[open] {
 .mha-block--purple { background: var(--mha-purple-bg); border-color: var(--mha-purple-bd); color: var(--mha-purple-ink); }
 .mha-block--blue { background: var(--mha-blue-bg); border-color: var(--mha-blue-bd); color: var(--mha-blue-ink); }
 .mha-block--green { background: var(--mha-green-bg); border-color: var(--mha-green-bd); color: var(--mha-green-ink); }
+.mha-block--amber { background: var(--mha-amber-bg); border-color: var(--mha-amber-bd); color: var(--mha-amber-ink); }
 
 .mha-block-title {
   font-size: 0.9rem;
@@ -2252,7 +2269,8 @@ dialog.mobile-navigation[open] {
 
 .mha-block-sub {
   font-size: 0.78rem;
-  color: var(--ui-muted);
+  color: inherit;
+  opacity: 0.85;
   margin-top: 2px;
 }
 
