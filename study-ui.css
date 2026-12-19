@@ -2121,3 +2121,170 @@ dialog.mobile-navigation[open] {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Multi-Head Attention adaptive diagrams (.mha-*) */
+.mha-box {
+  --mha-green-bg: rgba(16, 185, 129, 0.14);
+  --mha-green-bd: rgba(5, 150, 105, 0.42);
+  --mha-green-ink: #065f46;
+  --mha-blue-bg: rgba(37, 99, 235, 0.11);
+  --mha-blue-bd: rgba(37, 99, 235, 0.42);
+  --mha-blue-ink: #1e40af;
+  --mha-purple-bg: rgba(139, 92, 246, 0.12);
+  --mha-purple-bd: rgba(124, 58, 237, 0.4);
+  --mha-purple-ink: #5b21b6;
+  margin: 14px 0;
+  padding: 16px;
+  border-radius: var(--ui-radius-lg);
+  border: 1px solid var(--ui-line);
+  background: var(--ui-surface);
+  color: var(--ui-ink);
+  font-family: var(--ui-font);
+}
+
+:root[data-theme="dark"] .mha-box {
+  --mha-green-bg: rgba(16, 185, 129, 0.16);
+  --mha-green-bd: rgba(52, 211, 153, 0.4);
+  --mha-green-ink: #6ee7b7;
+  --mha-blue-bg: rgba(59, 130, 246, 0.16);
+  --mha-blue-bd: rgba(96, 165, 250, 0.42);
+  --mha-blue-ink: #93c5fd;
+  --mha-purple-bg: rgba(167, 139, 250, 0.16);
+  --mha-purple-bd: rgba(167, 139, 250, 0.4);
+  --mha-purple-ink: #ddd6fe;
+}
+
+:root[data-theme="eye"] .mha-box {
+  --mha-green-bg: rgba(21, 128, 61, 0.13);
+  --mha-green-bd: rgba(21, 128, 61, 0.38);
+  --mha-green-ink: #14532d;
+  --mha-blue-bg: rgba(37, 99, 235, 0.1);
+  --mha-blue-bd: rgba(37, 99, 235, 0.38);
+  --mha-blue-ink: #1e3a8a;
+  --mha-purple-bg: rgba(109, 40, 217, 0.11);
+  --mha-purple-bd: rgba(109, 40, 217, 0.35);
+  --mha-purple-ink: #4c1d95;
+}
+
+.mha-heads {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mha-head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: var(--ui-radius);
+  border: 1px solid var(--ui-line);
+  background: var(--ui-bg);
+  flex-wrap: wrap;
+}
+
+.mha-head-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mha-head-name {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ui-ink);
+}
+
+.mha-head-q {
+  font-size: 0.78rem;
+  color: var(--ui-muted);
+}
+
+.mha-pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mha-pill {
+  padding: 5px 12px;
+  border-radius: var(--ui-radius-sm);
+  border: 1.5px solid var(--ui-line);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.mha-pill--green { background: var(--mha-green-bg); border-color: var(--mha-green-bd); color: var(--mha-green-ink); }
+.mha-pill--blue { background: var(--mha-blue-bg); border-color: var(--mha-blue-bd); color: var(--mha-blue-ink); }
+.mha-pill--purple { background: var(--mha-purple-bg); border-color: var(--mha-purple-bd); color: var(--mha-purple-ink); }
+
+.mha-link {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ui-muted);
+}
+
+.mha-flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.mha-block {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: var(--ui-radius);
+  border: 1.5px solid var(--ui-line);
+  background: var(--ui-bg);
+  text-align: center;
+}
+
+.mha-block--purple { background: var(--mha-purple-bg); border-color: var(--mha-purple-bd); color: var(--mha-purple-ink); }
+.mha-block--blue { background: var(--mha-blue-bg); border-color: var(--mha-blue-bd); color: var(--mha-blue-ink); }
+.mha-block--green { background: var(--mha-green-bg); border-color: var(--mha-green-bd); color: var(--mha-green-ink); }
+
+.mha-block-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.mha-block-sub {
+  font-size: 0.78rem;
+  color: var(--ui-muted);
+  margin-top: 2px;
+}
+
+.mha-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+
+.mha-head-card {
+  padding: 10px 8px;
+  border-radius: var(--ui-radius);
+  border: 1.5px solid var(--mha-blue-bd);
+  background: var(--mha-blue-bg);
+  color: var(--mha-blue-ink);
+  text-align: center;
+}
+
+.mha-head-card strong {
+  display: block;
+  font-size: 0.86rem;
+}
+
+.mha-head-card span {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--ui-answer);
+  margin-top: 3px;
+}
+
+@media (max-width: 560px) {
+  .mha-box { padding: 12px; }
+  .mha-grid { grid-template-columns: 1fr; }
+}
