@@ -60,7 +60,7 @@ const topics = [
       ],
       [
         "Do different attention heads always learn clearly different linguistic roles?",
-        "<p>No; separate projections allow specialization but do not guarantee distinct interpretable roles.</p><ul><li><strong>Possibility:</strong> A head may emphasize position, syntax, or another useful pattern.</li><li><strong>Overlap:</strong> Different heads can learn similar or redundant behavior.</li><li><strong>Interpretation:</strong> Inspect behavior instead of assigning fixed meanings to heads.</li></ul><p><strong>Remember:</strong> Separate heads allow diversity; they do not guarantee neat explanations.</p>"
+        "<p><strong>1. What does the question mean?</strong></p><p>Kya multi-head attention mein har individual attention head kisi particular linguistic relationship, jaise grammar, pronoun reference, ya word position ko capture karne mein specialized hota hai?</p><p><strong>2. General Answer</strong></p><p><strong>No.</strong> Different attention heads may specialize in different linguistic patterns, but having a unique and clearly defined role is not guaranteed.</p><ul><li><strong>Possibility:</strong> A head may emphasize position, syntax, or another useful pattern.</li><li><strong>Overlap:</strong> Different heads can learn similar or redundant behavior.</li><li><strong>Interpretation:</strong> Inspect behavior instead of assigning fixed meanings to heads.</li></ul><p><strong>Remember:</strong> Separate heads allow diversity; they do not guarantee neat explanations.</p>"
       ]
     ]
   },
