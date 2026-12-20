@@ -486,6 +486,102 @@
     const st=root.querySelector('[data-ar-status]');
     if(st){st.hidden=!done;st.textContent=done?'Generation complete: <EOS> token selected.':'';}
   }
+  const SAMP_DIST=[['Tea',45],['Coffee',35],['Water',15],['Milk',4],['Car',1]];
+  function updateTopK(root,k){
+    const K=Math.max(1,Math.min(5,Number(k)||3));
+    const valEl=root.querySelector('[data-topk-val]');
+    if(valEl)valEl.textContent=String(K);
+    const eligible=SAMP_DIST.slice(0,K);
+    const sum=eligible.reduce((a,b)=>a+b[1],0);
+    root.querySelectorAll('[data-topk-row]').forEach(row=>{
+      const idx=Number(row.dataset.topkRow);
+      const isIn=idx<K;
+      row.classList.toggle('is-out',!isIn);
+      const icon=row.querySelector('.topk-icon');
+      if(icon)icon.textContent=isIn?'✓':'✕';
+      const ren=row.querySelector('[data-topk-renorm]');
+      if(ren){
+        if(isIn){const p=SAMP_DIST[idx][1];ren.textContent=`→ ${(p/sum*100).toFixed(1)}%`;}
+        else ren.textContent='';
+      }
+    });
+    const list=root.querySelector('[data-topk-list]');
+    if(list)list.textContent=eligible.map(d=>d[0]).join(', ');
+    const sumEl=root.querySelector('[data-topk-sum]');
+    if(sumEl)sumEl.textContent=`Original sum: ${sum}% → Renormalized: 100%`;
+  }
+  function getTopPState(p){
+    const threshold=Number(p);
+    const eps=1e-9;
+    let cum=0,crossed=false;
+    const rows=SAMP_DIST.map(([tok,pct])=>{
+      cum+=pct;
+      const included=!crossed;
+      if(!crossed&&cum/100>=threshold-eps)crossed=true;
+      return {tok,pct,cum,included};
+    });
+    const inc=rows.filter(r=>r.included);
+    const total=inc.reduce((a,r)=>a+r.pct,0);
+    return {threshold,rows,inc,total};
+  }
+  function updateTopP(root,p,pickedTok){
+    const {threshold,rows,inc,total}=getTopPState(p);
+    const valEl=root.querySelector('[data-topp-val]');
+    if(valEl)valEl.textContent=`${threshold.toFixed(2)} (${Math.round(threshold*100)}%)`;
+    const marker=root.querySelector('[data-topp-marker]');
+    if(marker)marker.style.left=`${Math.max(0,Math.min(100,threshold*100))}%`;
+    const mTag=root.querySelector('[data-topp-mtag]');
+    if(mTag)mTag.textContent=`${Math.round(threshold*100)}%`;
+    root.querySelectorAll('[data-topp-seg]').forEach(seg=>{
+      const tok=seg.dataset.toppSeg;
+      const r=rows.find(x=>x.tok===tok);
+      if(!r)return;
+      seg.classList.toggle('is-out',!r.included);
+      seg.classList.toggle('is-picked',Boolean(pickedTok&&tok===pickedTok));
+    });
+    const tbody=root.querySelector('[data-topp-tbody]');
+    if(tbody){
+      tbody.innerHTML=rows.map(r=>`<tr><td><strong>${r.tok}</strong></td><td>${r.pct}%</td><td>${r.cum}%</td><td><span class="topp-status ${r.included?'topp-status--in':'topp-status--out'}">${r.included?'Included':'Excluded'}</span></td></tr>`).join('');
+    }
+    const cand=root.querySelector('[data-topp-cands]');
+    if(cand)cand.textContent=inc.map(r=>r.tok).join(', ');
+    const totEl=root.querySelector('[data-topp-total]');
+    if(totEl)totEl.textContent=`${total}%`;
+    const cntEl=root.querySelector('[data-topp-count]');
+    if(cntEl)cntEl.textContent=String(inc.length);
+    const renBox=root.querySelector('[data-topp-renorm]');
+    if(renBox){
+      renBox.innerHTML=inc.map(r=>{
+        const np=(r.pct/total)*100;
+        const picked=pickedTok&&r.tok===pickedTok;
+        return `<div class="topp-renorm-row${picked?' is-picked':''}"><span class="ar-bar-tok">${r.tok}</span><div class="ar-bar-track"><div class="ar-bar-fill is-top" style="width:${np.toFixed(1)}%;"></div></div><span style="text-align:right;font-variant-numeric:tabular-nums;">${r.pct}% &rarr; <strong>${np.toFixed(1)}%</strong></span></div>`;
+      }).join('');
+    }
+    const msg=root.querySelector('[data-topp-msg]');
+    if(msg)msg.textContent=pickedTok?`Sampled token: ${pickedTok}`:'';
+  }
+  document.addEventListener('input',e=>{
+    const tk=e.target.closest('[data-topk-slider]');
+    if(tk){const root=tk.closest('.topk-viz');if(root)updateTopK(root,tk.value);return;}
+    const tp=e.target.closest('[data-topp-slider]');
+    if(tp){const root=tp.closest('.topp-viz');if(root)updateTopP(root,tp.value,null);}
+  });
+  document.addEventListener('click',e=>{
+    const btn=e.target.closest('[data-topp-action]');
+    if(!btn)return;
+    const root=btn.closest('.topp-viz');if(!root)return;
+    const slider=root.querySelector('[data-topp-slider]');
+    if(btn.dataset.toppAction==='reset'){
+      if(slider)slider.value='0.80';
+      updateTopP(root,0.80,null);
+      return;
+    }
+    const p=slider?Number(slider.value):0.80;
+    const {inc,total}=getTopPState(p);
+    let r=Math.random()*total,acc=0,picked=inc[inc.length-1].tok;
+    for(const item of inc){acc+=item.pct;if(r<=acc){picked=item.tok;break;}}
+    updateTopP(root,p,picked);
+  });
   function updateDecFreq(root,mode){
     const counts=root.dataset.counts?JSON.parse(root.dataset.counts):{greedy:{Tea:0,Coffee:0,Water:0,Milk:0},sampling:{Tea:0,Coffee:0,Water:0,Milk:0}};
     const total=Number(root.dataset[mode]||0);
