@@ -774,7 +774,7 @@
       "bullet": "Perplexity - evaluating language models",
       "type": "conceptual",
       "question": "Does lower perplexity guarantee better factual or helpful answers?",
-      "answer": "<p>No; predicting reference text well is different from meeting every product-quality goal.</p><ul><li><strong>Factuality:</strong> A likely continuation can still contain incorrect claims.</li><li><strong>Helpfulness:</strong> Following a user's needs requires evaluation beyond token likelihood.</li><li><strong>Scope:</strong> Use perplexity with task metrics and human assessment where appropriate.</li></ul><p><strong>Remember:</strong> Good likelihood is useful evidence, not a complete quality verdict.</p>"
+      "answer": "<p><strong>No.</strong> Perplexity measures how well a model predicts tokens, not whether those tokens represent correct information.</p><p><strong>1. Analogy</strong></p><div class=\"example\"><p style=\"margin:0 0 6px 0;\">Imagine two students:</p><ul style=\"margin:0;\"><li><strong>Student A:</strong> Fluent English bolta hai, lekin confidently wrong information deta hai.</li><li><strong>Student B:</strong> Thoda hesitate karta hai, lekin correct information deta hai.</li></ul></div><ul><li><strong>Factuality:</strong> A likely continuation can still contain incorrect claims.</li><li><strong>Helpfulness:</strong> Following a user's needs requires evaluation beyond token likelihood.</li><li><strong>Scope:</strong> Use perplexity with task metrics and human assessment where appropriate.</li></ul><p><strong>Remember:</strong> Good likelihood is useful evidence, not a complete quality verdict.</p>"
     },
     {
       "id": 83,
