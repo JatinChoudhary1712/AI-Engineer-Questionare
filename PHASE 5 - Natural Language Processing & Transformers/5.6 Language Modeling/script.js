@@ -64,7 +64,7 @@ const topics = [
       ],
       [
         "How do top-k and top-p sampling differ?",
-        "<p>Top-k fixes the number of candidates; top-p adapts that number to the distribution.</p><ul><li><strong>Fixed count:</strong> Top-k can retain many or few probability-mass units depending on the scores.</li><li><strong>Adaptive set:</strong> Top-p retains enough leading candidates to meet the probability threshold.</li><li><strong>Selection:</strong> Sample from the retained set after the appropriate normalization.</li></ul><p><strong>Remember:</strong> Top-k fixes a count; top-p fixes a probability-mass target.</p>"
+        "<p><strong>Top-K</strong> controls <em>how many tokens</em> are considered, whereas <strong>Top-P</strong> controls <em>how much cumulative probability</em> is considered.</p><p><strong>1. Analogy</strong></p><div class=\"example\"><p style=\"margin:0 0 6px 0;\">Imagine a teacher is selecting students for a competition:</p><ul style=\"margin:0;\"><li><strong>Top-K:</strong> Select exactly the top 3 students, regardless of their marks.</li><li><strong>Top-P:</strong> Keep selecting the highest-scoring students until their combined share of the total marks reaches 90%.</li></ul></div><ul><li><strong>Fixed count:</strong> Top-k can retain many or few probability-mass units depending on the scores.</li><li><strong>Adaptive set:</strong> Top-p retains enough leading candidates to meet the probability threshold.</li><li><strong>Selection:</strong> Sample from the retained set after the appropriate normalization.</li></ul><p><strong>Remember:</strong> Top-k fixes a count; top-p fixes a probability-mass target.</p>"
       ]
     ]
   },
