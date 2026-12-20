@@ -385,8 +385,53 @@
       coBtn.classList.add('is-selected');
       const note=root.querySelector('[data-glove-co-note]');
       if(note)note.textContent=coBtn.dataset.gloveNote||'';
+      return;
+    }
+    const decBtn=e.target.closest('[data-dec-action]');
+    if(decBtn){
+      const root=decBtn.closest('.dec-viz');if(!root)return;
+      const act=decBtn.dataset.decAction;
+      if(act==='reset'){
+        root.dataset.greedy='0';root.dataset.sampling='0';
+        root.dataset.counts=JSON.stringify({greedy:{Tea:0,Coffee:0,Water:0,Milk:0},sampling:{Tea:0,Coffee:0,Water:0,Milk:0}});
+        root.querySelectorAll('.dec-seg').forEach(s=>s.classList.remove('is-highlighted'));
+        root.querySelectorAll('[data-dec-log]').forEach(l=>{l.innerHTML='<span class="dec-empty">Click Run to generate tokens.</span>';});
+        updateDecFreq(root,'greedy');updateDecFreq(root,'sampling');
+        return;
+      }
+      const dist=[['Tea',0.45],['Coffee',0.35],['Water',0.15],['Milk',0.05]];
+      let picked='Tea';
+      if(act==='sampling'){
+        let r=Math.random(),acc=0;
+        for(const [tok,p] of dist){acc+=p;if(r<=acc){picked=tok;break;}}
+      }
+      const counts=root.dataset.counts?JSON.parse(root.dataset.counts):{greedy:{Tea:0,Coffee:0,Water:0,Milk:0},sampling:{Tea:0,Coffee:0,Water:0,Milk:0}};
+      const n=Number(root.dataset[act]||0)+1;
+      root.dataset[act]=String(n);
+      counts[act][picked]=(counts[act][picked]||0)+1;
+      root.dataset.counts=JSON.stringify(counts);
+      root.querySelectorAll('.dec-seg').forEach(s=>s.classList.toggle('is-highlighted',s.dataset.decTok===picked));
+      const log=root.querySelector(`[data-dec-log="${act}"]`);
+      if(log){
+        const empty=log.querySelector('.dec-empty');if(empty)empty.remove();
+        const item=document.createElement('div');item.className='dec-attempt';
+        item.innerHTML=`<span>Attempt ${n}</span><strong>${picked}</strong>`;
+        log.prepend(item);
+      }
+      updateDecFreq(root,act);
     }
   });
+  function updateDecFreq(root,mode){
+    const counts=root.dataset.counts?JSON.parse(root.dataset.counts):{greedy:{Tea:0,Coffee:0,Water:0,Milk:0},sampling:{Tea:0,Coffee:0,Water:0,Milk:0}};
+    const total=Number(root.dataset[mode]||0);
+    const box=root.querySelector(`[data-dec-freq="${mode}"]`);if(!box)return;
+    for(const tok of ['Tea','Coffee','Water','Milk']){
+      const c=counts[mode]?.[tok]||0;
+      const pct=total?Math.round((c/total)*100):0;
+      const cell=box.querySelector(`[data-dec-f="${tok}"]`);
+      if(cell)cell.textContent=`${c} (${pct}%)`;
+    }
+  }
   if(reading){
     updateNav('roadmap');
     topbarSection.innerHTML=`<span>Phase ${current.phase}</span><small>/</small><span>${esc(current.id)} ${esc(current.title)}</span>`;
