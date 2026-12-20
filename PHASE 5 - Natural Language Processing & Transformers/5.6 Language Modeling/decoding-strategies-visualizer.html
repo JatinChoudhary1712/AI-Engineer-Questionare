@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLM Decoding Strategies — Greedy, Sampling &amp; Beam Search</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f8fafc;
+    --line: #e2e8f0;
+    --text: #0f172a;
+    --muted: #64748b;
+    --green: #16a34a;
+    --green-bg: #dcfce7;
+    --green-ink: #14532d;
+    --blue: #2563eb;
+    --blue-bg: #dbeafe;
+    --blue-ink: #1e3a8a;
+    --purple: #7c3aed;
+    --purple-bg: #ede9fe;
+    --grey: #94a3b8;
+    --grey-bg: #f1f5f9;
+    --grey-line: #cbd5e1;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 20px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font: 14px/1.5 Inter, system-ui, -apple-system, sans-serif;
+  }
+  main { max-width: 960px; margin: 0 auto; }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .prob-editor {
+    background: var(--surface);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .pe-group {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .pe-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    margin: 0 0 8px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+  }
+  .pe-row {
+    display: grid;
+    grid-template-columns: 56px 1fr 44px;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+    font-size: 13px;
+  }
+  .pe-row:last-child { margin-bottom: 0; }
+  .pe-row input[type="range"] { width: 100%; accent-color: var(--blue); cursor: pointer; }
+  .pe-row span.pct { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; color: var(--blue-ink); }
+  .tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .tab {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 8px 14px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .tab.is-active {
+    background: var(--blue-bg);
+    border-color: var(--blue);
+    color: var(--blue-ink);
+  }
+  .toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .btn-group { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  button.btn {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  button.btn:hover:not(:disabled) { background: var(--surface); }
+  button.btn:disabled { opacity: .45; cursor: not-allowed; }
+  button.btn.primary {
+    background: var(--green);
+    border-color: var(--green);
+    color: #ffffff;
+  }
+  button.btn.primary:hover:not(:disabled) { background: #15803d; }
+  .beam-ctrl {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 5px 10px;
+  }
+  .beam-ctrl input[type="range"] { width: 90px; accent-color: var(--blue); }
+  .output-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    margin-top: 12px;
+    font-size: 13.5px;
+  }
+  .output-bar strong { color: var(--green-ink); }
+  .tree-wrap { width: 100%; overflow-x: auto; }
+  svg.tree { display: block; width: 100%; min-width: 600px; height: auto; }
+  .samp-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 14px;
+    align-items: start;
+  }
+  .bar-panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px;
+  }
+  .bar-panel h3 { margin: 0 0 10px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .bar-row {
+    display: grid;
+    grid-template-columns: 60px 1fr 44px;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 13px;
+  }
+  .bar-row:last-child { margin-bottom: 0; }
+  .bar-track { height: 22px; background: var(--grey-bg); border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+  .bar-fill { height: 100%; border-radius: 7px; transition: width .2s ease; }
+  .bar-fill.hot { background: #93c5fd; }
+  .bar-fill.cold { background: #c4b5fd; }
+  .bar-fill.sub { background: #cbd5e1; }
+  .bar-fill.picked { background: var(--green); }
+  .freq-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .freq-table th, .freq-table td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; font-variant-numeric: tabular-nums; }
+  .freq-table th { color: var(--muted); font-size: 11.5px; text-transform: uppercase; }
+  .badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+  .badge.green { background: var(--green-bg); color: var(--green-ink); }
+  .badge.blue { background: var(--blue-bg); color: var(--blue-ink); }
+  .badge.grey { background: var(--grey-bg); color: var(--muted); }
+  .panel[hidden] { display: none; }
+  .caption { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); }
+  @media (max-width: 720px) {
+    .prob-editor { grid-template-columns: 1fr; }
+    .samp-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="card prob-editor" aria-label="Adjustable token probabilities">
+    <div class="pe-group">
+      <div class="pe-title">Step 1: After "I like"</div>
+      <div class="pe-row"><span>hot</span><input type="range" min="1" max="99" value="60" data-prob="s1_hot"><span class="pct" id="p-s1_hot">60%</span></div>
+      <div class="pe-row"><span>cold</span><input type="range" min="1" max="99" value="40" data-prob="s1_cold"><span class="pct" id="p-s1_cold">40%</span></div>
+    </div>
+    <div class="pe-group">
+      <div class="pe-title">Step 2: After "hot"</div>
+      <div class="pe-row"><span>tea</span><input type="range" min="1" max="99" value="55" data-prob="h_tea"><span class="pct" id="p-h_tea">55%</span></div>
+      <div class="pe-row"><span>coffee</span><input type="range" min="1" max="99" value="45" data-prob="h_coffee"><span class="pct" id="p-h_coffee">45%</span></div>
+    </div>
+    <div class="pe-group">
+      <div class="pe-title">Step 2: After "cold"</div>
+      <div class="pe-row"><span>water</span><input type="range" min="1" max="99" value="90" data-prob="c_water"><span class="pct" id="p-c_water">90%</span></div>
+      <div class="pe-row"><span>juice</span><input type="range" min="1" max="99" value="10" data-prob="c_juice"><span class="pct" id="p-c_juice">10%</span></div>
+    </div>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Decoding strategy">
+    <button type="button" class="tab is-active" role="tab" aria-selected="true" data-tab="greedy">1. Greedy Decoding</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" data-tab="sampling">2. Sampling</button>
+    <button type="button" class="tab" role="tab" aria-selected="false" data-tab="beam">3. Beam Search</button>
+  </div>
+
+  <!-- 1. GREEDY -->
+  <section class="card panel" id="panel-greedy" role="tabpanel">
+    <div class="toolbar">
+      <div class="btn-group">
+        <button type="button" class="btn primary" id="g-run">Run Animation</button>
+        <button type="button" class="btn" id="g-next">Next Step</button>
+        <button type="button" class="btn" id="g-reset">Reset</button>
+      </div>
+      <span class="badge grey" id="g-step-badge">Step 0 of 2</span>
+    </div>
+    <div class="tree-wrap"><svg id="g-svg" class="tree" viewBox="0 0 800 320" role="img" aria-label="Greedy decoding probability tree"></svg></div>
+    <div class="output-bar">
+      <span>Generated sequence: <strong id="g-out">"I like"</strong></span>
+      <span>Cumulative probability: <strong id="g-prob">100.0%</strong></span>
+    </div>
+    <p class="caption">Greedy decoding picks the highest-probability token at each step without checking alternative paths.</p>
+  </section>
+
+  <!-- 2. SAMPLING -->
+  <section class="card panel" id="panel-sampling" role="tabpanel" hidden>
+    <div class="toolbar">
+      <div class="btn-group">
+        <button type="button" class="btn primary" id="s-sample">Sample Full Sequence</button>
+        <button type="button" class="btn" id="s-10">Sample ×10</button>
+        <button type="button" class="btn" id="s-next">Next Step</button>
+        <button type="button" class="btn" id="s-reset">Reset</button>
+      </div>
+      <span class="badge grey" id="s-runs-badge">0 runs</span>
+    </div>
+    <div class="samp-grid">
+      <div class="bar-panel">
+        <h3>Step 1: Next token after "I like"</h3>
+        <div id="s-bars-1"></div>
+        <h3 style="margin-top:14px;">Step 2: Next token after <span id="s-s2-ctx">"…"</span></h3>
+        <div id="s-bars-2"></div>
+      </div>
+      <div class="bar-panel">
+        <h3>Sequence Frequencies</h3>
+        <table class="freq-table">
+          <thead><tr><th>Sequence</th><th>Expected</th><th>Observed</th></tr></thead>
+          <tbody id="s-freq"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="output-bar">
+      <span>Last sequence: <strong id="s-out">"I like"</strong></span>
+      <span>Cumulative probability: <strong id="s-prob">—</strong></span>
+    </div>
+    <p class="caption">Higher-probability tokens are more likely to be picked, but lower-probability sequences can still be sampled.</p>
+  </section>
+
+  <!-- 3. BEAM SEARCH -->
+  <section class="card panel" id="panel-beam" role="tabpanel" hidden>
+    <div class="toolbar">
+      <div class="btn-group">
+        <button type="button" class="btn primary" id="b-run">Run Animation</button>
+        <button type="button" class="btn" id="b-next">Next Step</button>
+        <button type="button" class="btn" id="b-reset">Reset</button>
+        <label class="beam-ctrl">Beam width: <input type="range" id="b-width" min="1" max="4" step="1" value="2"><span id="b-width-val">2</span></label>
+      </div>
+      <span class="badge grey" id="b-step-badge">Step 0 of 2</span>
+    </div>
+    <div class="tree-wrap"><svg id="b-svg" class="tree" viewBox="0 0 800 320" role="img" aria-label="Beam search probability tree"></svg></div>
+    <div class="output-bar">
+      <span>Winning sequence: <strong id="b-out">"I like"</strong></span>
+      <span>Cumulative probability: <strong id="b-prob">100.0%</strong></span>
+    </div>
+    <p class="caption">Green = winning path, Blue = retained in beam, Grey = pruned. Adjust beam width (1–4) to see how keeping more candidates changes the result.</p>
+  </section>
+</main>
+
+<script>
+'use strict';
+(() => {
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+  const raw = { s1_hot: 60, s1_cold: 40, h_tea: 55, h_coffee: 45, c_water: 90, c_juice: 10 };
+  const norm = (a, b) => { const s = a + b || 1; return [a / s, b / s]; };
+  const getP = () => {
+    const [hot, cold] = norm(raw.s1_hot, raw.s1_cold);
+    const [tea, coffee] = norm(raw.h_tea, raw.h_coffee);
+    const [water, juice] = norm(raw.c_water, raw.c_juice);
+    return { hot, cold, tea, coffee, water, juice };
+  };
+  const pct = x => (x * 100).toFixed(x * 100 % 1 === 0 ? 0 : 1) + '%';
+  const $ = id => document.getElementById(id);
+
+  function updateProbLabels() {
+    const p = getP();
+    $('p-s1_hot').textContent = pct(p.hot);
+    $('p-s1_cold').textContent = pct(p.cold);
+    $('p-h_tea').textContent = pct(p.tea);
+    $('p-h_coffee').textContent = pct(p.coffee);
+    $('p-c_water').textContent = pct(p.water);
+    $('p-c_juice').textContent = pct(p.juice);
+  }
+
+  function svgEl(tag, attrs, text) {
+    const el = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs || {})) el.setAttribute(k, String(v));
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+
+  function addMarkers(svg) {
+    const defs = svgEl('defs');
+    for (const [id, color] of [['mg', '#16a34a'], ['mb', '#2563eb'], ['mm', '#cbd5e1']]) {
+      const m = svgEl('marker', { id, viewBox: '0 0 10 10', refX: 8, refY: 5, markerWidth: 6, markerHeight: 6, orient: 'auto' });
+      m.append(svgEl('path', { d: 'M0 1 L10 5 L0 9 z', fill: color }));
+      defs.append(m);
+    }
+    svg.append(defs);
+  }
+
+  function drawNode(svg, x, y, w, h, title, sub, state) {
+    const styles = {
+      input:  { fill: '#eff6ff', stroke: '#3b82f6', ink: '#1e3a8a', sub: '#2563eb', sw: 2 },
+      green:  { fill: '#dcfce7', stroke: '#16a34a', ink: '#14532d', sub: '#15803d', sw: 2.5 },
+      blue:   { fill: '#dbeafe', stroke: '#2563eb', ink: '#1e3a8a', sub: '#1d4ed8', sw: 2 },
+      grey:   { fill: '#f1f5f9', stroke: '#cbd5e1', ink: '#64748b', sub: '#94a3b8', sw: 1.5 },
+      hidden: { fill: '#f8fafc', stroke: '#e2e8f0', ink: '#94a3b8', sub: '#94a3b8', sw: 1.5 }
+    }[state] || { fill: '#f8fafc', stroke: '#cbd5e1', ink: '#334155', sub: '#64748b', sw: 1.5 };
+    svg.append(svgEl('rect', { x, y, width: w, height: h, rx: 10, fill: styles.fill, stroke: styles.stroke, 'stroke-width': styles.sw }));
+    svg.append(svgEl('text', { x: x + w / 2, y: y + (sub ? 22 : h / 2 + 5), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: styles.ink }, title));
+    if (sub) svg.append(svgEl('text', { x: x + w / 2, y: y + 40, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 600, fill: styles.sub }, sub));
+  }
+
+  function drawEdge(svg, x1, y1, x2, y2, state) {
+    const color = state === 'green' ? '#16a34a' : state === 'blue' ? '#2563eb' : '#cbd5e1';
+    const marker = state === 'green' ? 'url(#mg)' : state === 'blue' ? 'url(#mb)' : 'url(#mm)';
+    const mx = (x1 + x2) / 2;
+    const attrs = { d: `M${x1} ${y1} C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}`, fill: 'none', stroke: color, 'stroke-width': state === 'grey' ? 1.8 : 2.8, 'marker-end': marker };
+    if (state === 'grey') attrs['stroke-dasharray'] = '5 4';
+    svg.append(svgEl('path', attrs));
+  }
+
+  // ----- 1. GREEDY -----
+  let gStep = 0, gTimer = null;
+  function renderGreedy() {
+    const p = getP();
+    const s1Pick = p.hot >= p.cold ? 'hot' : 'cold';
+    const s2Pick = s1Pick === 'hot' ? (p.tea >= p.coffee ? 'tea' : 'coffee') : (p.water >= p.juice ? 'water' : 'juice');
+    const svg = $('g-svg');
+    svg.replaceChildren();
+    addMarkers(svg);
+    ['INPUT', 'STEP 1', 'STEP 2', 'SEQ PROB'].forEach((lbl, i) => {
+      svg.append(svgEl('text', { x: [100, 305, 520, 700][i], y: 22, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: '#64748b' }, lbl));
+    });
+    const st1 = k => gStep < 1 ? 'hidden' : (k === s1Pick ? 'green' : 'grey');
+    const st2 = (par, tok) => gStep < 2 ? 'hidden' : (par === s1Pick && tok === s2Pick ? 'green' : 'grey');
+
+    drawEdge(svg, 155, 165, 240, 105, gStep >= 1 ? (s1Pick === 'hot' ? 'green' : 'grey') : 'grey');
+    drawEdge(svg, 155, 165, 240, 235, gStep >= 1 ? (s1Pick === 'cold' ? 'green' : 'grey') : 'grey');
+    drawEdge(svg, 365, 105, 455, 72,  st2('hot', 'tea') === 'green' ? 'green' : 'grey');
+    drawEdge(svg, 365, 105, 455, 138, st2('hot', 'coffee') === 'green' ? 'green' : 'grey');
+    drawEdge(svg, 365, 235, 455, 204, st2('cold', 'water') === 'green' ? 'green' : 'grey');
+    drawEdge(svg, 365, 235, 455, 270, st2('cold', 'juice') === 'green' ? 'green' : 'grey');
+
+    drawNode(svg, 45, 140, 110, 50, '"I like"', '', 'input');
+    drawNode(svg, 245, 80, 120, 50, 'hot', pct(p.hot), st1('hot'));
+    drawNode(svg, 245, 210, 120, 50, 'cold', pct(p.cold), st1('cold'));
+
+    const leaves = [
+      ['hot', 'tea', p.tea, p.hot * p.tea, 48],
+      ['hot', 'coffee', p.coffee, p.hot * p.coffee, 114],
+      ['cold', 'water', p.water, p.cold * p.water, 180],
+      ['cold', 'juice', p.juice, p.cold * p.juice, 246]
+    ];
+    leaves.forEach(([par, tok, cp, seqP, y]) => {
+      const s = st2(par, tok);
+      drawNode(svg, 460, y, 120, 48, tok, pct(cp), s);
+      if (gStep >= 2) {
+        svg.append(svgEl('text', { x: 700, y: y + 29, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': s === 'green' ? 700 : 500, fill: s === 'green' ? '#15803d' : '#94a3b8' }, pct(seqP) + (s === 'green' ? ' ✓' : '')));
+      }
+    });
+
+    $('g-step-badge').textContent = `Step ${gStep} of 2`;
+    if (gStep === 0) { $('g-out').textContent = '"I like"'; $('g-prob').textContent = '100.0%'; }
+    else if (gStep === 1) { $('g-out').textContent = `"I like ${s1Pick}"`; $('g-prob').textContent = pct(p[s1Pick]); }
+    else { $('g-out').textContent = `"I like ${s1Pick} ${s2Pick}"`; $('g-prob').textContent = pct(p[s1Pick] * p[s2Pick]); }
+    $('g-next').disabled = gStep >= 2;
+  }
+
+  // ----- 2. SAMPLING -----
+  let sState = { step: 0, t1: null, t2: null, runs: 0, counts: { 'hot tea': 0, 'hot coffee': 0, 'cold water': 0, 'cold juice': 0 } };
+  const weightedPick = items => {
+    const r = Math.random();
+    let acc = 0;
+    for (const [k, prob] of items) { acc += prob; if (r <= acc) return k; }
+    return items[items.length - 1][0];
+  };
+  function drawBars(el, items, picked) {
+    el.replaceChildren();
+    for (const [tok, prob] of items) {
+      const row = document.createElement('div');
+      row.className = 'bar-row';
+      const cls = picked === tok ? 'picked' : (tok === 'hot' ? 'hot' : tok === 'cold' ? 'cold' : 'sub');
+      row.innerHTML = `<strong>${tok}</strong><div class="bar-track"><div class="bar-fill ${cls}" style="width:${(prob * 100).toFixed(1)}%"></div></div><span style="text-align:right;font-variant-numeric:tabular-nums;font-weight:600;">${pct(prob)}</span>`;
+      el.append(row);
+    }
+  }
+  function renderSampling() {
+    const p = getP();
+    drawBars($('s-bars-1'), [['hot', p.hot], ['cold', p.cold]], sState.t1);
+    $('s-s2-ctx').textContent = sState.t1 ? `"I like ${sState.t1}"` : '"…"';
+    if (sState.t1 === 'hot') drawBars($('s-bars-2'), [['tea', p.tea], ['coffee', p.coffee]], sState.t2);
+    else if (sState.t1 === 'cold') drawBars($('s-bars-2'), [['water', p.water], ['juice', p.juice]], sState.t2);
+    else $('s-bars-2').innerHTML = '<span style="color:var(--muted);font-size:12.5px;">Sample Step 1 first.</span>';
+
+    const exp = { 'hot tea': p.hot * p.tea, 'hot coffee': p.hot * p.coffee, 'cold water': p.cold * p.water, 'cold juice': p.cold * p.juice };
+    $('s-freq').innerHTML = Object.keys(exp).map(k => {
+      const c = sState.counts[k];
+      const obs = sState.runs ? pct(c / sState.runs) : '0%';
+      const isLast = sState.t1 && sState.t2 && `${sState.t1} ${sState.t2}` === k;
+      return `<tr><td>${isLast ? `<strong style="color:var(--green-ink)">I like ${k}</strong>` : `I like ${k}`}</td><td>${pct(exp[k])}</td><td>${c} (${obs})</td></tr>`;
+    }).join('');
+    $('s-runs-badge').textContent = `${sState.runs} ${sState.runs === 1 ? 'run' : 'runs'}`;
+    if (!sState.t1) { $('s-out').textContent = '"I like"'; $('s-prob').textContent = '—'; }
+    else if (!sState.t2) { $('s-out').textContent = `"I like ${sState.t1}"`; $('s-prob').textContent = pct(p[sState.t1]); }
+    else { $('s-out').textContent = `"I like ${sState.t1} ${sState.t2}"`; $('s-prob').textContent = pct(p[sState.t1] * p[sState.t2]); }
+  }
+  function sampleOneFull() {
+    const p = getP();
+    const t1 = weightedPick([['hot', p.hot], ['cold', p.cold]]);
+    const t2 = t1 === 'hot' ? weightedPick([['tea', p.tea], ['coffee', p.coffee]]) : weightedPick([['water', p.water], ['juice', p.juice]]);
+    sState.step = 2; sState.t1 = t1; sState.t2 = t2; sState.runs++;
+    sState.counts[`${t1} ${t2}`]++;
+  }
+
+  // ----- 3. BEAM SEARCH -----
+  let bStep = 0, bWidth = 2, bTimer = null;
+  function renderBeam() {
+    const p = getP();
+    const s1 = [{ tok: 'hot', prob: p.hot }, { tok: 'cold', prob: p.cold }].sort((a, b) => b.prob - a.prob);
+    const s1Kept = new Set(s1.slice(0, bWidth).map(x => x.tok));
+    const s2All = [
+      { par: 'hot', tok: 'tea', cp: p.tea, seqP: p.hot * p.tea, y: 48 },
+      { par: 'hot', tok: 'coffee', cp: p.coffee, seqP: p.hot * p.coffee, y: 114 },
+      { par: 'cold', tok: 'water', cp: p.water, seqP: p.cold * p.water, y: 180 },
+      { par: 'cold', tok: 'juice', cp: p.juice, seqP: p.cold * p.juice, y: 246 }
+    ];
+    const s2Expanded = s2All.filter(x => s1Kept.has(x.par)).sort((a, b) => b.seqP - a.seqP);
+    const s2Kept = s2Expanded.slice(0, bWidth);
+    const winner = s2Kept[0];
+    const keptKeys = new Set(s2Kept.map(x => `${x.par}-${x.tok}`));
+    const winKey = winner ? `${winner.par}-${winner.tok}` : '';
+
+    const svg = $('b-svg');
+    svg.replaceChildren();
+    addMarkers(svg);
+    ['INPUT', `STEP 1 (BEAM=${bWidth})`, 'STEP 2 (EXPAND)', 'CUMULATIVE PROB'].forEach((lbl, i) => {
+      svg.append(svgEl('text', { x: [100, 305, 520, 700][i], y: 22, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: '#64748b' }, lbl));
+    });
+
+    const st1 = k => {
+      if (bStep < 1) return 'hidden';
+      if (!s1Kept.has(k)) return 'grey';
+      if (bStep >= 2 && winner && winner.par === k) return 'green';
+      return 'blue';
+    };
+    const st2 = (par, tok) => {
+      if (bStep < 2) return 'hidden';
+      const key = `${par}-${tok}`;
+      if (key === winKey) return 'green';
+      if (keptKeys.has(key)) return 'blue';
+      return 'grey';
+    };
+
+    drawEdge(svg, 155, 165, 240, 105, st1('hot') === 'hidden' ? 'grey' : st1('hot'));
+    drawEdge(svg, 155, 165, 240, 235, st1('cold') === 'hidden' ? 'grey' : st1('cold'));
+    s2All.forEach(item => {
+      const yFrom = item.par === 'hot' ? 105 : 235;
+      const es = st2(item.par, item.tok);
+      drawEdge(svg, 365, yFrom, 455, item.y + 24, es === 'hidden' ? 'grey' : es);
+    });
+
+    drawNode(svg, 45, 140, 110, 50, '"I like"', '', 'input');
+    drawNode(svg, 245, 80, 120, 50, 'hot', bStep >= 1 ? `${pct(p.hot)}${s1Kept.has('hot') ? ' (kept)' : ' (pruned)'}` : pct(p.hot), st1('hot'));
+    drawNode(svg, 245, 210, 120, 50, 'cold', bStep >= 1 ? `${pct(p.cold)}${s1Kept.has('cold') ? ' (kept)' : ' (pruned)'}` : pct(p.cold), st1('cold'));
+
+    s2All.forEach(item => {
+      const s = st2(item.par, item.tok);
+      const sub = bStep >= 2 ? (s === 'green' ? `${pct(item.cp)} (#1)` : s === 'blue' ? `${pct(item.cp)} (kept)` : `${pct(item.cp)} (pruned)`) : pct(item.cp);
+      drawNode(svg, 460, item.y, 120, 48, item.tok, sub, s);
+      if (bStep >= 2) {
+        const txt = s1Kept.has(item.par) ? `${pct(item.seqP)}${s === 'green' ? ' ★' : ''}` : '—';
+        svg.append(svgEl('text', { x: 700, y: item.y + 29, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': s === 'green' ? 800 : s === 'blue' ? 700 : 500, fill: s === 'green' ? '#15803d' : s === 'blue' ? '#1d4ed8' : '#94a3b8' }, txt));
+      }
+    });
+
+    $('b-step-badge').textContent = `Step ${bStep} of 2`;
+    if (bStep === 0) { $('b-out').textContent = '"I like"'; $('b-prob').textContent = '100.0%'; }
+    else if (bStep === 1) { $('b-out').textContent = s1.slice(0, bWidth).map(x => `"I like ${x.tok}"`).join(', '); $('b-prob').textContent = `top = ${pct(s1[0].prob)}`; }
+    else { $('b-out').textContent = `"I like ${winner.par} ${winner.tok}"`; $('b-prob').textContent = pct(winner.seqP); }
+    $('b-next').disabled = bStep >= 2;
+  }
+
+  // Events
+  document.querySelectorAll('[data-prob]').forEach(inp => inp.addEventListener('input', () => {
+    raw[inp.dataset.prob] = Number(inp.value);
+    updateProbLabels(); renderGreedy(); renderSampling(); renderBeam();
+  }));
+  document.querySelectorAll('[data-tab]').forEach(tab => tab.addEventListener('click', () => {
+    const t = tab.dataset.tab;
+    document.querySelectorAll('[data-tab]').forEach(b => { b.classList.toggle('is-active', b === tab); b.setAttribute('aria-selected', String(b === tab)); });
+    document.querySelectorAll('.panel').forEach(p => { p.hidden = p.id !== `panel-${t}`; });
+  }));
+
+  $('g-next').addEventListener('click', () => { if (gStep < 2) { gStep++; renderGreedy(); } });
+  $('g-reset').addEventListener('click', () => { clearInterval(gTimer); gStep = 0; renderGreedy(); });
+  $('g-run').addEventListener('click', () => {
+    clearInterval(gTimer); gStep = 0; renderGreedy();
+    gTimer = setInterval(() => { gStep++; renderGreedy(); if (gStep >= 2) clearInterval(gTimer); }, 700);
+  });
+
+  $('s-sample').addEventListener('click', () => { sampleOneFull(); renderSampling(); });
+  $('s-10').addEventListener('click', () => { for (let i = 0; i < 10; i++) sampleOneFull(); renderSampling(); });
+  $('s-next').addEventListener('click', () => {
+    const p = getP();
+    if (!sState.t1 || sState.t2) { sState.t1 = weightedPick([['hot', p.hot], ['cold', p.cold]]); sState.t2 = null; sState.step = 1; }
+    else { sState.t2 = sState.t1 === 'hot' ? weightedPick([['tea', p.tea], ['coffee', p.coffee]]) : weightedPick([['water', p.water], ['juice', p.juice]]); sState.step = 2; sState.runs++; sState.counts[`${sState.t1} ${sState.t2}`]++; }
+    renderSampling();
+  });
+  $('s-reset').addEventListener('click', () => { sState = { step: 0, t1: null, t2: null, runs: 0, counts: { 'hot tea': 0, 'hot coffee': 0, 'cold water': 0, 'cold juice': 0 } }; renderSampling(); });
+
+  $('b-next').addEventListener('click', () => { if (bStep < 2) { bStep++; renderBeam(); } });
+  $('b-reset').addEventListener('click', () => { clearInterval(bTimer); bStep = 0; renderBeam(); });
+  $('b-run').addEventListener('click', () => {
+    clearInterval(bTimer); bStep = 0; renderBeam();
+    bTimer = setInterval(() => { bStep++; renderBeam(); if (bStep >= 2) clearInterval(bTimer); }, 700);
+  });
+  $('b-width').addEventListener('input', e => { bWidth = Number(e.target.value); $('b-width-val').textContent = String(bWidth); renderBeam(); });
+
+  updateProbLabels(); renderGreedy(); renderSampling(); renderBeam();
+})();
+</script>
+</body>
+</html>

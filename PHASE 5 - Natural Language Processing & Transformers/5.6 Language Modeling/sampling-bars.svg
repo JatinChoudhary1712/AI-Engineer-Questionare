@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="font-family:Inter,system-ui,-apple-system,sans-serif">
+  <defs>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arr-sg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="40" y="46" font-size="22" font-weight="700" fill="#0f172a">2. Probability-Based Sampling</text>
+  <text x="40" y="72" font-size="14" fill="#64748b">Randomly selects a next token weighted by its probability distribution.</text>
+
+  <!-- Input box -->
+  <rect x="45" y="185" width="120" height="60" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="105" y="210" text-anchor="middle" font-size="11" font-weight="700" fill="#3b82f6">INPUT</text>
+  <text x="105" y="232" text-anchor="middle" font-size="17" font-weight="700" fill="#1e3a8a">"I like"</text>
+
+  <line x1="165" y1="215" x2="218" y2="215" stroke="#64748b" stroke-width="2" marker-end="url(#arr-s)"/>
+
+  <!-- Probability bars panel -->
+  <rect x="225" y="120" width="315" height="190" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="248" y="150" font-size="13" font-weight="700" fill="#334155">Next-Token Probability Distribution</text>
+
+  <!-- hot bar -->
+  <text x="248" y="192" font-size="16" font-weight="700" fill="#1e3a8a">hot</text>
+  <rect x="302" y="174" width="175" height="26" rx="8" fill="#e2e8f0"/>
+  <rect x="302" y="174" width="105" height="26" rx="8" fill="#93c5fd"/>
+  <text x="488" y="192" font-size="15" font-weight="700" fill="#1e40af">60%</text>
+
+  <!-- cold bar (sampled) -->
+  <text x="248" y="252" font-size="16" font-weight="700" fill="#14532d">cold</text>
+  <rect x="302" y="234" width="175" height="26" rx="8" fill="#e2e8f0"/>
+  <rect x="302" y="234" width="70" height="26" rx="8" fill="#c4b5fd" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="488" y="252" font-size="15" font-weight="700" fill="#15803d">40%</text>
+  <text x="380" y="284" text-anchor="middle" font-size="12" font-weight="700" fill="#16a34a">Sampled in this random draw ✓</text>
+
+  <!-- Arrow to sampled output -->
+  <path d="M540 247 L592 247 L592 215 L612 215" fill="none" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arr-sg)"/>
+
+  <!-- Output box -->
+  <rect x="618" y="168" width="142" height="94" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="689" y="196" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">SAMPLED OUTPUT</text>
+  <text x="689" y="224" text-anchor="middle" font-size="18" font-weight="700" fill="#14532d">"I like cold"</text>
+  <text x="689" y="246" text-anchor="middle" font-size="12" fill="#15803d">(prob = 40%)</text>
+
+  <!-- Weighted draw note -->
+  <rect x="45" y="346" width="715" height="68" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="402" y="374" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Higher-probability tokens are more likely to be selected, but they are not guaranteed to be selected.</text>
+  <text x="402" y="396" text-anchor="middle" font-size="12.5" fill="#475569">Think of a weighted spin: "hot" wins 60% of draws, "cold" wins 40% of draws.</text>
+</svg>

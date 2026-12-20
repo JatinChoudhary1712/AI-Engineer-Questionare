@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="font-family:Inter,system-ui,-apple-system,sans-serif">
+  <defs>
+    <marker id="arr-bg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arr-bb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-bm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L10 5 L0 9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="40" y="46" font-size="22" font-weight="700" fill="#0f172a">3. Beam Search (Beam Width = 2)</text>
+  <text x="40" y="72" font-size="14" fill="#64748b">Keeps the top 2 highest-scoring partial sequences at every step.</text>
+
+  <text x="105" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">INPUT</text>
+  <text x="315" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">STEP 1 (KEEP 2)</text>
+  <text x="530" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">STEP 2 (EXPAND)</text>
+  <text x="698" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">CUMULATIVE PROB</text>
+
+  <!-- Edges Step 0 -> Step 1 -->
+  <path d="M165 225 C215 225 215 170 250 170" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arr-bb)"/>
+  <path d="M165 225 C215 225 215 305 250 305" fill="none" stroke="#16a34a" stroke-width="3" marker-end="url(#arr-bg)"/>
+
+  <!-- Edges Step 1 -> Step 2 -->
+  <path d="M380 170 C420 170 425 145 466 145" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#arr-bb)"/>
+  <path d="M380 170 C420 170 425 212 466 212" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-bm)"/>
+  <path d="M380 305 C420 305 425 282 466 282" fill="none" stroke="#16a34a" stroke-width="3" marker-end="url(#arr-bg)"/>
+  <path d="M380 305 C420 305 425 348 466 348" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-bm)"/>
+
+  <!-- Input node -->
+  <rect x="45" y="197" width="120" height="56" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="105" y="231" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">"I like"</text>
+
+  <!-- Step 1 nodes (both kept) -->
+  <rect x="255" y="142" width="125" height="56" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="317" y="167" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">hot</text>
+  <text x="317" y="186" text-anchor="middle" font-size="13" font-weight="600" fill="#1d4ed8">60% (kept)</text>
+
+  <rect x="255" y="277" width="125" height="56" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="317" y="302" text-anchor="middle" font-size="16" font-weight="700" fill="#14532d">cold</text>
+  <text x="317" y="321" text-anchor="middle" font-size="13" font-weight="600" fill="#15803d">40% (kept)</text>
+
+  <!-- Step 2 nodes -->
+  <rect x="472" y="121" width="118" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="531" y="143" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">tea</text>
+  <text x="531" y="160" text-anchor="middle" font-size="12" font-weight="600" fill="#1d4ed8">55% (#2 kept)</text>
+
+  <rect x="472" y="188" width="118" height="48" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="531" y="210" text-anchor="middle" font-size="15" font-weight="600" fill="#64748b">coffee</text>
+  <text x="531" y="227" text-anchor="middle" font-size="12" fill="#94a3b8">45% (pruned)</text>
+
+  <rect x="472" y="258" width="118" height="48" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="531" y="280" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d">water</text>
+  <text x="531" y="297" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">90% (#1 winner)</text>
+
+  <rect x="472" y="324" width="118" height="48" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="531" y="346" text-anchor="middle" font-size="15" font-weight="600" fill="#64748b">juice</text>
+  <text x="531" y="363" text-anchor="middle" font-size="12" fill="#94a3b8">10% (pruned)</text>
+
+  <!-- Cumulative probs -->
+  <text x="698" y="149" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d4ed8">60% × 55% = 33%</text>
+  <text x="698" y="216" text-anchor="middle" font-size="13" fill="#94a3b8">60% × 45% = 27%</text>
+  <text x="698" y="286" text-anchor="middle" font-size="13.5" font-weight="800" fill="#15803d">40% × 90% = 36% ★</text>
+  <text x="698" y="352" text-anchor="middle" font-size="13" fill="#94a3b8">40% × 10% = 4%</text>
+
+  <!-- Footer bar -->
+  <rect x="40" y="388" width="720" height="42" rx="10" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+  <text x="400" y="414" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14532d">Final output: "I like cold water" (36%)  •  Runner-up kept: "I like hot tea" (33%)</text>
+</svg>
