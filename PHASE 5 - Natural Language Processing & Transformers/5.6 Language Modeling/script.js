@@ -12,7 +12,7 @@ const topics = [
       ],
       [
         "Is the next token always a complete word?",
-        "<p>No; token boundaries depend on the tokenizer.</p><ul><li><strong>Pieces:</strong> A token may represent a word, part of a word, punctuation, or other text.</li><li><strong>Generation:</strong> Append one selected vocabulary item at each ordinary decoding step.</li><li><strong>Decoding:</strong> Convert the resulting token sequence back into text.</li></ul><p><strong>Remember:</strong> Next-token prediction is not necessarily next-word prediction.</p>"
+        "<p><strong>No.</strong> A next token is not necessarily a complete word. It depends on the tokenizer used by the LLM.</p><p>A token can be:</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Token type</th><th scope=\"col\">Example</th></tr></thead><tbody><tr><th scope=\"row\">Complete word</th><td><code>Apple</code></td></tr><tr><th scope=\"row\">Part of a word</th><td><code>ing</code></td></tr><tr><th scope=\"row\">Single character</th><td><code>a</code></td></tr><tr><th scope=\"row\">Punctuation</th><td><code>!</code></td></tr><tr><th scope=\"row\">Whitespace</th><td><code>\" \"</code> (space / newline)</td></tr><tr><th scope=\"row\">Special token</th><td><code>&lt;EOS&gt;</code></td></tr></tbody></table></div><ul><li><strong>Generation:</strong> Append one selected vocabulary item at each ordinary decoding step.</li><li><strong>Decoding:</strong> Convert the resulting token sequence back into text.</li></ul><p><strong>Remember:</strong> Next-token prediction is not necessarily next-word prediction.</p>"
       ]
     ]
   },
