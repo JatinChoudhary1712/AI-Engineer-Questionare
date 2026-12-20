@@ -419,8 +419,73 @@
         log.prepend(item);
       }
       updateDecFreq(root,act);
+      return;
+    }
+    const arBtn=e.target.closest('[data-ar-action]');
+    if(arBtn){
+      const root=arBtn.closest('.ar-viz');if(!root)return;
+      const steps=[
+        [['is',80],['looks',12],['appears',8]],
+        [['blue',70],['clear',20],['dark',10]],
+        [['.',75],['today',20],['and',5]],
+        [['<EOS>',90],['It',7],['Today',3]]
+      ];
+      if(arBtn.dataset.arAction==='reset'){
+        root.dataset.arStep='0';
+        root.dataset.arTokens=JSON.stringify(['The','sky']);
+        renderArViz(root,steps,0,['The','sky'],false,false);
+        return;
+      }
+      const stepIdx=Number(root.dataset.arStep||0);
+      if(stepIdx>=steps.length)return;
+      const dist=steps[stepIdx];
+      let bestTok=dist[0][0],bestPct=dist[0][1];
+      for(const [tok,pct] of dist){if(pct>bestPct){bestPct=pct;bestTok=tok;}}
+      const tokens=root.dataset.arTokens?JSON.parse(root.dataset.arTokens):['The','sky'];
+      tokens.push(bestTok);
+      const nextStep=stepIdx+1;
+      const done=bestTok==='<EOS>'||nextStep>=steps.length;
+      root.dataset.arStep=String(nextStep);
+      root.dataset.arTokens=JSON.stringify(tokens);
+      renderArViz(root,steps,nextStep,tokens,true,done);
     }
   });
+  function renderArViz(root,steps,stepIdx,tokens,highlightLast,done){
+    const badge=root.querySelector('[data-ar-badge]');
+    if(badge)badge.textContent=done?`Completed (${steps.length} of ${steps.length})`:`Step ${stepIdx+1} of ${steps.length}`;
+    const seq=root.querySelector('[data-ar-seq]');
+    if(seq){
+      seq.innerHTML='';
+      tokens.forEach((t,i)=>{
+        const sp=document.createElement('span');
+        sp.className='ar-tok'+(highlightLast&&i===tokens.length-1?' is-new':'');
+        sp.textContent=t;
+        seq.append(sp);
+      });
+    }
+    const dist=steps[Math.min(stepIdx,steps.length-1)];
+    let bestTok=dist[0][0],bestPct=dist[0][1];
+    for(const [tok,pct] of dist){if(pct>bestPct){bestPct=pct;bestTok=tok;}}
+    const bars=root.querySelector('[data-ar-bars]');
+    if(bars){
+      bars.innerHTML='';
+      for(const [tok,pct] of dist){
+        const row=document.createElement('div');row.className='ar-bar-row';
+        const lbl=document.createElement('span');lbl.className='ar-bar-tok';lbl.textContent=tok;
+        const trk=document.createElement('div');trk.className='ar-bar-track';
+        const fl=document.createElement('div');fl.className='ar-bar-fill'+(tok===bestTok?' is-top':'');fl.style.width=pct+'%';
+        trk.append(fl);
+        const pc=document.createElement('span');pc.className='ar-bar-pct';pc.textContent=pct+'%';
+        row.append(lbl,trk,pc);bars.append(row);
+      }
+    }
+    const sel=root.querySelector('[data-ar-selected]');
+    if(sel)sel.textContent=done?'<EOS>':bestTok;
+    const genBtn=root.querySelector('[data-ar-action="next"]');
+    if(genBtn)genBtn.disabled=done;
+    const st=root.querySelector('[data-ar-status]');
+    if(st){st.hidden=!done;st.textContent=done?'Generation complete: <EOS> token selected.':'';}
+  }
   function updateDecFreq(root,mode){
     const counts=root.dataset.counts?JSON.parse(root.dataset.counts):{greedy:{Tea:0,Coffee:0,Water:0,Milk:0},sampling:{Tea:0,Coffee:0,Water:0,Milk:0}};
     const total=Number(root.dataset[mode]||0);
