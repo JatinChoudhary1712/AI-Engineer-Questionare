@@ -39,6 +39,15 @@ const topics = [
     ]
   },
   {
+    "title": "BLEU vs ROUGE (Quick Note)",
+    "questions": [
+      [
+        "What is the difference between BLEU and ROUGE?",
+        "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">BLEU</th><th scope=\"col\">ROUGE</th></tr></thead><tbody><tr><th scope=\"row\">Primary focus</th><td>Precision</td><td>Recall</td></tr><tr><th scope=\"row\">Question</th><td>Jo generate kiya, woh kitna match karta hai?</td><td>Jo capture karna tha, usmein se kitna capture kiya?</td></tr><tr><th scope=\"row\">Common use</th><td>Translation</td><td>Summarization</td></tr></tbody></table></div><p><strong>Yaad rakhne ki trick:</strong> <strong>BLEU = Precision (Translation)</strong> · <strong>ROUGE = Recall (Summarization)</strong>.</p>"
+      ]
+    ]
+  },
+  {
     "title": "Perplexity - language models",
     "questions": [
       [

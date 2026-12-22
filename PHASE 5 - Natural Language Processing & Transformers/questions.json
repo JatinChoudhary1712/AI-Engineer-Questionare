@@ -1020,6 +1020,15 @@
       "answer": "<p>No; overlap with reference wording does not verify every statement in the summary.</p><ul><li><strong>Facts:</strong> A summary can reuse many reference words yet alter a critical detail.</li><li><strong>Coverage:</strong> A correct paraphrase may receive lower overlap.</li><li><strong>Evaluation:</strong> Check factual consistency and usefulness separately.</li></ul><p><strong>Remember:</strong> Reference overlap is different from factual verification.</p>"
     },
     {
+      "id": 132,
+      "number": 7,
+      "section": "5.8 NLP Evaluation Metrics",
+      "bullet": "BLEU vs ROUGE (Quick Note)",
+      "type": "note",
+      "question": "What is the difference between BLEU and ROUGE?",
+      "answer": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">BLEU</th><th scope=\"col\">ROUGE</th></tr></thead><tbody><tr><th scope=\"row\">Primary focus</th><td>Precision</td><td>Recall</td></tr><tr><th scope=\"row\">Question</th><td>Jo generate kiya, woh kitna match karta hai?</td><td>Jo capture karna tha, usmein se kitna capture kiya?</td></tr><tr><th scope=\"row\">Common use</th><td>Translation</td><td>Summarization</td></tr></tbody></table></div><p><strong>Yaad rakhne ki trick:</strong> <strong>BLEU = Precision (Translation)</strong> · <strong>ROUGE = Recall (Summarization)</strong>.</p>"
+    },
+    {
       "id": 110,
       "number": 7,
       "section": "5.8 NLP Evaluation Metrics",
