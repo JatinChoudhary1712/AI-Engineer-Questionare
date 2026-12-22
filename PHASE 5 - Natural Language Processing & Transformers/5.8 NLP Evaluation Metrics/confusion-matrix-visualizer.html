@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive Confusion Matrix — Accuracy, Precision, Recall &amp; F1</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: light-dark(#fafafa, #0f0f0f);
+    --surface: light-dark(#ffffff, #1a1a1a);
+    --ink: light-dark(#09090b, #f0f0f0);
+    --muted: light-dark(#64748b, #a1a1aa);
+    --line: light-dark(#e4e4e7, #333333);
+    --accent: light-dark(#2563eb, #4da3ff);
+    --good-bg: light-dark(#dcfce7, rgba(16,185,129,0.16));
+    --good-bd: light-dark(#86efac, rgba(52,211,153,0.4));
+    --good-ink: light-dark(#14532d, #6ee7b7);
+    --bad-bg: light-dark(#fee2e2, rgba(239,68,68,0.16));
+    --bad-bd: light-dark(#fca5a5, rgba(248,113,113,0.4));
+    --bad-ink: light-dark(#7f1d1d, #fca5a5);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 16px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 14px/1.5 Inter, system-ui, -apple-system, sans-serif;
+  }
+  main { max-width: 780px; margin: 0 auto; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 12px;
+  }
+  .head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  h1 { margin: 0; font-size: 16px; font-weight: 700; }
+  .presets { display: flex; flex-wrap: wrap; gap: 6px; }
+  button.preset {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  button.preset:hover { border-color: var(--accent); color: var(--accent); }
+  .matrix-wrap { overflow-x: auto; }
+  table.cm {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 8px;
+    table-layout: fixed;
+    min-width: 360px;
+  }
+  table.cm th {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    text-align: center;
+    padding: 4px;
+  }
+  table.cm td.cell {
+    border-radius: 10px;
+    border: 1.5px solid var(--line);
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+  }
+  td.cell.good { background: var(--good-bg); border-color: var(--good-bd); color: var(--good-ink); }
+  td.cell.bad { background: var(--bad-bg); border-color: var(--bad-bd); color: var(--bad-ink); }
+  .cell-label { font-size: 12px; font-weight: 800; letter-spacing: .03em; }
+  .cell-sub { font-size: 11px; opacity: .85; margin-bottom: 6px; }
+  .cell input[type="number"] {
+    width: 100%;
+    max-width: 110px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .cell input[type="number"]:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .total-line {
+    text-align: right;
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 6px;
+    font-variant-numeric: tabular-nums;
+  }
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .metric {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px;
+  }
+  .metric-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .metric-name { font-size: 13px; font-weight: 700; }
+  .metric-val { font-size: 20px; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .metric-bar {
+    height: 8px;
+    border-radius: 999px;
+    background: var(--line);
+    overflow: hidden;
+    margin: 6px 0;
+  }
+  .metric-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--accent);
+    transition: width .2s ease;
+  }
+  .metric-eq {
+    font-size: 11.5px;
+    color: var(--muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    word-break: break-word;
+  }
+  .note {
+    margin: 10px 0 0;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (max-width: 520px) {
+    .metrics { grid-template-columns: 1fr; }
+    body { padding: 10px; }
+    .card { padding: 12px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section class="card" aria-label="Confusion Matrix Inputs">
+    <div class="head">
+      <h1>Confusion Matrix Calculator</h1>
+      <div class="presets">
+        <button type="button" class="preset" data-preset="42,8,5,45">Spam Filter</button>
+        <button type="button" class="preset" data-preset="40,10,10,40">Balanced</button>
+        <button type="button" class="preset" data-preset="5,2,15,978">Imbalanced</button>
+        <button type="button" class="preset" data-preset="0,0,0,0">Reset</button>
+      </div>
+    </div>
+    <div class="matrix-wrap">
+      <table class="cm">
+        <thead>
+          <tr>
+            <th></th>
+            <th>Predicted Positive</th>
+            <th>Predicted Negative</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Actual<br>Positive</th>
+            <td class="cell good">
+              <div class="cell-label">TP (True Positive)</div>
+              <div class="cell-sub">Correctly flagged</div>
+              <input id="tp" type="number" min="0" step="1" value="42" aria-label="True Positives">
+            </td>
+            <td class="cell bad">
+              <div class="cell-label">FN (False Negative)</div>
+              <div class="cell-sub">Missed positive</div>
+              <input id="fn" type="number" min="0" step="1" value="5" aria-label="False Negatives">
+            </td>
+          </tr>
+          <tr>
+            <th>Actual<br>Negative</th>
+            <td class="cell bad">
+              <div class="cell-label">FP (False Positive)</div>
+              <div class="cell-sub">False alarm</div>
+              <input id="fp" type="number" min="0" step="1" value="8" aria-label="False Positives">
+            </td>
+            <td class="cell good">
+              <div class="cell-label">TN (True Negative)</div>
+              <div class="cell-sub">Correctly rejected</div>
+              <input id="tn" type="number" min="0" step="1" value="45" aria-label="True Negatives">
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="total-line">Total examples: <strong id="total">100</strong></div>
+  </section>
+
+  <section class="card" aria-label="Calculated Evaluation Metrics">
+    <div class="metrics">
+      <div class="metric">
+        <div class="metric-top"><span class="metric-name">Accuracy</span><span class="metric-val" id="acc-val">87.0%</span></div>
+        <div class="metric-bar"><div class="metric-fill" id="acc-bar" style="width:87%"></div></div>
+        <div class="metric-eq" id="acc-eq">(TP + TN) / Total = (42 + 45) / 100</div>
+      </div>
+      <div class="metric">
+        <div class="metric-top"><span class="metric-name">Precision</span><span class="metric-val" id="pre-val">84.0%</span></div>
+        <div class="metric-bar"><div class="metric-fill" id="pre-bar" style="width:84%"></div></div>
+        <div class="metric-eq" id="pre-eq">TP / (TP + FP) = 42 / 50</div>
+      </div>
+      <div class="metric">
+        <div class="metric-top"><span class="metric-name">Recall</span><span class="metric-val" id="rec-val">89.4%</span></div>
+        <div class="metric-bar"><div class="metric-fill" id="rec-bar" style="width:89.4%"></div></div>
+        <div class="metric-eq" id="rec-eq">TP / (TP + FN) = 42 / 47</div>
+      </div>
+      <div class="metric">
+        <div class="metric-top"><span class="metric-name">F1 Score</span><span class="metric-val" id="f1-val">86.6%</span></div>
+        <div class="metric-bar"><div class="metric-fill" id="f1-bar" style="width:86.6%"></div></div>
+        <div class="metric-eq" id="f1-eq">2 × (P × R) / (P + R)</div>
+      </div>
+    </div>
+    <p class="note" id="insight">Tip: Try the <strong>Imbalanced</strong> preset to see high Accuracy (98.3%) even with poor Recall (25.0%).</p>
+  </section>
+</main>
+<script>
+'use strict';
+(() => {
+  const $ = id => document.getElementById(id);
+  const val = id => Math.max(0, Math.floor(Number($(id).value) || 0));
+  const fmt = x => x === null ? 'N/A' : (x * 100).toFixed(1) + '%';
+  const width = x => x === null ? '0%' : (x * 100).toFixed(1) + '%';
+
+  function update() {
+    const tp = val('tp'), fp = val('fp'), fn = val('fn'), tn = val('tn');
+    const total = tp + fp + fn + tn;
+    const acc = total > 0 ? (tp + tn) / total : null;
+    const pre = (tp + fp) > 0 ? tp / (tp + fp) : null;
+    const rec = (tp + fn) > 0 ? tp / (tp + fn) : null;
+    const f1 = (pre !== null && rec !== null && (pre + rec) > 0) ? (2 * pre * rec) / (pre + rec) : null;
+
+    $('total').textContent = String(total);
+    $('acc-val').textContent = fmt(acc);
+    $('acc-bar').style.width = width(acc);
+    $('acc-eq').textContent = total ? `(TP + TN) / Total = (${tp} + ${tn}) / ${total}` : 'Enter non-zero counts';
+
+    $('pre-val').textContent = fmt(pre);
+    $('pre-bar').style.width = width(pre);
+    $('pre-eq').textContent = (tp + fp) ? `TP / (TP + FP) = ${tp} / ${tp + fp}` : 'TP + FP = 0 (undefined)';
+
+    $('rec-val').textContent = fmt(rec);
+    $('rec-bar').style.width = width(rec);
+    $('rec-eq').textContent = (tp + fn) ? `TP / (TP + FN) = ${tp} / ${tp + fn}` : 'TP + FN = 0 (undefined)';
+
+    $('f1-val').textContent = fmt(f1);
+    $('f1-bar').style.width = width(f1);
+    $('f1-eq').textContent = f1 !== null ? `2 × (${pre.toFixed(3)} × ${rec.toFixed(3)}) / (${pre.toFixed(3)} + ${rec.toFixed(3)})` : 'Undefined when P + R = 0';
+  }
+
+  ['tp', 'fp', 'fn', 'tn'].forEach(id => $(id).addEventListener('input', update));
+  document.querySelectorAll('[data-preset]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const [tp, fp, fn, tn] = btn.dataset.preset.split(',');
+      $('tp').value = tp; $('fp').value = fp; $('fn').value = fn; $('tn').value = tn;
+      update();
+    });
+  });
+  update();
+})();
+</script>
+</body>
+</html>
