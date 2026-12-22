@@ -1,0 +1,33 @@
+const words=['Virat','Kohli','is','a','famous','Indian'];
+const scores=[2,3,0,0,1,2];
+const denom=scores.reduce((sum,s)=>sum+Math.exp(s),0);
+const weights=scores.map(s=>Math.exp(s)/denom);
+const headings=['Input tokens','Generate Query, Key and Value','Compare Query with Keys','Calculate attention weights','Extract and combine Values','Predict next token','Store Keys and Values in cache'];
+const $=id=>document.getElementById(id);
+const svg=(body,h=220)=>`<div class="visual"><svg viewBox="0 0 600 ${h}" role="img" aria-label="${headings[step]} diagram">${body}</svg></div>`;
+const rect=(x,y,w,h,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-opacity=".8"/>`;
+const label=(x,y,t,size=14)=>`<text x="${x}" y="${y}" font-size="${size}" text-anchor="middle">${t}</text>`;
+const line=(d,c='#948aff',w=2)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+const tokens=(extra='?')=>`<div class="tokens">${words.map(w=>`<span class="token">${w}</span>`).join('')}<span class="token new">${extra}</span></div>`;
+const bar=(name,score,p,best=false)=>`<div class="barrow"><span>${name}</span><span class="muted">${score}</span><div class="track"><div class="fill ${best?'best':''}" style="width:${p}%"></div></div><span class="num">${p.toFixed(1)}%</span></div>`;
+let step=0;
+function render(){
+ $('counter').textContent=`Step ${step+1} of 7`;
+ $('heading').textContent=headings[step];
+ $('progress').innerHTML=headings.map((h,i)=>`<button class="${i<=step?'done':''}" data-step="${i}" aria-label="Step ${i+1}: ${h}" ${i===step?'aria-current="step"':''}></button>`).join('');
+ $('prev').disabled=step===0;$('next').disabled=step===6;
+ let html='';
+ if(step===0)html=`<p>Model ko ek incomplete sentence diya gaya hai.</p>${tokens()}<p class="muted">6 simplified tokens → Predict the 7th token</p><p>Ab model ko previous tokens ki information samajhni hai, taaki next token predict kar sake.</p>`;
+ if(step===1)html=`<p>Attention layer har token ki representation se teen numerical vectors calculate karti hai.</p>`+svg(rect(220,5,160,35,'#948aff')+label(300,27,'Kohli')+line('M300 40 V65')+rect(200,65,200,36,'#94a3b8')+label(300,88,'Token representation')+['Query','Key','Value'].map((t,i)=>{const x=15+i*200,c=['#948aff','#ffc36e','#60dda2'][i];return line(`M300 101 L${x+85} 140`,c)+rect(x,140,170,65,c)+label(x+85,164,t)+label(x+85,186,['Q₂ = XWq','K₂ = XWk','V₂ = XWv'][i],12)}).join(''),220)+`<ul><li><b class="blue">Query:</b> Kya information chahiye?</li><li><b class="amber">Key:</b> Information ki relevance kaise match hogi?</li><li><b class="green">Value:</b> Kaunsi information transfer hogi?</li></ul>`;
+ if(step===2)html=`<p>Ab current token <b>Indian</b> ki Query ko saare eligible tokens ki Keys se compare karenge.</p>`+svg(rect(210,5,180,40,'#948aff')+label(300,30,'Query (Indian)')+words.map((w,i)=>{const x=6+i*100;return line(`M300 45 C300 78 ${x+44} 78 ${x+44} 103`,'#ffc36e',1+scores[i]*2)+rect(x,103,88,50,'#ffc36e')+label(x+44,123,'K'+(i+1))+label(x+44,142,w,12)+label(x+44,178,scores[i],17)}).join('')+label(300,207,'Scaled dot-product scores',13),220)+`<div class="formula">Score = (Q · K) / √dₖ</div><p>Kohli ki Key ka score sabse zyada hai. Is example mein uski information sabse relevant hai.</p>`;
+ if(step===3)html=`<p>Softmax relevance scores ko attention weights mein convert karta hai.</p><div class="visual">${words.map((w,i)=>bar(w,scores[i],weights[i]*100,i===1)).join('')}<div class="total"><b>Total attention</b><b>100%</b></div></div><p>Kohli ko sabse zyada attention mili. Baaki tokens ki information bhi weighted contribution deti hai.</p>`;
+ if(step===4)html=`<p>Har attention weight ko corresponding Value vector se multiply karte hain. Phir saari weighted Values ko add karte hain.</p>`+svg(words.map((w,i)=>{const x=6+i*100;return label(x+44,15,w,12)+rect(x,25,88,32,'#60dda2')+label(x+44,46,'V'+(i+1))+label(x+44,77,'×')+rect(x,86,88,27,'#948aff')+label(x+44,104,(weights[i]*100).toFixed(1)+'%',12)+line(`M${x+44} 113 C${x+44} 156 300 165 300 196`,'#60dda2',1+weights[i]*14)}).join('')+`<circle cx="300" cy="204" r="18" fill="#163b30" stroke="#60dda2"/>`+label(300,210,'Σ',20)+line('M300 222 V240','#60dda2')+rect(120,240,360,40,'#60dda2')+label(300,265,'Combined contextual representation'),292)+`<div class="formula">Output = Σ (attention weight × Value)</div><p>Kohli ki Value ka contribution sabse zyada hai.</p>`;
+ if(step===5)html=`<p>Combined information transformer ki remaining processing se pass hoti hai. Model next-token probabilities calculate karta hai.</p><div class="visual">${[['cricketer',89],['athlete',6],['sportsman',4],['actor',1]].map(([w,p])=>bar(w,'',p,p===89)).join('')}</div><div class="result"><span class="muted">Using greedy decoding</span><br>Virat Kohli is a famous Indian <strong class="green">cricketer</strong></div>`;
+ if(step===6)html=`<p>Ab cricketer ke baad next token predict karna hai. Previous Keys aur Values already GPU memory mein stored hain.</p><div class="visual"><b class="green">GPU memory — KV Cache</b>${words.map((w,i)=>`<div class="cache"><span>${w}</span><span>K${i+1}</span><span>V${i+1}</span></div>`).join('')}</div><p class="green" style="text-align:center">↓ Reuse previous Keys and Values</p><div class="visual"><b class="blue">New token: cricketer</b><div class="tokens"><span class="token new">Q7</span><span class="token new">K7</span><span class="token new">V7</span></div><p>Compute only the new token's Q, K and V, append K7 and V7, and perform attention using all cached and new K/V vectors.</p></div><div class="result">Less repeated computation → Faster autoregressive generation.</div>`;
+ $('content').innerHTML=html;
+}
+$('prev').onclick=()=>{if(step>0){step--;render()}};
+$('next').onclick=()=>{if(step<6){step++;render()}};
+$('restart').onclick=()=>{step=0;render()};
+$('progress').onclick=e=>{const b=e.target.closest('[data-step]');if(b){step=Number(b.dataset.step);render()}};
+render();
