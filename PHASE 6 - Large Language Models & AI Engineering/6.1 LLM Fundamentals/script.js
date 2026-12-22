@@ -25,6 +25,10 @@ const topics = [
     "title": "KV Cache - how it speeds up inference",
     "questions": [
       [
+        "What is a KV cache in transformer models?",
+        "<p><strong>Definition:</strong> <strong>KV Cache (Key-Value Cache)</strong> is an optimization technique that stores previously calculated <strong>Key (K)</strong> and <strong>Value (V)</strong> vectors during autoregressive generation, so the model doesn't have to calculate them repeatedly for previous tokens.</p><p><strong>Analogy:</strong> Maan lo tum maths ka ek bada calculation step-by-step solve kar rahe ho.</p><p>Har naya step karne ke liye agar tum shuru se saari calculations repeat karoge, toh bahut time lagega. Instead, tum previous calculations <strong>notebook</strong> mein likh lete ho aur next step mein unhe reuse karte ho.</p><p><strong>Yahan notebook tumhara KV Cache hai.</strong></p>"
+      ],
+      [
         "How does the KV cache speed up autoregressive generation?",
         "<p>It stores attention keys and values for previous tokens so decoding can reuse them.</p><ul><li><strong>Prefill:</strong> Process the input prompt and create the initial cache.</li><li><strong>Decode:</strong> Compute the new token's states and attend to cached keys and values instead of recomputing the whole prefix.</li><li><strong>Tradeoff:</strong> Cache memory grows with sequence length, batch size, layers, and the number of key/value heads.</li></ul><p><strong>Remember:</strong> KV caching saves repeated computation but consumes serving memory.</p><p class=\"formula\"><strong>Approximate cache bytes:</strong> <code>2 × layers × batch × sequence_length × kv_heads × head_dimension × bytes_per_element</code></p>"
       ]

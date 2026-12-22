@@ -1,6 +1,6 @@
 {
   "phase": "Phase 6 - Large Language Models & AI Engineering",
-  "total_questions": 96,
+  "total_questions": 97,
   "questions": [
     {
       "id": 1,
@@ -32,6 +32,15 @@
     {
       "id": 3,
       "number": 3,
+      "section": "6.1 LLM Fundamentals",
+      "bullet": "KV Cache - how it speeds up inference",
+      "type": "conceptual",
+      "question": "What is a KV cache in transformer models?",
+      "answer": "<p><strong>Definition:</strong> <strong>KV Cache (Key-Value Cache)</strong> is an optimization technique that stores previously calculated <strong>Key (K)</strong> and <strong>Value (V)</strong> vectors during autoregressive generation, so the model doesn't have to calculate them repeatedly for previous tokens.</p><p><strong>Analogy:</strong> Maan lo tum maths ka ek bada calculation step-by-step solve kar rahe ho.</p><p>Har naya step karne ke liye agar tum shuru se saari calculations repeat karoge, toh bahut time lagega. Instead, tum previous calculations <strong>notebook</strong> mein likh lete ho aur next step mein unhe reuse karte ho.</p><p><strong>Yahan notebook tumhara KV Cache hai.</strong></p>"
+    },
+    {
+      "id": 97,
+      "number": 5,
       "section": "6.1 LLM Fundamentals",
       "bullet": "KV Cache - how it speeds up inference",
       "type": "conceptual",
