@@ -170,10 +170,19 @@ const topics = [
     ]
   },
   {
+    "title": "SFT vs RLHF vs Constitutional AI vs DPO (Quick Note)",
+    "questions": [
+      [
+        "Quick Note: SFT vs RLHF vs Constitutional AI vs DPO",
+        "<ul><li><strong>SFT:</strong> Learn from correct response examples.</li><li><strong>RLHF:</strong> Learn from rewards predicted using human preferences.</li><li><strong>Constitutional AI:</strong> Learn from AI feedback guided by predefined principles.</li><li><strong>DPO:</strong> Learn directly from response preferences.</li></ul>"
+      ]
+    ]
+  },
+  {
     "title": "Scaling laws - model size, data, compute",
     "questions": [
       [
-        "What do LLM scaling laws tell us about allocating training compute?",
+        "What do LLM scaling laws tell us about allocating training compute? (Do later)",
         "<p>Scaling laws describe empirical relationships between loss, model size, training data, and compute.</p><ul><li><strong>Balance:</strong> A larger model trained on too few tokens can waste a fixed compute budget.</li><li><strong>Planning:</strong> Fit trends to estimate useful model and token allocations for a training regime.</li><li><strong>Limits:</strong> Loss trends do not directly guarantee downstream usefulness, safety, or a specific emergent skill.</li></ul><p><strong>Remember:</strong> Scaling laws are empirical planning tools, not universal guarantees.</p>"
       ]
     ]
