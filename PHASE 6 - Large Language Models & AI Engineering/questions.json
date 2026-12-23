@@ -1,6 +1,6 @@
 {
   "phase": "Phase 6 - Large Language Models & AI Engineering",
-  "total_questions": 105,
+  "total_questions": 106,
   "questions": [
     {
       "id": 1,
@@ -162,7 +162,7 @@
       "bullet": "Sliding window attention - used in Mistral",
       "type": "conceptual",
       "question": "What does sliding window attention change?",
-      "answer": "<p>A token directly attends to a bounded neighborhood of earlier tokens rather than the entire history.</p><ul><li><strong>Efficiency:</strong> A window of size W can reduce attention work toward O(sequence length times W).</li><li><strong>Reach:</strong> Information can propagate across stacked layers, but distant tokens are not all directly accessible in each layer.</li><li><strong>Example:</strong> Mistral 7B introduced this pattern; do not assume every Mistral model uses the same attention design.</li></ul><p><strong>Remember:</strong> Local attention saves work but changes access to distant context.</p>"
+      "answer": "<p><strong>1. Definition:</strong> <strong>Sliding Window Attention</strong> restricts each token to attending only to a <strong>fixed window of nearby tokens</strong> instead of attending to the entire preceding sequence. It reduces attention computation and KV-cache memory requirements during inference.</p><p><strong>2. Simple idea:</strong> Saare previous tokens ke Keys aur Values ko reference lene ki jagah, ek fixed-size window ke andar wale tokens ke K/V ko hi reference lena. Isse:</p><ul><li>Attention computation kam hoti hai.</li><li>Purane, window se bahar ke K/V cache se remove kiye ja sakte hain.</li><li>GPU memory consumption kam hoti hai.</li></ul><p><strong>3. Analogy:</strong> Imagine tum ek book padh rahe ho.</p><ul><li><strong>Full Attention:</strong> Har nayi line ko samajhne ke liye tum book ki shuruat se lekar current line tak ki saari lines refer kar sakte ho.</li><li><strong>Sliding Window Attention:</strong> Tum sirf current line aur usse pehle ki kuch lines directly refer kar sakte ho. Jaise-jaise tum aage padhte ho, tumhari attention window bhi aage slide hoti rehti hai.</li></ul><div style=\"margin:14px 0;\"><div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap;\"><strong>Interactive Sliding Window Attention Diagram</strong><a class=\"outline-button\" href=\"sliding-window-attention.html\" target=\"_blank\" rel=\"noopener noreferrer\">Open full diagram ↗</a></div><iframe src=\"sliding-window-attention.html\" title=\"Interactive Sliding Window Attention Diagram\" loading=\"lazy\" style=\"width:100%;height:560px;border:1px solid var(--ui-line);border-radius:12px;background:#ffffff;\"></iframe></div><p><strong>Remember:</strong> Local attention saves work and KV-cache memory, but distant tokens are not directly accessible in a single layer (used in Mistral 7B).</p>"
     },
     {
       "id": 9,
@@ -171,7 +171,7 @@
       "bullet": "Pretraining - learning from internet-scale text",
       "type": "conceptual",
       "question": "What does pretraining teach a language model?",
-      "answer": "<p>Pretraining learns statistical language patterns from a large corpus, often through next-token prediction.</p><ul><li><strong>Data:</strong> Curate, deduplicate, and filter text rather than indiscriminately using everything online.</li><li><strong>Objective:</strong> Predict tokens from preceding context, updating weights to reduce prediction loss.</li><li><strong>Limitation:</strong> Learned associations can include errors and biases; training does not create a verified database.</li></ul><p><strong>Remember:</strong> Pretraining supplies broad capability before task-specific alignment.</p>"
+      "answer": "<p><strong>Pretraining</strong> is the initial training phase in which a language model learns <strong>linguistic patterns</strong>, <strong>contextual relationships</strong>, <strong>factual associations</strong> and <strong>general knowledge</strong> from massive amounts of text data.</p><p>For GPT-style models, this is achieved through <strong>next-token prediction</strong> and the iterative optimization of model parameters.</p><ul><li><strong>Data:</strong> Curate, deduplicate, and filter text rather than indiscriminately using everything online.</li><li><strong>Objective:</strong> Predict tokens from preceding context, updating weights to reduce prediction loss.</li><li><strong>Limitation:</strong> Learned associations can include errors and biases; training does not create a verified database.</li></ul><p><strong>Remember:</strong> Pretraining supplies broad capability before task-specific alignment.</p>"
     },
     {
       "id": 10,
@@ -179,8 +179,17 @@
       "section": "6.1 LLM Fundamentals",
       "bullet": "Instruction tuning - following user instructions",
       "type": "conceptual",
+      "question": "What is instruction tuning?",
+      "answer": "<p><strong>Instruction tuning</strong> generally <strong>Supervised Fine-Tuning (SFT)</strong> ka ek type hai. Isme pretrained model ko <strong>instruction–response pairs</strong> par train karte hain.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Instruction (Input)</th><th scope=\"col\">Expected Response</th></tr></thead><tbody><tr><td>Summarize this paragraph</td><td>Short summary</td></tr><tr><td>Translate into Hindi</td><td>Hindi translation</td></tr><tr><td>Explain gravity</td><td>Explanation of gravity</td></tr></tbody></table></div><p>Model response predict karta hai, expected response se compare karta hai aur <strong>backpropagation</strong> ke through weights update karta hai.</p><p><strong>Memory / Context Engineering vs Instruction Tuning:</strong></p><ul><li><strong>Memory / Context Engineering:</strong> Tum mujhe bolte ho, <em>\"Technical concepts analogy ke saath explain karo.\"</em> Main tumhari preference ko context se lekar answer generate karta hoon. Mere <strong>weights change nahi hote</strong>.</li><li><strong>Instruction Tuning:</strong> Training ke dauran mujhe bahut saare examples diye jaate hain (weights update hote hain):<ul><li>User asks for an analogy → Give a relatable analogy.</li><li>User asks for a summary → Give a concise summary.</li><li>User asks for code → Generate relevant code.</li></ul></li></ul>"
+    },
+    {
+      "id": 106,
+      "number": 16,
+      "section": "6.1 LLM Fundamentals",
+      "bullet": "Instruction tuning - following user instructions",
+      "type": "conceptual",
       "question": "How does instruction tuning differ from pretraining?",
-      "answer": "<p>Instruction tuning trains on examples of requests and desirable responses.</p><ul><li><strong>Dataset:</strong> Include diverse tasks, formats, and instruction-response pairs.</li><li><strong>Objective:</strong> Supervised fine-tuning teaches response behavior using demonstrated answers.</li><li><strong>Evaluation:</strong> Check general capability, instruction following, and regressions on held-out tasks.</li></ul><p><strong>Remember:</strong> Instruction tuning teaches how to respond using capabilities learned during pretraining.</p>"
+      "answer": "<p><strong>Analogy:</strong> <strong>Pretraining</strong> mein ek student books padhkar knowledge gain karta hai. <strong>Instruction tuning</strong> mein teacher usse sikhata hai ki questions ka sahi jawab kaise dena hai.</p><ul><li><strong>Dataset:</strong> Include diverse tasks, formats, and instruction-response pairs.</li><li><strong>Objective:</strong> Supervised fine-tuning teaches response behavior using demonstrated answers.</li><li><strong>Evaluation:</strong> Check general capability, instruction following, and regressions on held-out tasks.</li></ul><p><strong>Remember:</strong> Instruction tuning teaches how to respond using capabilities learned during pretraining.</p>"
     },
     {
       "id": 11,

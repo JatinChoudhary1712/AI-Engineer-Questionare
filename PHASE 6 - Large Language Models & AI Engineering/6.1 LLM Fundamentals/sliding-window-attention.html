@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full Attention vs Sliding Window Attention</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; padding: 32px 16px; background: #fff; color: #172033; font-family: system-ui, sans-serif; }
+main { width: min(100%, 760px); margin: auto; border: 1px solid #e2e8f0; border-radius: 16px; padding: clamp(16px, 4vw, 32px); }
+h1 { margin: 0 0 6px; font-size: clamp(20px, 4vw, 25px); letter-spacing: -.04em; }
+p { margin: 0; font-size: 14px; color: #64748b; line-height: 1.5; }
+.controls { margin: 26px 0; }
+.control-label { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; }
+input[type=range] { width: 100%; margin: 12px 0 0; accent-color: #0d9488; cursor: pointer; }
+.comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
+.panel { min-width: 0; text-align: center; }
+h2 { font-size: 15px; margin: 0 0 16px; }
+.matrix { display: grid; grid-template-columns: 24px repeat(8, minmax(0,1fr)); gap: 4px; max-width: 340px; margin: auto; }
+.cell { aspect-ratio: 1; border-radius: 4px; background: #eef2f7; }
+.cell.full { background: #3b82f6; }
+.cell.window { background: #0d9488; }
+.axis-label { display: grid; place-items: center; color: #64748b; font-size: 10px; }
+.count { font-size: 13px; color: #475569; margin-top: 14px; }
+.count strong { color: #172033; }
+.legend { margin-top: 26px; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; font-size: 12px; color: #64748b; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.note { text-align: center; margin-top: 16px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 12px; }
+@media (max-width: 520px) { .comparison { grid-template-columns: 1fr; gap: 28px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Full Attention vs Sliding Window Attention</h1>
+  <p>Each row is a Query token. Each column is a token it can attend to.</p>
+  <div class="controls">
+    <div class="control-label">
+      <label for="window-size">Window size</label>
+      <output id="window-value" for="window-size">3 tokens</output>
+    </div>
+    <input id="window-size" type="range" min="1" max="8" value="3" />
+  </div>
+
+  <div class="comparison">
+    <section class="panel">
+      <h2>Full Causal Attention</h2>
+      <div id="full-matrix" class="matrix" role="grid" aria-label="Full causal attention matrix"></div>
+      <p class="count"><strong id="full-count">36</strong> attention connections</p>
+    </section>
+    <section class="panel">
+      <h2>Sliding Window Attention</h2>
+      <div id="window-matrix" class="matrix" role="grid" aria-label="Sliding window attention matrix"></div>
+      <p class="count" aria-live="polite"><strong id="window-count">21</strong> attention connections</p>
+    </section>
+  </div>
+  <div class="legend">
+    <span><i class="swatch" style="background:#3b82f6"></i>Full attention</span>
+    <span><i class="swatch" style="background:#0d9488"></i>Window attention</span>
+    <span><i class="swatch" style="background:#eef2f7"></i>Masked</span>
+  </div>
+  <p class="note">The window includes the current token and up to w − 1 preceding tokens.</p>
+</main>
+<script>
+const N = 8;
+const slider = document.getElementById('window-size');
+function makeMatrix(id, countId, windowSize, type) {
+  const grid = document.getElementById(id);
+  grid.replaceChildren();
+  let count = 0;
+  function append(text, className, label) {
+    const el = document.createElement('div');
+    el.className = className;
+    el.textContent = text;
+    if (label) {
+      el.title = label;
+      el.setAttribute('aria-label', label);
+    }
+    grid.appendChild(el);
+  }
+  append('', 'axis-label');
+  for (let j = 0; j < N; j++) append('T' + (j + 1), 'axis-label');
+  for (let i = 0; i < N; i++) {
+    append('T' + (i + 1), 'axis-label');
+    for (let j = 0; j < N; j++) {
+      const allowed = j <= i && i - j < windowSize;
+      count += Number(allowed);
+      append('', 'cell' + (allowed ? ' ' + type : ''),
+        'Query T' + (i + 1) + ', key T' + (j + 1) + ': ' + (allowed ? 'allowed' : 'masked'));
+    }
+  }
+  document.getElementById(countId).textContent = count;
+}
+function update() {
+  const w = Number(slider.value);
+  document.getElementById('window-value').textContent = w + (w === 1 ? ' token' : ' tokens');
+  makeMatrix('window-matrix', 'window-count', w, 'window');
+}
+makeMatrix('full-matrix', 'full-count', N, 'full');
+slider.addEventListener('input', update);
+update();
+</script>
+</body>
+</html>
