@@ -49,7 +49,7 @@ const topics = [
     "questions": [
       [
         "How do one-shot and few-shot prompting differ?",
-        "<p>One-shot supplies one example; few-shot supplies several.</p><ul><li><strong>One-shot:</strong> Useful for demonstrating a simple format or transformation.</li><li><strong>Few-shot:</strong> Show multiple categories, exceptions, and contrasting cases.</li><li><strong>Risk:</strong> Example order and class imbalance can bias the answer.</li></ul><p><strong>Remember:</strong> Choose examples for coverage rather than sheer quantity.</p>"
+        "<ul><li><strong>One-shot prompting:</strong> Providing <strong>exactly one</strong> input-output example to guide the LLM. Useful for demonstrating a simple format or transformation.</li><li><strong>Few-shot prompting:</strong> Providing <strong>multiple</strong> input-output examples to help the LLM understand the expected pattern, behaviour, and output format. Useful for showing multiple categories, exceptions, and contrasting cases.</li><li><strong>Risk:</strong> Example order and class imbalance can bias the answer.</li></ul><p><strong>Remember:</strong> Choose examples for coverage rather than sheer quantity.</p>"
       ]
     ]
   },
