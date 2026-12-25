@@ -31,7 +31,7 @@ const topics = [
     "questions": [
       [
         "What makes an in-context example useful?",
-        "<p>An example demonstrates an input and the output behavior you want without changing model weights.</p><ul><li><strong>Coverage:</strong> Include representative inputs and difficult edge cases.</li><li><strong>Consistency:</strong> Match the exact requested schema, style, and labeling rules.</li><li><strong>Separation:</strong> Keep examples distinct from the live user request and avoid including evaluation answers.</li></ul><p><strong>Remember:</strong> Examples should demonstrate the rule, not accidentally contradict it.</p>"
+        "<p><strong>1. Definition:</strong> An <strong>in-context example</strong> is a sample <strong>input-output pair</strong> provided within a prompt to demonstrate how the LLM should perform a task <strong>without updating its model weights</strong>.</p><p><strong>2. Real-Life Analogy:</strong> Imagine teacher tumhe maths ka question solve karne se pehle kuch solved examples dikhata hai. Tum examples se pattern samajhte ho aur naye question ko usi pattern mein solve karte ho. LLM bhi in-context examples se expected pattern samajhta hai.</p><ul><li><strong>Coverage:</strong> Include representative inputs and difficult edge cases.</li><li><strong>Consistency:</strong> Match the exact requested schema, style, and labeling rules.</li><li><strong>Separation:</strong> Keep examples distinct from the live user request and avoid including evaluation answers.</li></ul><p><strong>Remember:</strong> Examples should demonstrate the rule, not accidentally contradict it.</p>"
       ]
     ]
   },
