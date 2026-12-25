@@ -13,7 +13,7 @@ const topics = [
     "questions": [
       [
         "How should a user prompt express the task?",
-        "<p>A user prompt supplies the current request and the information needed to answer it.</p><ul><li><strong>Instruction:</strong> State the desired action and acceptance criteria.</li><li><strong>Context:</strong> Delimit documents and input data so their role is clear.</li><li><strong>Ambiguity:</strong> Specify audience, scope, and the behavior for missing information.</li></ul><p><strong>Remember:</strong> Clear input reduces unnecessary guessing.</p>"
+        "<p><strong>1. Definition:</strong> A <strong>user prompt</strong> should clearly express the specific task the user wants the AI to perform, including relevant <strong>context</strong>, <strong>requirements</strong>, <strong>constraints</strong>, and <strong>expected output</strong>.</p><p><strong>2. Real-Life Analogy:</strong> Imagine tum restaurant mein order kar rahe ho.</p><ul><li><strong>Unclear order:</strong> <em>Kuch khane ke liye le aao.</em></li><li><strong>Clear order:</strong> <em>Ek paneer pizza le aao, medium size, without onion.</em></li></ul><p>Jitni clear instructions hongi, utna hi expected result milne ka chance badhega.</p><ul><li><strong>Instruction:</strong> State the desired action and acceptance criteria.</li><li><strong>Context:</strong> Delimit documents and input data so their role is clear.</li><li><strong>Ambiguity:</strong> Specify audience, scope, and the behavior for missing information.</li></ul><p><strong>Remember:</strong> Clear input reduces unnecessary guessing.</p>"
       ]
     ]
   },
