@@ -378,7 +378,7 @@
       "bullet": "Specifying what NOT to do",
       "type": "conceptual",
       "question": "How should negative constraints be written?",
-      "answer": "<p>Use targeted prohibitions for known failure modes and pair them with the desired behavior.</p><ul><li><strong>Example:</strong> Say use null for missing dates and do not invent them.</li><li><strong>Priority:</strong> Keep critical constraints clear rather than adding an exhaustive list of negatives.</li><li><strong>Enforcement:</strong> Enforce authorization, schemas, and length limits in application code where possible.</li></ul><p><strong>Remember:</strong> Negative instructions help communicate intent but are not security controls.</p>"
+      "answer": "<p><strong>1. Definition:</strong> <strong>Negative constraints</strong> are instructions that specify what an LLM should <strong>avoid doing</strong>.</p><p><strong>2. Analogy:</strong> Imagine teacher ek student ko bolta hai:</p><ul><li><strong>Weak instruction:</strong> <em>Galat mat likhna.</em></li><li><strong>Better instruction:</strong> <em>Agar answer nahi pata hai, toh guess karne ke bajaye teacher se clarification lo.</em></li></ul><p><strong>Weak prompt:</strong></p><blockquote>Never provide incorrect application information.</blockquote><p><strong>Better prompt:</strong></p><blockquote>Do not invent application statuses. Retrieve the current status using the authorized application API. If the API is unavailable, inform the user that the status could not be verified.</blockquote><p><strong>Production Best Practices:</strong></p><ul><li>Avoid vague or ambiguous restrictions.</li><li>Provide positive alternatives wherever possible.</li><li>Avoid conflicting or unnecessarily numerous constraints.</li><li>Enforce critical security restrictions through backend code.</li></ul><p><strong>Remember:</strong> Negative instructions help communicate intent but are not security controls.</p>"
     },
     {
       "id": 30,
@@ -405,7 +405,7 @@
       "bullet": "A/B testing prompts",
       "type": "conceptual",
       "question": "How should production prompt variants be compared?",
-      "answer": "<p>Compare variants on stable success metrics with representative traffic or held-out examples.</p><ul><li><strong>Assignment:</strong> Randomize consistently by user or task to reduce contamination.</li><li><strong>Metrics:</strong> Track accuracy, safety, latency, cost, and failure rates.</li><li><strong>Decision:</strong> Use sufficient samples and predefined criteria rather than a few appealing examples.</li></ul><p><strong>Remember:</strong> Better wording is useful only if it improves measured outcomes.</p>"
+      "answer": "<p><strong>Analogy:</strong> Imagine tumhe check karna hai ki do teachers mein se kaun better padhata hai. Dono ke students ko <strong>same syllabus aur same exam</strong> do, phir results compare karo. Sirf ek student ka answer dekhkar teacher decide nahi karoge — similarly, prompts ko <strong>multiple test cases</strong> par evaluate karna chahiye.</p><ul><li><strong>Assignment:</strong> Randomize consistently by user or task to reduce contamination.</li><li><strong>Metrics:</strong> Track accuracy, safety, latency, cost, and failure rates.</li><li><strong>Decision:</strong> Use sufficient samples and predefined criteria rather than a few appealing examples.</li></ul><p><strong>Remember:</strong> Better wording is useful only if it improves measured outcomes.</p>"
     },
     {
       "id": 33,
