@@ -179,6 +179,15 @@ const topics = [
     ]
   },
   {
+    "title": "SFT vs RLHF vs Constitutional AI vs DPO (Quick Note)",
+    "questions": [
+      [
+        "Quick Note: SFT vs RLHF vs Constitutional AI vs DPO",
+        "<ul><li><strong>SFT:</strong> Learn from correct response examples.</li><li><strong>RLHF:</strong> Learn from rewards predicted using human preferences.</li><li><strong>Constitutional AI:</strong> Learn from AI feedback guided by predefined principles.</li><li><strong>DPO:</strong> Learn directly from response preferences.</li></ul>"
+      ]
+    ]
+  },
+  {
     "title": "Scaling laws - model size, data, compute",
     "questions": [
       [
