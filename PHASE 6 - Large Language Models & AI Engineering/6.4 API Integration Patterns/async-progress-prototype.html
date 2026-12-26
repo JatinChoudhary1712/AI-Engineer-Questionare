@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Async LLM Workflow — Progress Prototype</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #ffffff;
+    color: #0f172a;
+    padding: 12px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 18px 20px;
+    max-width: 680px;
+    margin: 0 auto;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .badge {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 11px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: #475569;
+  }
+  .badge.running {
+    background: #dbeafe;
+    color: #1d4ed8;
+  }
+  .badge.completed {
+    background: #dcfce7;
+    color: #15803d;
+  }
+  .pct {
+    font-size: 28px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 8px;
+    font-variant-numeric: tabular-nums;
+  }
+  .bar-track {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  .bar-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #10b981, #059669);
+    border-radius: 999px;
+    transition: width 0.45s ease;
+  }
+  .steps {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin-bottom: 18px;
+  }
+  .step {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #64748b;
+    transition: color 0.25s ease;
+  }
+  .step-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .icon {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid #cbd5e1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 800;
+    color: transparent;
+    flex-shrink: 0;
+    transition: all 0.25s ease;
+  }
+  .step.active {
+    color: #1e40af;
+    font-weight: 600;
+  }
+  .step.active .icon {
+    border-color: #2563eb;
+    border-top-color: transparent;
+    animation: spin 0.8s linear infinite;
+  }
+  .step.done {
+    color: #0f172a;
+    font-weight: 500;
+  }
+  .step.done .icon {
+    border-color: #16a34a;
+    background: #dcfce7;
+    color: #16a34a;
+    animation: none;
+  }
+  .status-text {
+    font-size: 13px;
+    font-weight: 600;
+    color: #94a3b8;
+  }
+  .step.active .status-text {
+    color: #2563eb;
+  }
+  .step.done .status-text {
+    color: #15803d;
+  }
+  .btn {
+    width: 100%;
+    padding: 11px 16px;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #ffffff;
+    background: #0f172a;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.2s ease, opacity 0.2s ease;
+  }
+  .btn:hover:not(:disabled) {
+    background: #1e293b;
+  }
+  .btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+  .caption {
+    margin-top: 10px;
+    font-size: 12.5px;
+    color: #64748b;
+  }
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="title">Resume Processing</div>
+      <span id="badge" class="badge completed">Completed</span>
+    </div>
+    <div id="pct" class="pct">100%</div>
+    <div class="bar-track">
+      <div id="bar" class="bar-fill" style="width:100%;"></div>
+    </div>
+    <ul id="steps" class="steps"></ul>
+    <button id="runBtn" class="btn">Run again</button>
+    <div class="caption">Simulated milestone-based progress</div>
+  </div>
+
+<script>
+  const milestones = [
+    { label: "Resume uploaded", pct: 15, delay: 700 },
+    { label: "Extracting text", pct: 35, delay: 900 },
+    { label: "Parsing with LLM", pct: 65, delay: 1200 },
+    { label: "Validating structured JSON", pct: 85, delay: 800 },
+    { label: "Saving to database", pct: 100, delay: 700 }
+  ];
+
+  const stepsEl = document.getElementById("steps");
+  const pctEl = document.getElementById("pct");
+  const barEl = document.getElementById("bar");
+  const badgeEl = document.getElementById("badge");
+  const runBtn = document.getElementById("runBtn");
+  let timers = [];
+
+  function renderSteps(states) {
+    stepsEl.innerHTML = milestones.map((m, i) => {
+      const s = states[i];
+      const text = s === "done" ? "Done" : s === "active" ? "In progress..." : "Pending";
+      return `<li class="step ${s}">
+        <span class="step-left"><span class="icon">✓</span><span>${m.label}</span></span>
+        <span class="status-text">${text}</span>
+      </li>`;
+    }).join("");
+  }
+
+  function runSimulation() {
+    timers.forEach(clearTimeout);
+    timers = [];
+    const states = milestones.map(() => "pending");
+    renderSteps(states);
+    pctEl.textContent = "0%";
+    barEl.style.width = "0%";
+    badgeEl.textContent = "Processing...";
+    badgeEl.className = "badge running";
+    runBtn.disabled = true;
+    runBtn.textContent = "Running...";
+
+    let elapsed = 0;
+    milestones.forEach((m, i) => {
+      const startTimer = setTimeout(() => {
+        states[i] = "active";
+        renderSteps(states);
+      }, elapsed + 80);
+      timers.push(startTimer);
+
+      elapsed += m.delay;
+      const doneTimer = setTimeout(() => {
+        states[i] = "done";
+        renderSteps(states);
+        pctEl.textContent = m.pct + "%";
+        barEl.style.width = m.pct + "%";
+        if (i === milestones.length - 1) {
+          badgeEl.textContent = "Completed";
+          badgeEl.className = "badge completed";
+          runBtn.disabled = false;
+          runBtn.textContent = "Run again";
+        }
+      }, elapsed);
+      timers.push(doneTimer);
+    });
+  }
+
+  // Start in Completed (100%) state matching the reference screenshot
+  renderSteps(milestones.map(() => "done"));
+  runBtn.addEventListener("click", runSimulation);
+</script>
+</body>
+</html>
