@@ -954,7 +954,7 @@
       "bullet": "Per-user rate limiting with Redis",
       "type": "conceptual",
       "question": "How can Redis enforce per-user AI request limits?",
-      "answer": "<p>Use shared atomic counters or a token bucket keyed by authenticated user and policy window.</p><ul><li><strong>Atomicity:</strong> Apply increment and expiry or token consumption in a transaction or script to avoid races.</li><li><strong>Budgets:</strong> Enforce requests, concurrency, and token or cost reservations where needed.</li><li><strong>Failures:</strong> Choose explicit behavior when Redis is unavailable and avoid silently allowing unlimited traffic.</li></ul><p><strong>Remember:</strong> Do not trust a client-supplied user ID as the rate-limit identity.</p>"
+      "answer": "<p><strong>1. Definition:</strong> Redis can enforce per-user AI request limits by maintaining a request counter for each user within a defined time window. Agar user allowed limit exceed karta hai, toh backend uski request reject kar deta hai before calling the LLM.</p><p>Use shared atomic counters or a token bucket keyed by authenticated user and policy window.</p><ul><li><strong>Atomicity:</strong> Apply increment and expiry or token consumption in a transaction or script to avoid races.</li><li><strong>Budgets:</strong> Enforce requests, concurrency, and token or cost reservations where needed.</li><li><strong>Failures:</strong> Choose explicit behavior when Redis is unavailable and avoid silently allowing unlimited traffic.</li></ul><p><strong>Remember:</strong> Do not trust a client-supplied user ID as the rate-limit identity.</p>"
     },
     {
       "id": 94,
