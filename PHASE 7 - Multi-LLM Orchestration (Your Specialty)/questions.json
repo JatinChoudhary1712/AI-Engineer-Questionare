@@ -27,7 +27,7 @@
       "bullet": "Reliability - fallback when one provider is down",
       "type": "conceptual",
       "question": "How can multiple providers improve reliability?",
-      "answer": "<p>An independently operated provider can serve eligible requests when the primary dependency fails.</p><ul><li><strong>Failure domains:</strong> Separate providers may avoid the same service outage, but your gateway, network, or shared dependency can still fail.</li><li><strong>Compatibility:</strong> Check that the fallback supports the required context, tools, modalities, and output contract.</li><li><strong>Policy:</strong> Route only to providers permitted for that tenant's data.</li></ul><p><strong>Remember:</strong> Redundancy helps when failover is both operationally tested and authorized.</p>"
+      "answer": "<p>Multiple providers improve reliability by eliminating dependency on a single AI provider. If one provider experiences an:</p><ol><li><strong>Outage</strong></li><li><strong>API timeout</strong></li><li><strong>Rate limit</strong></li><li><strong>High latency</strong></li></ol><p>the system automatically switches to another available provider.</p><p><strong>Key Mechanisms</strong></p><ul><li><strong>Automatic failover:</strong> Switch to another provider when one fails.</li><li><strong>Load balancing:</strong> Distribute traffic across providers.</li><li><strong>Health monitoring:</strong> Detect unhealthy providers.</li><li><strong>Circuit breaker:</strong> Temporarily stop sending requests to failing providers.</li></ul>"
     },
     {
       "id": 4,
@@ -36,7 +36,7 @@
       "bullet": "Latency - route to fastest model for simple queries",
       "type": "conceptual",
       "question": "How should a router optimize latency for simple queries?",
-      "answer": "<p>Prefer a model and execution path that meet the request's quality requirement within its deadline.</p><ul><li><strong>Measurements:</strong> Track time to first useful output and full completion time under actual load.</li><li><strong>Admission:</strong> Account for queue delay, current capacity, and rate limits before sending work.</li><li><strong>Overhead:</strong> Keep task classification and retrieval costs small enough that they do not erase the benefit.</li></ul><p><strong>Remember:</strong> Fast token generation does not automatically mean a fast end-to-end response.</p>"
+      "answer": "<p>A router should optimize latency by quickly identifying simple queries and forwarding them to faster, lightweight LLMs instead of expensive reasoning models.</p><p>The router itself can use hardcoded rules, a trained ML classifier, embedding-based classification, or a small LLM to determine query complexity while minimizing routing overhead.</p>"
     },
     {
       "id": 5,
