@@ -9,7 +9,7 @@
       "bullet": "No single model is best for all tasks",
       "type": "conceptual",
       "question": "Why is no single language model best for every task?",
-      "answer": "<p>Model quality depends on the task, inputs, serving configuration, and constraints.</p><ul><li><strong>Specialization:</strong> A model that extracts structured fields well may perform differently on coding or long-document reasoning.</li><li><strong>Evaluation:</strong> Compare candidate models using the same held-out tasks and measurable success criteria.</li><li><strong>Tradeoff:</strong> Quality, cost, latency, context capacity, and permitted data handling can favor different choices.</li></ul><p><strong>Remember:</strong> Choose from evidence on your workload rather than a universal model ranking.</p>"
+      "answer": "<p>No single language model is best for every task because different models are designed and optimized for different capabilities, such as reasoning, coding, speed, accuracy, and cost efficiency.</p><p>No single language model is best for every task because models have different training data, architectures, optimization objectives, and trade-offs between accuracy, latency, and cost. Production systems should select models based on task-specific requirements rather than relying on a single model.</p>"
     },
     {
       "id": 2,
