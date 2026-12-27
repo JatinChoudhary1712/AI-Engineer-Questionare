@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Budget-Aware Routing Illustration</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #ffffff;
+    color: #0f172a;
+    padding: 10px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 18px 20px;
+    max-width: 720px;
+    margin: 0 auto;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4px;
+  }
+  .subtitle {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+  }
+  .amount-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  .amount {
+    font-size: 28px;
+    font-weight: 800;
+    color: #0f172a;
+    font-variant-numeric: tabular-nums;
+  }
+  .badge {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+  }
+  input[type="range"] {
+    width: 100%;
+    height: 8px;
+    -webkit-appearance: none;
+    appearance: none;
+    background: #e2e8f0;
+    border-radius: 999px;
+    outline: none;
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 3px solid #0f172a;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.25);
+    cursor: pointer;
+  }
+  input[type="range"]::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 3px solid #0f172a;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.25);
+    cursor: pointer;
+  }
+  .bar-track {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 14px;
+  }
+  .bar-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 999px;
+    transition: width 0.2s ease, background-color 0.2s ease;
+  }
+  .presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .preset {
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #334155;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .preset:hover {
+    background: #e2e8f0;
+  }
+  .divider {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 12px 0;
+  }
+  .policy-label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 4px;
+  }
+  .policy-title {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 4px;
+    transition: color 0.2s ease;
+  }
+  .policy-desc {
+    font-size: 14px;
+    font-weight: 500;
+    color: #0f172a;
+    margin-bottom: 8px;
+  }
+  .remaining {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+    font-variant-numeric: tabular-nums;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="top-row">
+      <span class="subtitle">Monthly Budget: $1,000</span>
+      <span class="subtitle">Drag slider to test policy</span>
+    </div>
+    <div class="amount-row">
+      <div id="amount" class="amount">$0</div>
+      <span id="badge" class="badge">0% consumed</span>
+    </div>
+    <input id="slider" type="range" min="0" max="1000" step="10" value="0" aria-label="Monthly spend slider" />
+    <div class="bar-track">
+      <div id="bar" class="bar-fill"></div>
+    </div>
+    <div class="presets">
+      <button class="preset" data-val="0">$0 (0%)</button>
+      <button class="preset" data-val="290">$290 (29%)</button>
+      <button class="preset" data-val="600">$600 (60%)</button>
+      <button class="preset" data-val="880">$880 (88%)</button>
+      <button class="preset" data-val="980">$980 (98%)</button>
+      <button class="preset" data-val="1000">$1,000 (100%)</button>
+    </div>
+    <hr class="divider" />
+    <div class="policy-label">Active routing policy</div>
+    <div id="policyTitle" class="policy-title">Normal Routing</div>
+    <div id="policyDesc" class="policy-desc">All authorized models available. Optimize for task requirements.</div>
+    <div id="remaining" class="remaining">Remaining budget: $1,000</div>
+  </div>
+
+<script>
+  const BUDGET = 1000;
+  const slider = document.getElementById("slider");
+  const amountEl = document.getElementById("amount");
+  const badgeEl = document.getElementById("badge");
+  const barEl = document.getElementById("bar");
+  const policyTitleEl = document.getElementById("policyTitle");
+  const policyDescEl = document.getElementById("policyDesc");
+  const remainingEl = document.getElementById("remaining");
+
+  function getPolicy(pct) {
+    if (pct >= 100) {
+      return {
+        title: "Budget Exhausted",
+        desc: "Block paid requests or use an authorized alternative that fits the budget.",
+        bar: "#dc2626",
+        text: "#b91c1c",
+        bg: "#fee2e2"
+      };
+    }
+    if (pct >= 95) {
+      return {
+        title: "Strict Budget Protection",
+        desc: "Prioritize essential requests and restrict nonessential spending.",
+        bar: "#ef4444",
+        text: "#b91c1c",
+        bg: "#fee2e2"
+      };
+    }
+    if (pct >= 80) {
+      return {
+        title: "Conservative Routing",
+        desc: "Restrict expensive models to tasks that genuinely require them.",
+        bar: "#f59e0b",
+        text: "#92400e",
+        bg: "#ffedd5"
+      };
+    }
+    if (pct >= 50) {
+      return {
+        title: "Cost-Aware Routing",
+        desc: "Prefer cheaper models whenever they meet quality requirements.",
+        bar: "#2563eb",
+        text: "#1d4ed8",
+        bg: "#dbeafe"
+      };
+    }
+    return {
+      title: "Normal Routing",
+      desc: "All authorized models available. Optimize for task requirements.",
+      bar: "#16a34a",
+      text: "#15803d",
+      bg: "#dcfce7"
+    };
+  }
+
+  function update(val) {
+    const spent = Math.max(0, Math.min(BUDGET, Number(val)));
+    const pct = Math.round((spent / BUDGET) * 100);
+    const rem = BUDGET - spent;
+    const p = getPolicy(pct);
+
+    slider.value = spent;
+    amountEl.textContent = "$" + spent.toLocaleString();
+    badgeEl.textContent = pct + "% consumed";
+    badgeEl.style.background = p.bg;
+    badgeEl.style.color = p.text;
+    barEl.style.width = pct + "%";
+    barEl.style.backgroundColor = p.bar;
+    policyTitleEl.textContent = p.title;
+    policyTitleEl.style.color = p.text;
+    policyDescEl.textContent = p.desc;
+    remainingEl.textContent = "Remaining budget: $" + rem.toLocaleString();
+  }
+
+  slider.addEventListener("input", (e) => update(e.target.value));
+  document.querySelectorAll(".preset").forEach((btn) => {
+    btn.addEventListener("click", () => update(btn.dataset.val));
+  });
+
+  update(0);
+</script>
+</body>
+</html>
