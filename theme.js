@@ -138,14 +138,30 @@
     if (Number.isFinite(saved) && saved >= fsMin && saved <= fsMax) fontScale = saved;
   } catch { /* Default to 100% if storage is unavailable. */ }
 
+  const scaleElementFonts = () => {
+    const ratio = fontScale / 100;
+    document.documentElement.style.fontSize = fontScale === 100 ? '' : `${fontScale}%`;
+    const scope = document.querySelectorAll('body *:not(#recall-fs-widget):not(#recall-fs-widget *):not(svg):not(svg *)');
+    scope.forEach(el => {
+      if (el.tagName === 'SCRIPT' || el.tagName === 'STYLE') return;
+      if (!el.dataset.recallBaseFs) {
+        // Only record elements that actually declare an inline font-size or sit inside .answer
+        const hasInline = el.style && el.style.fontSize;
+        if (!hasInline) return;
+        const px = parseFloat(getComputedStyle(el).fontSize);
+        if (Number.isFinite(px) && px > 0) el.dataset.recallBaseFs = String(px);
+      }
+      if (el.dataset.recallBaseFs) {
+        el.style.fontSize = fontScale === 100
+          ? `${el.dataset.recallBaseFs}px`
+          : `${(parseFloat(el.dataset.recallBaseFs) * ratio).toFixed(2)}px`;
+      }
+    });
+  };
+
   const applyFontScale = () => {
-    const root = document.documentElement;
-    if (fontScale === 100) {
-      root.style.fontSize = '';
-      root.style.zoom = '';
-    } else {
-      root.style.zoom = (fontScale / 100).toString();
-    }
+    document.documentElement.style.zoom = '';
+    scaleElementFonts();
     const label = document.getElementById('recall-fs-label');
     if (label) label.textContent = `${fontScale}%`;
   };
@@ -157,7 +173,7 @@
     bar.id = 'recall-fs-widget';
     bar.setAttribute('role', 'group');
     bar.setAttribute('aria-label', 'Text size controls');
-    bar.style.cssText = 'position:fixed;right:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(15,23,42,0.88);color:#f8fafc;border:1px solid rgba(148,163,184,0.35);box-shadow:0 4px 16px rgba(15,23,42,0.22);backdrop-filter:blur(8px);font-family:system-ui,-apple-system,sans-serif;font-size:12px;line-height:1;';
+    bar.style.cssText = 'position:fixed;left:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(15,23,42,0.88);color:#f8fafc;border:1px solid rgba(148,163,184,0.35);box-shadow:0 4px 16px rgba(15,23,42,0.22);backdrop-filter:blur(8px);font-family:system-ui,-apple-system,sans-serif;font-size:12px;line-height:1;';
 
     const mkBtn = (text, title, onClick) => {
       const btn = document.createElement('button');
@@ -189,7 +205,7 @@
   };
 
   if (document.body) mountFontControls();
-  else document.addEventListener('DOMContentLoaded', mountFontControls, { once: true });
+  else document.addEventListener('DOMContentLoaded', () => { mountFontControls(); applyFontScale(); }, { once: true });
 
   window.addEventListener('storage', event => {
     if (event.key !== fsKey) return;
