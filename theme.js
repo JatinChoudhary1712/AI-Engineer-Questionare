@@ -126,4 +126,75 @@
     apply();
   });
   apply();
+
+  // Global font-size adjuster (A- / reset / A+), saved across pages.
+  const fsKey = 'recall.fontScale.v1';
+  const fsMin = 70;
+  const fsMax = 130;
+  const fsStep = 5;
+  let fontScale = 100;
+  try {
+    const saved = Number(localStorage.getItem(fsKey));
+    if (Number.isFinite(saved) && saved >= fsMin && saved <= fsMax) fontScale = saved;
+  } catch { /* Default to 100% if storage is unavailable. */ }
+
+  const applyFontScale = () => {
+    const root = document.documentElement;
+    if (fontScale === 100) {
+      root.style.fontSize = '';
+      root.style.zoom = '';
+    } else {
+      root.style.zoom = (fontScale / 100).toString();
+    }
+    const label = document.getElementById('recall-fs-label');
+    if (label) label.textContent = `${fontScale}%`;
+  };
+  applyFontScale();
+
+  const mountFontControls = () => {
+    if (document.getElementById('recall-fs-widget')) return;
+    const bar = document.createElement('div');
+    bar.id = 'recall-fs-widget';
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', 'Text size controls');
+    bar.style.cssText = 'position:fixed;right:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(15,23,42,0.88);color:#f8fafc;border:1px solid rgba(148,163,184,0.35);box-shadow:0 4px 16px rgba(15,23,42,0.22);backdrop-filter:blur(8px);font-family:system-ui,-apple-system,sans-serif;font-size:12px;line-height:1;';
+
+    const mkBtn = (text, title, onClick) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = text;
+      btn.title = title;
+      btn.style.cssText = 'border:none;background:transparent;color:#f8fafc;font:inherit;font-weight:700;padding:6px 10px;border-radius:999px;cursor:pointer;transition:background 0.15s ease;';
+      btn.addEventListener('mouseenter', () => { btn.style.background = 'rgba(255,255,255,0.16)'; });
+      btn.addEventListener('mouseleave', () => { btn.style.background = 'transparent'; });
+      btn.addEventListener('click', onClick);
+      return btn;
+    };
+
+    const setScale = next => {
+      fontScale = Math.max(fsMin, Math.min(fsMax, next));
+      try { localStorage.setItem(fsKey, String(fontScale)); } catch {}
+      applyFontScale();
+    };
+
+    const minus = mkBtn('A−', 'Decrease text size', () => setScale(fontScale - fsStep));
+    const reset = mkBtn(`${fontScale}%`, 'Reset text size to 100%', () => setScale(100));
+    reset.id = 'recall-fs-label';
+    reset.style.minWidth = '44px';
+    reset.style.fontWeight = '600';
+    const plus = mkBtn('A+', 'Increase text size', () => setScale(fontScale + fsStep));
+
+    bar.append(minus, reset, plus);
+    document.body.appendChild(bar);
+  };
+
+  if (document.body) mountFontControls();
+  else document.addEventListener('DOMContentLoaded', mountFontControls, { once: true });
+
+  window.addEventListener('storage', event => {
+    if (event.key !== fsKey) return;
+    const saved = Number(event.newValue);
+    fontScale = (Number.isFinite(saved) && saved >= fsMin && saved <= fsMax) ? saved : 100;
+    applyFontScale();
+  });
 })();
