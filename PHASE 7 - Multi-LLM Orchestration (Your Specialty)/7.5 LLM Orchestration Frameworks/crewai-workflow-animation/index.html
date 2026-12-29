@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CrewAI Workflow Animation</title><link rel="stylesheet" href="styles.css"><style>html{color-scheme:dark}body{background:#101113;margin:0;padding:20px;}</style></head><body>
+<div id="crew-demo">
+  <div class="cw-toolbar">
+    <div>
+      <div class="cw-title">CrewAI workflow</div>
+      <div class="cw-subtitle">Sequential execution · Simulation</div>
+    </div>
+    <div class="cw-buttons">
+      <button class="cw-run" type="button" data-play>▶ Run crew</button>
+      <button class="cw-reset" type="button" data-reset aria-label="Reset workflow">↻ Reset</button>
+    </div>
+  </div>
+  <div class="cw-outer">
+    <div class="cw-crew">
+      <header class="cw-crew-title">Crew <span class="cw-process">SEQUENTIAL</span></header>
+      <section class="cw-agent" data-agent="researcher">
+        <header><span class="cw-agent-icon" aria-hidden="true">⌕</span><strong>Agent 1 — Researcher</strong><span class="cw-status" data-status>Waiting</span></header>
+        <dl><dt>Role</dt><dd>Market Researcher</dd><dt>Goal</dt><dd>Find relevant information</dd><dt>Backstory</dt><dd>Experienced industry analyst</dd></dl>
+        <div class="cw-task"><div class="cw-task-label">Assigned task</div><div>Research the AI market</div><div class="cw-track"><div data-progress></div></div><div class="cw-task-detail" data-detail>Ready to start</div></div>
+      </section>
+      <div class="cw-connector" data-connector="context">
+        <div class="cw-rail"><span class="cw-packet"></span></div>
+        <span data-context>Research output passed as context</span>
+      </div>
+      <section class="cw-agent" data-agent="writer">
+        <header><span class="cw-agent-icon" aria-hidden="true">✎</span><strong>Agent 2 — Writer</strong><span class="cw-status" data-status>Waiting</span></header>
+        <dl><dt>Role</dt><dd>Technical Writer</dd><dt>Goal</dt><dd>Generate a structured report</dd><dt>Backstory</dt><dd>Experienced technical author</dd></dl>
+        <div class="cw-task"><div class="cw-task-label">Assigned task</div><div>Write a report using research</div><div class="cw-track"><div data-progress></div></div><div class="cw-task-detail" data-detail>Awaiting research context</div></div>
+      </section>
+    </div>
+    <div class="cw-connector cw-final-connector" data-connector="report"><div class="cw-rail"><span class="cw-packet"></span></div></div>
+    <section class="cw-report" data-report>
+      <div class="cw-report-head"><span aria-hidden="true">▤</span> Final Research Report <span class="cw-report-state" data-report-state>Pending</span></div>
+      <div class="cw-report-content" data-report-content hidden>
+        <strong>AI market overview</strong>
+        <p>Illustrative findings: growing adoption of AI copilots, enterprise automation, and demand for trustworthy AI systems.</p>
+      </div>
+    </section>
+  </div>
+  <div class="cw-footer"><span data-live aria-live="polite">Ready to execute</span><span data-clock>0.0s / 9.0s</span></div>
+  <div class="cw-overall" role="progressbar" aria-label="Workflow progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div data-overall></div></div>
+</div>
+<script src="app.js"></script></body></html>
