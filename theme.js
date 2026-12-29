@@ -201,7 +201,7 @@
     const plus = mkBtn('A+', 'Increase text size', () => setScale(fontScale + fsStep));
 
     bar.append(minus, reset, plus);
-    document.body.appendChild(bar);
+    (document.querySelector('.recall-sidebar') || document.body).appendChild(bar);
   };
 
   if (document.body) mountFontControls();

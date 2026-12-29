@@ -220,8 +220,13 @@
   syncCollapseLabel();
   brandRow.append(brand,collapseBtn);
   const nav=el('nav','product-nav');nav.setAttribute('aria-label','Main navigation');
-  nav.append(el('p','nav-group-label','LEARNING'));
-  const navItems=[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['bookmarks','Bookmarks'],['projects','Projects'],['inference','Inference Engine'],['inference-map','LLM Inference P&S'],['checklist','Checklist'],['jobs','Job Websites'],['interview-experience','Interview Experience'],...Object.entries(notebookTypes).map(([key,config])=>[key,config.title])];
+  const navGroups=[
+    ['Learning', [['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['checklist','Checklist']]],
+    ['Projects & Engineering', [['projects','Projects'],['inference','Inference Engine'],['inference-map','LLM Inference P&S']]],
+    ['Career', [['jobs','Job Websites'],['interview-experience','Interview Experience'],['interviews',notebookTypes.interviews.title]]],
+    ['Personal Space', [['bookmarks','Bookmarks'],['resources',notebookTypes.resources.title],['ux',notebookTypes.ux.title],['miscellaneous',notebookTypes.miscellaneous.title]]]
+  ];
+  const navItems=navGroups.flatMap(([,items])=>items);
   const inferenceWeeks=[
     {id:'w1',title:'Week 1 — From Matmul to Text',summary:'Build the core Qwen3 transformer forward pass and text generation loop using raw array operations.',items:[
       'Implement Attention & Grouped-Query Attention (GQA) from raw array ops',
@@ -261,14 +266,21 @@
     }
     return { total, done };
   };
-  for(const [key,title]of navItems){
-    if(key==='resources')nav.append(el('p','personal-nav-label','PERSONAL SPACE'));
-    const a=el('a');a.href=url(key);a.dataset.page=key;a.dataset.tooltip=title;
-    a.innerHTML=icon(key==='questions'?'search':key==='checklist'?'check':key)+`<span>${title}</span>`;
-    if(key==='bookmarks'){const b=el('span','nav-badge',String(Object.keys(bookmarks).filter(k=>bookmarks[k]).length));b.dataset.badgeFor='bookmarks';if(b.textContent==='0')b.hidden=true;a.append(b);}
-    if(key==='checklist'){const {done,total}=checklistTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='checklist';if(!total)b.hidden=true;a.append(b);}
-    if(key==='inference'){const {done,total}=inferenceTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='inference';if(!total)b.hidden=true;a.append(b);}
-    nav.append(a);
+  for(const [label,items] of navGroups){
+    const group=el('div','nav-group');
+    group.setAttribute('role','group');
+    group.setAttribute('aria-label',label);
+    group.append(el('p','nav-group-label',label));
+    for(const [key,title] of items){
+      const a=el('a');a.href=url(key);a.dataset.page=key;a.dataset.tooltip=title;
+      a.innerHTML=icon(key==='questions'?'search':key==='checklist'?'check':key)+`<span>${title}</span>`;
+      if(key==='bookmarks'){const b=el('span','nav-badge',String(Object.keys(bookmarks).filter(k=>bookmarks[k]).length));b.dataset.badgeFor='bookmarks';if(b.textContent==='0')b.hidden=true;a.append(b);}
+      if(key==='checklist'){const {done,total}=checklistTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='checklist';if(!total)b.hidden=true;a.append(b);}
+      if(key==='inference'){const {done,total}=inferenceTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='inference';if(!total)b.hidden=true;a.append(b);}
+      a.setAttribute('aria-label',title);
+      group.append(a);
+    }
+    nav.append(group);
   }
   const syncBadges=(animate=false)=>{
     const bCount=Object.keys(bookmarks).filter(k=>bookmarks[k]).length;
@@ -338,7 +350,7 @@
     if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();searchInput.focus();searchInput.select();}
     if(e.key==='Escape'){results.hidden=true;searchInput.setAttribute('aria-expanded','false');if(document.body.classList.contains('drawer-open')){closeDrawer();menu.focus();}}
     if(!results.hidden&&['ArrowDown','ArrowUp'].includes(e.key)){const links=[...results.querySelectorAll('a')];if(!links.length)return;e.preventDefault();const at=links.indexOf(document.activeElement);links[(at+(e.key==='ArrowDown'?1:-1)+links.length)%links.length].focus();}
-    if(e.key==='Tab'&&document.body.classList.contains('drawer-open')){const controls=[...sidebar.querySelectorAll('a,select')];const first=controls[0],last=controls.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}
+    if(e.key==='Tab'&&document.body.classList.contains('drawer-open')){const controls=[...sidebar.querySelectorAll('a,select,#recall-fs-widget button')];const first=controls[0],last=controls.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}
   });
   let main;
   const updateNav=view=>nav.querySelectorAll('a').forEach(a=>{if(a.dataset.page===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -1030,7 +1042,37 @@
     const container=el('div','checklist-sections');
     const empty=el('p','empty-state','No matching concepts. Try another keyword or filter.');
     empty.hidden=true;
-    main.append(container,empty);
+    const panel=el('dialog','topic-panel');
+    panel.setAttribute('aria-labelledby','topic-panel-title');
+    const header=el('header','topic-panel-header');
+    const heading=el('div');
+    const sectionName=el('p');
+    const topicName=el('h2');
+    topicName.id='topic-panel-title';
+    heading.append(sectionName,topicName);
+    const close=el('button','topic-panel-close','\u00d7');
+    close.type='button';
+    close.setAttribute('aria-label','Close topic');
+    close.onclick=()=>panel.close();
+    panel.onclick=e=>{
+      if(e.target===panel && e.clientX<panel.getBoundingClientRect().left)panel.close();
+    };
+    const panelActions=el('div','topic-panel-actions');
+    const resizePanel=el('button','topic-panel-expand');
+    resizePanel.type='button';
+    const setPanelExpanded=expanded=>{
+      panel.classList.toggle('is-expanded',expanded);
+      resizePanel.title=expanded?'Restore sidebar':'Expand sidebar';
+      resizePanel.setAttribute('aria-label',resizePanel.title);
+      const path=expanded?'M9 3v6H3m12-6v6h6M9 21v-6H3m12 6v-6h6':'M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6';
+      resizePanel.innerHTML=`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>`;
+    };
+    resizePanel.onclick=()=>setPanelExpanded(!panel.classList.contains('is-expanded'));
+    close.title='Close topic';
+    panelActions.append(resizePanel,close);
+    header.append(heading,panelActions);
+    panel.append(header,el('div','topic-panel-answer'));
+    main.append(container,empty,panel);
 
     const groupEntries=[];
     const syncSummary=()=>{
@@ -1070,7 +1112,7 @@
       const itemEntries=[];
       sec.items.forEach((itemText,itemIdx)=>{
         const key=checklistKey(sec.id,itemText);
-        const label=el('label','checklist-item');
+        const label=el('div','checklist-item checklist-topic');
         const cb=el('input');
         cb.type='checkbox';
         cb.checked=checklistDone[key]===true;
@@ -1087,7 +1129,18 @@
           announce.textContent=`${itemText} marked ${cb.checked?'completed':'not completed'}.`;
           if(cb.checked)showToast('Concept completed');
         };
-        label.append(cb,num,txt);
+        cb.setAttribute('aria-label',itemText);
+        const open=el('button','topic-trigger');
+        open.type='button';
+        open.setAttribute('aria-haspopup','dialog');
+        open.append(num,txt);
+        open.onclick=()=>{
+          sectionName.textContent=sec.title;
+          topicName.textContent=itemText;
+          setPanelExpanded(false);
+          panel.showModal();
+        };
+        label.append(cb,open);
         grid.append(label);
         itemEntries.push({key,label,cb,text:itemText.toLowerCase(),secTitle:sec.title.toLowerCase()});
       });

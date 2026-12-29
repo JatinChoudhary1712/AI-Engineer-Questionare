@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LangGraph Streaming Simulation</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #ffffff;
+    color: #0f172a;
+    padding: 10px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 18px 20px;
+    max-width: 720px;
+    margin: 0 auto;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  .title { font-size: 16px; font-weight: 700; color: #0f172a; }
+  .badge {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 11px;
+    border-radius: 999px;
+    background: #dcfce7;
+    color: #15803d;
+  }
+  .steps {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .icon {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    border-radius: 50%;
+    background: #cbd5e1;
+    color: transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+  .step.active .icon {
+    background: transparent;
+    border: 2.5px solid #2563eb;
+    border-top-color: transparent;
+    animation: spin 0.75s linear infinite;
+  }
+  .step.done .icon {
+    background: #16a34a;
+    color: #ffffff;
+    animation: none;
+  }
+  .body { flex: 1; min-width: 0; }
+  .label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #64748b;
+  }
+  .step.active .label, .step.done .label { color: #0f172a; }
+  .sub {
+    font-size: 12.5px;
+    color: #64748b;
+    margin-top: 2px;
+  }
+  .output {
+    margin-top: 6px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 8px 11px;
+    font-size: 12.5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: #0f172a;
+    word-break: break-word;
+  }
+  .output.prose {
+    font-family: inherit;
+    background: #f0fdf4;
+    border-color: #86efac;
+    color: #166534;
+    font-weight: 500;
+  }
+  .btn {
+    width: 100%;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+    background: #0f172a;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.15s ease, opacity 0.15s ease;
+  }
+  .btn:hover:not(:disabled) { background: #1e293b; }
+  .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+  .caption {
+    margin-top: 9px;
+    font-size: 12px;
+    color: #64748b;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="title">SQL AI Agent</div>
+      <span class="badge">Streaming enabled</span>
+    </div>
+    <ul id="steps" class="steps"></ul>
+    <button id="replayBtn" class="btn">↻ Replay simulation</button>
+    <div class="caption">Illustrative simulation of node-level streaming.</div>
+  </div>
+
+<script>
+  const nodes = [
+    { label: "Intent detection", output: "Intent: employee salary query", delay: 750, prose: false },
+    { label: "SQL generation", output: "SELECT AVG(salary) FROM employees;", delay: 950, prose: false },
+    { label: "SQL execution", output: "Result: avg_salary = ₹92,400 (48 employees)", delay: 900, prose: false },
+    { label: "Response generation", output: "The average employee salary is ₹92,400 across 48 employees.", delay: 700, prose: true, streamTokens: true }
+  ];
+
+  const stepsEl = document.getElementById("steps");
+  const replayBtn = document.getElementById("replayBtn");
+  let timers = [];
+
+  function clearTimers() {
+    timers.forEach(clearTimeout);
+    timers = [];
+  }
+
+  function render(states, texts) {
+    stepsEl.innerHTML = nodes.map((n, i) => {
+      const s = states[i];
+      let inner = "";
+      if (s === "waiting") inner = `<div class="sub">Waiting</div>`;
+      else if (s === "active" && !texts[i]) inner = `<div class="sub">Executing...</div>`;
+      else if (texts[i]) inner = `<div class="output${n.prose ? " prose" : ""}">${texts[i]}</div>`;
+      return `<li class="step ${s}"><span class="icon">${s === "done" ? "✓" : ""}</span><div class="body"><div class="label">${n.label}</div>${inner}</div></li>`;
+    }).join("");
+  }
+
+  function run() {
+    clearTimers();
+    const states = nodes.map(() => "waiting");
+    const texts = nodes.map(() => "");
+    replayBtn.disabled = true;
+    replayBtn.textContent = "Streaming...";
+    render(states, texts);
+
+    let elapsed = 0;
+    nodes.forEach((n, i) => {
+      timers.push(setTimeout(() => {
+        states[i] = "active";
+        render(states, texts);
+      }, elapsed + 80));
+
+      elapsed += n.delay;
+
+      if (n.streamTokens) {
+        const words = n.output.split(" ");
+        words.forEach((w, wi) => {
+          timers.push(setTimeout(() => {
+            texts[i] = words.slice(0, wi + 1).join(" ");
+            if (wi === words.length - 1) {
+              states[i] = "done";
+              replayBtn.disabled = false;
+              replayBtn.textContent = "↻ Replay simulation";
+            }
+            render(states, texts);
+          }, elapsed + wi * 110));
+        });
+        elapsed += words.length * 110;
+      } else {
+        timers.push(setTimeout(() => {
+          states[i] = "done";
+          texts[i] = n.output;
+          render(states, texts);
+        }, elapsed));
+      }
+    });
+  }
+
+  replayBtn.addEventListener("click", run);
+  // Show completed mid/final state or start live
+  run();
+</script>
+</body>
+</html>
