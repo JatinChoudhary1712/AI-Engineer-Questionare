@@ -141,7 +141,15 @@
       id:`ux-principle-${order}`,category:'ux',order,title:`#${order} · ${title}`,
       source:type,type,status:'Reference',
       content:`${summary}\n\nExample: ${example}`,notes:''
-    }))
+    })),
+    {
+      id:'isometric-illustration-pipeline',category:'miscellaneous',
+      title:'Isometric Illustration — Standard Workflow (Design & Animation Pipeline)',
+      source:'Figma · SVG · React · Framer Motion',type:'General note',status:'To do',
+      url:'',
+      content:`Follow these steps whenever you want to create a new animated isometric illustration.\n\nPhase 1 — Planning\n• Concept Definition — Decide what object or system you want to illustrate.\n• Reference Collection — Collect relevant design references.\n• Style Selection — Decide colors, materials, lighting and visual style.\n\nPhase 2 — Figma Design\n• Canvas Setup — Create a frame with an isometric grid and 30° projection.\n• Base Construction — Design the platform and basic geometry.\n• Object Modelling — Construct objects using individual vector shapes.\n• Detailing — Add icons, borders, textures and smaller components.\n• Shading & Lighting — Apply gradients, highlights and shadows to create depth.\n• Scene Composition — Arrange objects and add connecting paths if required.\n• Layer Organization — Group and name individual vector layers for animation.\n\nPhase 3 — Development\n• SVG Export — Export the completed Figma design.\n• SVG Optimization — Remove unnecessary paths and metadata while preserving animatable groups.\n• React Conversion — Convert SVG into a reusable React/TypeScript component.\n• Theme Support — Implement light and dark modes.\n• Responsive Design — Ensure correct scaling across screen sizes.\n\nPhase 4 — Animation\n• Animation Planning — Identify which elements should move.\n• Motion Implementation — Animate elements using Framer Motion or GSAP.\n• Interactivity — Add hover, click and transition effects if required.\n• Performance Optimization — Optimize rendering and support reduced-motion preferences.\n• Testing & Integration — Test and integrate the component into the website.\n\nTechnology Stack\n• Figma — Design\n• SVG — Export\n• React — Develop\n• Framer Motion — Animate\n\nWorkflow name: Isometric Illustration Design & Animation Pipeline.\nReuse this pipeline for servers, databases, AI agents, network architectures, cloud infrastructure and other technical illustrations.`,
+      notes:''
+    }
   ];
   const resourceIdentity=value=>{try{const u=new URL(value);const doc=u.pathname.match(/\/document\/d\/([^/]+)/);if(doc)return 'google-doc:'+doc[1];const yt=u.hostname.includes('youtu.be')?u.pathname.slice(1):(u.hostname.includes('youtube.com')?u.searchParams.get('v'):null);if(yt)return 'youtube:'+yt;return u.origin+u.pathname.replace(/\/$/,'');}catch{return value;}};
   const bundledImportKey='recall.bundled-resources.v1',importedResources=load(bundledImportKey,{});
