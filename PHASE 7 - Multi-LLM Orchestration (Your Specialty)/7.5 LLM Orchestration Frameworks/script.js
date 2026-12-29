@@ -128,7 +128,7 @@ const topics = [
       ],
       [
         "How do group chats, agent selection, code execution, and human intervention work in AutoGen?",
-        "<p><em>Answer coming soon.</em></p>"
+        "<p><strong>1. Group Chats</strong><br/>A Group Chat allows multiple AI agents to participate in a shared conversation and collaborate on a common task.</p><p><strong>Analogy</strong><br/>Imagine ek WhatsApp group hai jisme Developer, Tester, Reviewer aur Project Manager hain. Sabko conversation ka context milta hai aur har member apni expertise ke according contribute karta hai.</p>"
       ],
       [
         "How does AutoGen differ from LangGraph and CrewAI, and when should you use it?",
