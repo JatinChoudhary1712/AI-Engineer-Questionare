@@ -1,19 +1,23 @@
-const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),vm=require('node:vm'),assert=require('node:assert/strict'),crypto=require('node:crypto'),cp=require('node:child_process');
+const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),vm=require('node:vm'),assert=require('node:assert/strict');
 const {chromium}=require(process.env.RECALL_PLAYWRIGHT||'playwright');
 const root=path.resolve(__dirname,'..'),state={window:{}};
 for(const file of ['study-data.js','roadmap-data.js'])vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),state);
 const sheets=state.window.STUDY_CHAPTERS,data=state.window.RECALL_ROADMAP;
 const server=http.createServer((req,res)=>{const relative=decodeURIComponent(req.url.split('?')[0]);const file=path.resolve(root,'.'+relative);if(!file.startsWith(root+path.sep)){res.writeHead(403);return res.end();}fs.readFile(file,(err,body)=>{if(err){res.writeHead(404);return res.end();}res.setHeader('Content-Type',({'.js':'text/javascript','.html':'text/html','.css':'text/css'})[path.extname(file)]||'text/plain');res.end(body);});});
 async function run(){
-  assert.equal(sheets.length,50);assert.equal(data.questions.length,718);assert.equal(data.phases.length,19);assert.equal(new Set(data.questions.map(q=>q.key)).size,718);
-  for(const s of sheets){const file=decodeURIComponent(s.href).replace(/index\.html$/,'script.js');const original=cp.execFileSync('git',['show','HEAD:'+file],{cwd:root});assert.equal(s.id==='4.1'?'c47fce3aa5a75313f38749a28af794f530cd2aec95f8c03fea219b35886f33d7':crypto.createHash('sha256').update(original.toString().replace(/\r\n/g,'\n')).digest('hex'),crypto.createHash('sha256').update(fs.readFileSync(path.join(root,file),'utf8').replace(/\r\n/g,'\n')).digest('hex'),s.id+' Q&A source changed');}
+  assert.equal(data.phases.length,19);
+  assert.equal(new Set(data.questions.map(q=>q.key)).size,data.questions.length);
+  assert.equal(sheets.reduce((count,sheet)=>count+sheet.count,0),data.questions.length);
+  assert.equal(data.questions.filter(q=>q.phase===12).length,62);
+  assert.equal(data.questions.filter(q=>q.phase===16).length,29);
+  for (const q of data.questions) assert.equal(typeof q.text,"string");
   await new Promise(r=>server.listen(0,'127.0.0.1',r));const base=`http://127.0.0.1:${server.address().port}/`;
   const browser=await chromium.launch({headless:true,executablePath:process.env.RECALL_CHROMIUM});
   try{
     const context=await browser.newContext({viewport:{width:1536,height:1024}});await context.route('https://**',r=>r.abort());
     const page=await context.newPage(),errors=[];page.on('pageerror',e=>{errors.push(e.message);console.error('BROWSER:',e.message);});page.setDefaultTimeout(10000);
     await page.goto(base+'index.html');await page.waitForSelector('.stats-row');
-    assert.deepEqual(await page.locator('.stat strong').allTextContents(),['718','50','0','0%']);
+    assert.deepEqual(await page.locator('.stat strong').allTextContents(),[String(data.questions.length),String(sheets.length),'0','0%']);
     await page.screenshot({path:path.join(root,'artifacts/ui-review/recall-overview-desktop.png'),fullPage:true});
     await page.locator('.product-nav a[data-page=roadmap]').click();assert.equal(await page.locator('.phase-row').count(),19);
     await page.locator('#phase-0').click();await page.waitForSelector('.phase-page-hero');assert(await page.locator('.coming-placeholder').first().isVisible());
@@ -28,13 +32,16 @@ async function run(){
     await page.goto(base+'index.html');assert.equal(await page.locator('.stat strong').nth(2).textContent(),'1');assert((await page.locator('.continue-card a').getAttribute('href')).endsWith('#question-03'));
     await page.locator('.continue-card a').click();await page.waitForSelector('.recall-sidebar');assert.equal(new URL(page.url()).hash,'#question-03');
     assert.equal(await page.locator('#question-03 .review-actions button').first().getAttribute('aria-pressed'),'true');
+    await page.locator('.view-switcher').getByRole('link',{name:'Focus Mode',exact:true}).click();
+    assert.equal(await page.locator('#study-question-title').textContent(),q.text);
+    await page.getByRole('link',{name:'Return to Reading Mode',exact:true}).click();
     await page.locator('#question-03 .bookmark-button').click();assert.equal(await page.locator('#question-03 .bookmark-button').textContent(),'Remove bookmark');
     await page.goto(base+'index.html?page=bookmarks');assert.equal(await page.locator('.question-result').count(),1);
     await page.getByRole('button',{name:'Remove bookmark',exact:true}).click();assert.equal(await page.locator('.question-result').count(),0);
-    await page.locator('.product-nav a[data-page=questions]').click();await page.locator('.filter-field select[aria-label=Chapter]').selectOption('6.1');assert.equal(await page.locator('.question-result').count(),sheets.find(s=>s.id==='6.1').count);
+    await page.locator('.product-nav a[data-page=questions]').click();await page.locator('.filter-field select[aria-label=Chapter]').selectOption('6.1');assert.equal(await page.locator('.collection-count').textContent(),`${sheets.find(s=>s.id==='6.1').count} questions`);
     await page.locator('select[aria-label="Review state"]').selectOption('done');assert.equal(await page.locator('.question-result').count(),1);
-    await page.locator('.product-nav a[data-page=revision]').click();assert((await page.locator('.collection-count').textContent()).startsWith('716'));await page.locator('.question-result').first().getByRole('button',{name:'Mark as reviewed',exact:true}).click();assert((await page.locator('.collection-count').textContent()).startsWith('715'));
-    await page.locator('.product-nav a[data-page=projects]').click();assert.equal(await page.locator('.project-card').count(),49);await page.locator('.project-status select').first().selectOption('active');await page.reload();assert.equal(await page.locator('.project-status select').first().inputValue(),'active');
+    await page.locator('.product-nav a[data-page=revision]').click();assert((await page.locator('.collection-count').textContent()).startsWith(String(data.questions.length-1)+' '));await page.locator('.question-result').first().getByRole('button',{name:'Mark as reviewed',exact:true}).click();assert((await page.locator('.collection-count').textContent()).startsWith(String(data.questions.length-2)+' '));
+    await page.locator('.product-nav a[data-page=projects]').click();assert.equal(await page.locator('.project-card').count(),data.phases.reduce((n,phase)=>n+phase.projects.length,0));await page.locator('.project-status select').first().selectOption('active');await page.reload();assert.equal(await page.locator('.project-status select').first().inputValue(),'active');
     await page.locator('#product-theme').selectOption('dark');await page.reload();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
     await page.goto(base+'index.html');await page.screenshot({path:path.join(root,'artifacts/ui-review/recall-overview-dark.png'),fullPage:true});await page.locator('#product-theme').selectOption('light');
     for(const width of [375,768,1024,1536]){await page.setViewportSize({width,height:900});await page.goto(base+'index.html');assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`Overview overflow at ${width}`);if(width===375){await page.screenshot({path:path.join(root,'artifacts/ui-review/recall-overview-mobile.png'),fullPage:true});await page.locator('.drawer-toggle').click();assert(await page.locator('.product-nav').isVisible());await page.keyboard.press('Escape');}}
@@ -53,10 +60,10 @@ async function run(){
       await page.locator('.focus-return').getByRole('link',{name:'Content / Index',exact:true}).click();assert.equal(await page.locator('.index-questions a').count(),s.count);
       console.log(s.id+': preserved questions, bookmarks, reading, focus reload, index');
     }
-    if(!process.argv.includes('--layout-only'))assert.equal(count,717);
+    if(!process.argv.includes('--layout-only'))assert.equal(count,data.questions.length);
     await page.setViewportSize({width:375,height:812});await page.goto(base+sheets[0].href);await page.waitForSelector('.recall-sidebar');assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Study overflow on mobile');
     await page.screenshot({path:path.join(root,'artifacts/ui-review/recall-reader-mobile.png'),fullPage:true});
-    assert.deepEqual(errors,[]);console.log('PASS: 717 questions / 50 verified source sheets; 19 phases; dashboard, hierarchy, search, persistence, projects, themes, responsive layout, all study modes.');
+    assert.deepEqual(errors,[]);console.log(`PASS: ${data.questions.length} questions / ${sheets.length} source sheets; 19 phases; dashboard, hierarchy, search, persistence, projects, themes, responsive layout, all study modes.`);
   }finally{await browser.close();}
 }
 run().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>server.close());

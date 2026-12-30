@@ -51,7 +51,7 @@ async function run(){
       }
     }
     await page.getByRole('button',{name:'Switch to dark theme',exact:true}).click();await page.screenshot({path:path.join(root,'artifacts/ui-review/personal-notes-dark.png'),fullPage:true});
-    await page.locator('.recall-brand').click();await page.waitForSelector('.stats-row');assert.deepEqual(await page.locator('.stat strong').allTextContents(),['717','50','0','0%']);
+    await page.locator('.recall-brand').click();await page.waitForSelector('.stats-row');assert.deepEqual(await page.locator('.stat strong').allTextContents(),[String(require('../artifacts/content-audit.json').questions),String(require('../artifacts/content-audit.json').sheets),'0','0%']);
     assert.deepEqual(errors,[]);console.log('PASS: four dashboard cards; all three collections; create/edit/delete/undo; independent drafts and reload persistence; personal notes; search/filter; backup export; escaped text and safe links; light/dark; 320–1536px layouts; learning totals unchanged.');
   }finally{await browser.close();}
 }

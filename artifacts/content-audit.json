@@ -1,6 +1,6 @@
 {
-  "sheets": 56,
-  "questions": 723,
+  "sheets": 93,
+  "questions": 959,
   "phaseCounts": [
     {
       "phase": 0,
@@ -10,8 +10,8 @@
     },
     {
       "phase": 1,
-      "sheets": 0,
-      "questions": 0,
+      "sheets": 12,
+      "questions": 87,
       "officialChapters": 12
     },
     {
@@ -76,8 +76,8 @@
     },
     {
       "phase": 12,
-      "sheets": 0,
-      "questions": 0,
+      "sheets": 10,
+      "questions": 62,
       "officialChapters": 10
     },
     {
@@ -94,20 +94,20 @@
     },
     {
       "phase": 15,
-      "sheets": 0,
-      "questions": 0,
+      "sheets": 5,
+      "questions": 30,
       "officialChapters": 5
     },
     {
       "phase": 16,
-      "sheets": 0,
-      "questions": 0,
+      "sheets": 4,
+      "questions": 29,
       "officialChapters": 5
     },
     {
       "phase": 17,
-      "sheets": 0,
-      "questions": 0,
+      "sheets": 6,
+      "questions": 28,
       "officialChapters": 6
     },
     {
@@ -118,6 +118,102 @@
     }
   ],
   "mappings": [
+    {
+      "sheet": "1.1",
+      "sourceTopic": "1.1 - Python Fundamentals",
+      "canonicalTopic": null,
+      "topicId": "1.1-supplement-0",
+      "questions": 7,
+      "review": false
+    },
+    {
+      "sheet": "1.2",
+      "sourceTopic": "1.2 - Functions",
+      "canonicalTopic": null,
+      "topicId": "1.2-supplement-0",
+      "questions": 7,
+      "review": false
+    },
+    {
+      "sheet": "1.3",
+      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "canonicalTopic": null,
+      "topicId": "1.3-supplement-0",
+      "questions": 8,
+      "review": false
+    },
+    {
+      "sheet": "1.4",
+      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "canonicalTopic": null,
+      "topicId": "1.4-supplement-0",
+      "questions": 6,
+      "review": false
+    },
+    {
+      "sheet": "1.5",
+      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "canonicalTopic": null,
+      "topicId": "1.5-supplement-0",
+      "questions": 5,
+      "review": false
+    },
+    {
+      "sheet": "1.6",
+      "sourceTopic": "1.6 - Error Handling & Debugging",
+      "canonicalTopic": null,
+      "topicId": "1.6-supplement-0",
+      "questions": 4,
+      "review": false
+    },
+    {
+      "sheet": "1.7",
+      "sourceTopic": "1.7 - Performance & Memory",
+      "canonicalTopic": null,
+      "topicId": "1.7-supplement-0",
+      "questions": 8,
+      "review": false
+    },
+    {
+      "sheet": "1.8",
+      "sourceTopic": "1.8 - NumPy",
+      "canonicalTopic": null,
+      "topicId": "1.8-supplement-0",
+      "questions": 11,
+      "review": false
+    },
+    {
+      "sheet": "1.9",
+      "sourceTopic": "1.9 - Pandas",
+      "canonicalTopic": null,
+      "topicId": "1.9-supplement-0",
+      "questions": 9,
+      "review": false
+    },
+    {
+      "sheet": "1.10",
+      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "canonicalTopic": null,
+      "topicId": "1.10-supplement-0",
+      "questions": 8,
+      "review": false
+    },
+    {
+      "sheet": "1.11",
+      "sourceTopic": "1.11 - Python for AI Workflows",
+      "canonicalTopic": null,
+      "topicId": "1.11-supplement-0",
+      "questions": 6,
+      "review": false
+    },
+    {
+      "sheet": "1.12",
+      "sourceTopic": "1.12 - Asynchronous Python",
+      "canonicalTopic": null,
+      "topicId": "1.12-supplement-0",
+      "questions": 8,
+      "review": false
+    },
     {
       "sheet": "3.1",
       "sourceTopic": "Learning paradigms",
@@ -2129,24 +2225,24 @@
     {
       "sheet": "8.1",
       "sourceTopic": "8.1 — RAG Fundamentals",
-      "canonicalTopic": "LLMs have knowledge cutoffs",
-      "topicId": "8.1-point-0",
+      "canonicalTopic": null,
+      "topicId": "8.1-supplement-0",
       "questions": 2,
       "review": false
     },
     {
       "sheet": "8.2",
       "sourceTopic": "8.2 — Embeddings",
-      "canonicalTopic": "What are embeddings - dense, semantic vector representations",
-      "topicId": "8.2-point-0",
+      "canonicalTopic": null,
+      "topicId": "8.2-supplement-0",
       "questions": 5,
       "review": false
     },
     {
       "sheet": "8.3",
       "sourceTopic": "8.3 — Chunking Strategies",
-      "canonicalTopic": "Fixed-size chunking - simple but naive",
-      "topicId": "8.3-point-0",
+      "canonicalTopic": null,
+      "topicId": "8.3-supplement-0",
       "questions": 4,
       "review": false
     },
@@ -2156,7 +2252,7 @@
       "canonicalTopic": null,
       "topicId": "8.4-supplement-0",
       "questions": 7,
-      "review": true
+      "review": false
     },
     {
       "sheet": "8.5",
@@ -2164,69 +2260,69 @@
       "canonicalTopic": null,
       "topicId": "8.5-supplement-0",
       "questions": 8,
-      "review": true
+      "review": false
     },
     {
       "sheet": "8.5",
       "sourceTopic": "8.6 — RAG Evaluation",
-      "canonicalTopic": "Hypothetical Document Embeddings (HyDE) - generate hypothetical answer, embed it for retrieval",
-      "topicId": "8.5-point-0",
+      "canonicalTopic": "RAG Evaluation",
+      "topicId": "8.5-topic-2",
       "questions": 2,
       "review": false
     },
     {
       "sheet": "8.6",
       "sourceTopic": "8.7 — Production RAG",
-      "canonicalTopic": "Incremental indexing - adding new documents without reindexing",
-      "topicId": "8.6-point-0",
+      "canonicalTopic": null,
+      "topicId": "8.6-supplement-0",
       "questions": 5,
       "review": false
     },
     {
       "sheet": "9.1",
       "sourceTopic": "9.1 — AI Agent Fundamentals",
-      "canonicalTopic": "Agent = LLM + Tools + Memory + Planning",
-      "topicId": "9.1-point-0",
+      "canonicalTopic": null,
+      "topicId": "9.1-supplement-0",
       "questions": 4,
       "review": false
     },
     {
       "sheet": "9.2",
       "sourceTopic": "9.2 — Agent Tools & Memory",
-      "canonicalTopic": "Web search tools (Tavily, SerpAPI, Bing)",
-      "topicId": "9.2-point-0",
+      "canonicalTopic": null,
+      "topicId": "9.2-supplement-0",
       "questions": 4,
       "review": false
     },
     {
       "sheet": "9.2",
       "sourceTopic": "9.3 — Agent Planning & Reasoning",
-      "canonicalTopic": "File read/write tool",
-      "topicId": "9.2-point-4",
+      "canonicalTopic": null,
+      "topicId": "9.2-supplement-1",
       "questions": 4,
       "review": false
     },
     {
       "sheet": "9.3",
       "sourceTopic": "9.4 — Function Calling & Tool Execution",
-      "canonicalTopic": "Define tools as JSON schemas",
-      "topicId": "9.3-point-0",
+      "canonicalTopic": null,
+      "topicId": "9.3-supplement-0",
       "questions": 5,
       "review": false
     },
     {
       "sheet": "9.4",
       "sourceTopic": "9.5 — Multi-Agent Systems",
-      "canonicalTopic": "Supervisor → Worker agents (hierarchical)",
-      "topicId": "9.4-point-0",
+      "canonicalTopic": null,
+      "topicId": "9.4-supplement-0",
       "questions": 6,
       "review": false
     },
     {
       "sheet": "9.5",
       "sourceTopic": "9.6 — Production Agentic Systems",
-      "canonicalTopic": "Autonomy - agents make decisions without human input per step",
-      "topicId": "9.5-point-0",
+      "canonicalTopic": "Production Agentic Systems",
+      "topicId": "9.5-topic-1",
       "questions": 6,
       "review": false
     },
@@ -2236,7 +2332,7 @@
       "canonicalTopic": null,
       "topicId": "10.1-supplement-0",
       "questions": 3,
-      "review": true
+      "review": false
     },
     {
       "sheet": "10.2",
@@ -2244,7 +2340,7 @@
       "canonicalTopic": null,
       "topicId": "10.2-supplement-0",
       "questions": 4,
-      "review": true
+      "review": false
     },
     {
       "sheet": "10.3",
@@ -2252,7 +2348,7 @@
       "canonicalTopic": null,
       "topicId": "10.3-supplement-0",
       "questions": 8,
-      "review": true
+      "review": false
     },
     {
       "sheet": "10.4",
@@ -2260,7 +2356,7 @@
       "canonicalTopic": null,
       "topicId": "10.4-supplement-0",
       "questions": 3,
-      "review": true
+      "review": false
     },
     {
       "sheet": "10.5",
@@ -2268,7 +2364,7 @@
       "canonicalTopic": null,
       "topicId": "10.5-supplement-0",
       "questions": 5,
-      "review": true
+      "review": false
     },
     {
       "sheet": "10.6",
@@ -2276,66 +2372,338 @@
       "canonicalTopic": null,
       "topicId": "10.6-supplement-0",
       "questions": 5,
-      "review": true
+      "review": false
     },
     {
       "sheet": "11.1",
       "sourceTopic": "11.1 — Variational Autoencoders (VAEs)",
-      "canonicalTopic": "Encoder → latent space → decoder",
-      "topicId": "11.1-point-0",
+      "canonicalTopic": null,
+      "topicId": "11.1-supplement-0",
       "questions": 4,
       "review": false
     },
     {
       "sheet": "11.2",
       "sourceTopic": "11.2 — Generative Adversarial Networks (GANs)",
-      "canonicalTopic": "Generator vs Discriminator",
-      "topicId": "11.2-point-0",
+      "canonicalTopic": null,
+      "topicId": "11.2-supplement-0",
       "questions": 3,
       "review": false
     },
     {
       "sheet": "11.3",
       "sourceTopic": "11.3 — Diffusion Models",
-      "canonicalTopic": "Forward process - adding noise to data",
-      "topicId": "11.3-point-0",
+      "canonicalTopic": null,
+      "topicId": "11.3-supplement-0",
       "questions": 7,
       "review": false
     },
     {
       "sheet": "11.4",
       "sourceTopic": "11.4 — Text-to-Image Generation",
-      "canonicalTopic": "DALL-E 3 API - OpenAI",
-      "topicId": "11.4-point-0",
+      "canonicalTopic": null,
+      "topicId": "11.4-supplement-0",
       "questions": 5,
       "review": false
     },
     {
       "sheet": "11.5",
       "sourceTopic": "11.5 — Multimodal AI",
-      "canonicalTopic": "Vision-Language Models (VLMs)",
-      "topicId": "11.5-point-0",
+      "canonicalTopic": null,
+      "topicId": "11.5-supplement-0",
       "questions": 5,
       "review": false
     },
     {
       "sheet": "11.6",
       "sourceTopic": "11.6 — Audio AI",
-      "canonicalTopic": "OpenAI Whisper - speech-to-text",
-      "topicId": "11.6-point-0",
+      "canonicalTopic": null,
+      "topicId": "11.6-supplement-0",
       "questions": 7,
       "review": false
     },
     {
       "sheet": "11.7",
       "sourceTopic": "11.7 — Video AI",
-      "canonicalTopic": "Sora (OpenAI) - text-to-video",
-      "topicId": "11.7-point-0",
+      "canonicalTopic": null,
+      "topicId": "11.7-supplement-0",
       "questions": 4,
+      "review": false
+    },
+    {
+      "sheet": "12.1",
+      "sourceTopic": "12.1 — MLOps & LLMOps Fundamentals",
+      "canonicalTopic": null,
+      "topicId": "12.1-supplement-0",
+      "questions": 2,
+      "review": false
+    },
+    {
+      "sheet": "12.1",
+      "sourceTopic": "12.2 — Data Management & Versioning",
+      "canonicalTopic": null,
+      "topicId": "12.1-supplement-1",
+      "questions": 4,
+      "review": false
+    },
+    {
+      "sheet": "12.2",
+      "sourceTopic": "12.3 — Experiment Tracking",
+      "canonicalTopic": null,
+      "topicId": "12.2-supplement-0",
+      "questions": 2,
+      "review": false
+    },
+    {
+      "sheet": "12.3",
+      "sourceTopic": "12.4 — Training Infrastructure",
+      "canonicalTopic": null,
+      "topicId": "12.3-supplement-0",
+      "questions": 5,
+      "review": false
+    },
+    {
+      "sheet": "12.4",
+      "sourceTopic": "12.5 — Model Evaluation & Testing",
+      "canonicalTopic": null,
+      "topicId": "12.4-supplement-0",
+      "questions": 4,
+      "review": false
+    },
+    {
+      "sheet": "12.5",
+      "sourceTopic": "12.6 — Model Deployment & API Serving",
+      "canonicalTopic": null,
+      "topicId": "12.5-supplement-0",
+      "questions": 6,
+      "review": false
+    },
+    {
+      "sheet": "12.5",
+      "sourceTopic": "12.7 — Model Optimization",
+      "canonicalTopic": null,
+      "topicId": "12.5-supplement-1",
+      "questions": 6,
+      "review": false
+    },
+    {
+      "sheet": "12.5",
+      "sourceTopic": "12.8 — LLM Inference Engines",
+      "canonicalTopic": null,
+      "topicId": "12.5-supplement-2",
+      "questions": 5,
+      "review": false
+    },
+    {
+      "sheet": "12.6",
+      "sourceTopic": "12.9 — Containerization & Orchestration",
+      "canonicalTopic": null,
+      "topicId": "12.6-supplement-0",
+      "questions": 6,
+      "review": false
+    },
+    {
+      "sheet": "12.7",
+      "sourceTopic": "12.10 — Cloud Deployment",
+      "canonicalTopic": null,
+      "topicId": "12.7-supplement-0",
+      "questions": 4,
+      "review": false
+    },
+    {
+      "sheet": "12.8",
+      "sourceTopic": "12.11 — Monitoring & Observability",
+      "canonicalTopic": null,
+      "topicId": "12.8-supplement-0",
+      "questions": 6,
+      "review": false
+    },
+    {
+      "sheet": "12.9",
+      "sourceTopic": "12.12 — CI/CD for AI Systems",
+      "canonicalTopic": null,
+      "topicId": "12.9-supplement-0",
+      "questions": 5,
+      "review": false
+    },
+    {
+      "sheet": "12.10",
+      "sourceTopic": "12.13 — LLM Security & Safety",
+      "canonicalTopic": null,
+      "topicId": "12.10-supplement-0",
+      "questions": 7,
+      "review": false
+    },
+    {
+      "sheet": "15.1",
+      "sourceTopic": "15.1 — Model Quantization",
+      "canonicalTopic": null,
+      "topicId": "15.1-supplement-0",
+      "questions": 7,
+      "review": false
+    },
+    {
+      "sheet": "15.2",
+      "sourceTopic": "15.2 — Inference Optimization",
+      "canonicalTopic": null,
+      "topicId": "15.2-supplement-0",
+      "questions": 7,
+      "review": false
+    },
+    {
+      "sheet": "15.3",
+      "sourceTopic": "15.3 — Small Language Models (SLMs)",
+      "canonicalTopic": null,
+      "topicId": "15.3-supplement-0",
+      "questions": 5,
+      "review": false
+    },
+    {
+      "sheet": "15.4",
+      "sourceTopic": "15.4 — Knowledge Distillation",
+      "canonicalTopic": null,
+      "topicId": "15.4-supplement-0",
+      "questions": 5,
+      "review": false
+    },
+    {
+      "sheet": "15.5",
+      "sourceTopic": "15.5 — Model Serving Efficiency",
+      "canonicalTopic": null,
+      "topicId": "15.5-supplement-0",
+      "questions": 6,
+      "review": false
+    },
+    {
+      "sheet": "16.1",
+      "sourceTopic": "16.1 — Reinforcement Learning Fundamentals",
+      "canonicalTopic": null,
+      "topicId": "16.1-supplement-0",
+      "questions": 8,
+      "review": false
+    },
+    {
+      "sheet": "16.2",
+      "sourceTopic": "16.2 — Value-Based Methods",
+      "canonicalTopic": null,
+      "topicId": "16.2-supplement-0",
+      "questions": 3,
+      "review": false
+    },
+    {
+      "sheet": "16.3",
+      "sourceTopic": "16.3 — Policy-Based Methods",
+      "canonicalTopic": null,
+      "topicId": "16.3-supplement-0",
+      "questions": 6,
+      "review": false
+    },
+    {
+      "sheet": "16.4",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "canonicalTopic": null,
+      "topicId": "16.4-supplement-0",
+      "questions": 12,
+      "review": false
+    },
+    {
+      "sheet": "17.1",
+      "sourceTopic": "17.1 — AI Safety Fundamentals",
+      "canonicalTopic": null,
+      "topicId": "17.1-supplement-0",
+      "questions": 4,
+      "review": false
+    },
+    {
+      "sheet": "17.2",
+      "sourceTopic": "17.2 — Prompt Injection & Security",
+      "canonicalTopic": null,
+      "topicId": "17.2-supplement-0",
+      "questions": 3,
+      "review": false
+    },
+    {
+      "sheet": "17.3",
+      "sourceTopic": "17.3 — Bias & Fairness",
+      "canonicalTopic": null,
+      "topicId": "17.3-supplement-0",
+      "questions": 5,
+      "review": false
+    },
+    {
+      "sheet": "17.4",
+      "sourceTopic": "17.4 — Privacy & Data Governance",
+      "canonicalTopic": null,
+      "topicId": "17.4-supplement-0",
+      "questions": 5,
+      "review": false
+    },
+    {
+      "sheet": "17.5",
+      "sourceTopic": "17.5 — AI Transparency & Explainability",
+      "canonicalTopic": null,
+      "topicId": "17.5-supplement-0",
+      "questions": 5,
+      "review": false
+    },
+    {
+      "sheet": "17.6",
+      "sourceTopic": "17.6 — Responsible AI in Production",
+      "canonicalTopic": null,
+      "topicId": "17.6-supplement-0",
+      "questions": 6,
       "review": false
     }
   ],
   "fingerprints": [
+    {
+      "id": "1.1",
+      "sha256": "35aa28caa59b0e6446f08c4e9cbd4c09480d66b9fcc95a990bd0496dc258a609"
+    },
+    {
+      "id": "1.2",
+      "sha256": "3c698dd6287310a8fe58f1e13361080c6a1196412daf41ea04e089bff61157c9"
+    },
+    {
+      "id": "1.3",
+      "sha256": "cb2ab7219206cf0f22d3f0d85ee1711dab1859bb0f4b736e8737daf5037d1b6e"
+    },
+    {
+      "id": "1.4",
+      "sha256": "7b5bd97879ac507bcf0555e813ac538f06faf019efd14fd4bfdbc1b5408fd628"
+    },
+    {
+      "id": "1.5",
+      "sha256": "4629ac3c74c3930d7fc0bef2be3b26a8bab10061f84f4286511981d76b0b25b1"
+    },
+    {
+      "id": "1.6",
+      "sha256": "b112e8aed61a3e80dd1a7ecd39a9c35a0dd49ef759404010d7d32106153cc8e2"
+    },
+    {
+      "id": "1.7",
+      "sha256": "03e6a954eaae5aca7fb58636b111a39f49c5094667bb31721c205f053437e536"
+    },
+    {
+      "id": "1.8",
+      "sha256": "c5ec0750e482b28da42a05005dcf7488e64f25f74807d5d027b2a924f0a67db8"
+    },
+    {
+      "id": "1.9",
+      "sha256": "ec3ddd7b61614eda40b75140b6a3c7573395b0f65e169ec6912f8dacfdde6c9f"
+    },
+    {
+      "id": "1.10",
+      "sha256": "77368edb9fd097f56c2199ef91f7ce7fbfc69ec46839f82372600e9553c57912"
+    },
+    {
+      "id": "1.11",
+      "sha256": "463d67d92bf61ca40d35c1e17ba90d925b71f212f99903333e99a03fef7f61fd"
+    },
+    {
+      "id": "1.12",
+      "sha256": "6521cc73e03a885bb57b7ed196f2c576391fe68ede58311e4ab261b0d7685d16"
+    },
     {
       "id": "3.1",
       "sha256": "bb6cf66cbe6605f044aa6ca58ffea813d090a003f447a0aa7aa1d7910e906473"
@@ -2559,6 +2927,106 @@
     {
       "id": "11.7",
       "sha256": "6dae8d951133e8bbeabb5a448d77b39888e4b34df0d9e2ee1ebb1a48e99a5e97"
+    },
+    {
+      "id": "12.1",
+      "sha256": "8f84a25d4b3439561a28e5ecfd697a9886f211e0a5748af4bd4044b10c5634f2"
+    },
+    {
+      "id": "12.2",
+      "sha256": "6c74dbb84da0a60b2e97305f5e7e4af4e8511be2437fd5f126d2fc281b25490b"
+    },
+    {
+      "id": "12.3",
+      "sha256": "b09df19a4a2f0d4e7d2f6171f2569f3c261938646ee7365d299ba61377e64eeb"
+    },
+    {
+      "id": "12.4",
+      "sha256": "564f8061d998d969ba4779aec4800227c7f828be3a9c374e39591c35a7714200"
+    },
+    {
+      "id": "12.5",
+      "sha256": "0d732111ff75dc28133923fd9d9a83842155d5e2b45aba32513528d001be7cb3"
+    },
+    {
+      "id": "12.6",
+      "sha256": "dce787c56b05d02cf6f05007a6d8673f056f2f7c84dca8762445b996f36d1f97"
+    },
+    {
+      "id": "12.7",
+      "sha256": "9afc4f54fb015d4fc0f10cb48478e028c5bf9cf6e78ddcc326fe26ef11ad7485"
+    },
+    {
+      "id": "12.8",
+      "sha256": "863d347bd515bfaa5022c610d93489545011939d85189c768585c624d63392cf"
+    },
+    {
+      "id": "12.9",
+      "sha256": "0c0e71513c266e87648cd8a6cdbba8131063429338dc8311ad704fab488ab84f"
+    },
+    {
+      "id": "12.10",
+      "sha256": "f85bef06f917c9f06a02f018aeb11700ac4fe0dcd45d887fdd3fc700fb387f1c"
+    },
+    {
+      "id": "15.1",
+      "sha256": "b3a1ded13bc026a409644b63dfae34988c0d67042eed00f3358b09c7a951c7b8"
+    },
+    {
+      "id": "15.2",
+      "sha256": "87438403dcfc175d5641e369a89569df2f124b3b558f7ac0035d3a56ff8b6c9a"
+    },
+    {
+      "id": "15.3",
+      "sha256": "90b7b1ea4a6a8b7194e625cae03aca522b55e83721eea9de7a8da58cf9a19ea6"
+    },
+    {
+      "id": "15.4",
+      "sha256": "887aea2f98bd8941312f411c305c86abf23d07096a2312a2c346f3b794268758"
+    },
+    {
+      "id": "15.5",
+      "sha256": "165afcae52630bdae7aa799fbf04dfdda81a8062c43015fd44743674e14b95d2"
+    },
+    {
+      "id": "16.1",
+      "sha256": "292183747702f34f460efb8b106187918e11ac86c07148e02c57109e9fc20145"
+    },
+    {
+      "id": "16.2",
+      "sha256": "572039c8ada5ee0f4accca281cee16e5818f6c1de6f157d8532d72f04cb1f247"
+    },
+    {
+      "id": "16.3",
+      "sha256": "2273841e2e67e214cbda4c06e3c8e84bf84ef426088509d4834e974f3d680596"
+    },
+    {
+      "id": "16.4",
+      "sha256": "ded709a5511a829dc5fe4761a90d8df151be3b3018f1e04f004fd50302d3ab12"
+    },
+    {
+      "id": "17.1",
+      "sha256": "98c87172a57667f679ddccfb6b6ef4138154dddc0b27ffe2c3a488d8dd176904"
+    },
+    {
+      "id": "17.2",
+      "sha256": "5d314fb5d9a19707fae6d172d3fe582d8b0cdf8aa1ebe0177ceedb13adb0cbdd"
+    },
+    {
+      "id": "17.3",
+      "sha256": "4bb36e3ab0b079b942c3bb51ee6e80e686647e4d003abc56c43efafb56e12de1"
+    },
+    {
+      "id": "17.4",
+      "sha256": "3d1549cc51a988425fc4674ae51d83688b7f8eeef49fa1735911bd0d500bc7e6"
+    },
+    {
+      "id": "17.5",
+      "sha256": "516db92a1210dd94bc0f590513919b2aab44c5d071540149ee29d94f9f54617a"
+    },
+    {
+      "id": "17.6",
+      "sha256": "844a902d6fc1834e1b28eb2f8a68886a577d7e015cf7afbb3545aa4a479e04b2"
     }
   ]
 }

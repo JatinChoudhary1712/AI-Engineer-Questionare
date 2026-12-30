@@ -1,40 +1,40 @@
 (() => {
   const chapters = [
   [
-    "8.1 Why RAG Exists",
-    "8.1 Why RAG Exists"
+    "10.1 When to Fine-Tune",
+    "10.1 Fine-Tuning Fundamentals"
   ],
   [
-    "8.2 Embeddings Deep Dive",
-    "8.2 Embeddings Deep Dive"
+    "10.2 Full Fine-Tuning",
+    "10.2 Full Fine-Tuning"
   ],
   [
-    "8.3 Chunking Strategies",
-    "8.3 Chunking Strategies"
+    "10.3 Parameter-Efficient Fine-Tuning (PEFT)",
+    "10.3 Parameter-Efficient Fine-Tuning (PEFT)"
   ],
   [
-    "8.4 Vector Databases",
-    "8.4 Vector Databases"
+    "10.4 Fine-Tuning Tools",
+    "10.4 Fine-Tuning Tools & Frameworks"
   ],
   [
-    "8.5 RAG Pipeline Implementation",
-    "8.5 RAG Pipeline Implementation"
+    "10.5 Dataset Preparation",
+    "10.5 Dataset Preparation"
   ],
   [
-    "8.6 Production RAG Considerations",
-    "8.6 Production RAG Considerations"
+    "10.6 Evaluation After Fine-Tuning",
+    "10.6 Fine-Tuning Evaluation"
   ]
 ];
   const nav = document.createElement('nav');
   nav.className = 'chapter-nav';
-  nav.setAttribute('aria-label', 'RAG and vector database chapters');
+  nav.setAttribute('aria-label', 'Fine-tuning chapters');
   const home = document.createElement('a');
   home.href = '../../index.html';
   home.textContent = 'Home';
   nav.append(home);
   const overview = document.createElement('a');
   overview.href = '../index.html';
-  overview.textContent = 'Phase 8';
+  overview.textContent = 'Phase 10';
   nav.append(overview);
   for (const [folder, text] of chapters) {
     const link = document.createElement('a');

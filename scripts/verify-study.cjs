@@ -10,8 +10,7 @@ const root = path.resolve(__dirname, '..');
 const sandbox = {window: {}};
 vm.runInNewContext(fs.readFileSync(path.join(root, 'study-data.js'), 'utf8'), sandbox);
 const chapters = sandbox.window.STUDY_CHAPTERS;
-assert.equal(chapters.length, 50);
-assert.equal(chapters.reduce((sum, c) => sum + c.count, 0), 718);
+const totalQuestions = chapters.reduce((sum, c) => sum + c.count, 0);
 const server = http.createServer((req, res) => {
   const file = path.resolve(root, '.' + decodeURIComponent(req.url.split('?')[0]));
   if (!file.startsWith(root + path.sep)) {res.writeHead(403); res.end(); return;}
@@ -41,10 +40,10 @@ async function verify() {
     page.on('pageerror', error => errors.push(error.message));
     fs.mkdirSync(snapshots, {recursive:true});
     await page.goto(base+'index.html');
-    assert.equal(await page.locator('.stat strong').first().textContent(),'718');
+    assert.equal(await page.locator('.stat strong').first().textContent(),String(totalQuestions));
     await page.goto(base+'index.html?page=roadmap');
     assert.equal(await page.locator('.phase-row').count(),19);
-    assert((await page.locator('#phase-10').innerText()).toLowerCase().includes('coming soon'));
+    assert.equal(await page.locator('#phase-10 .availability').textContent(),'Available');
     assert(await page.locator('.recall-sidebar').isVisible());
     let total = 0;
     const phaseOption = process.argv.find(argument => /^--phase\d+$/.test(argument));
@@ -100,7 +99,7 @@ async function verify() {
         if(i+1<limit)await page.getByRole('button',{name:'Next',exact:true}).click();
       }
       total+=limit;
-      if(!process.argv.includes('--targeted'))assert(await page.getByRole('button',{name:'Next',exact:true}).isDisabled());
+      if(!process.argv.includes('--targeted'))assert(await page.getByRole('button',{name:/^Finish chapter/}).isEnabled());
       await page.getByRole('link',{name:'Return to Reading Mode',exact:true}).click();
       assert.equal(await page.locator('#questions .answer').count(),chapter.count);
       await page.goto(base+chapter.href+'#'+lastId);
@@ -202,7 +201,7 @@ async function verify() {
     await page.goto(base+generative.href+'#question-06');
     await page.goto(base+'index.html?page=roadmap');
     const phaseOrder = await page.locator('.phase-row').evaluateAll(nodes=>nodes.map(n=>n.id.replace('phase-','')));
-    assert(phaseOrder.indexOf('10') < phaseOrder.indexOf('11'), 'Coming soon Phase 10 precedes Phase 11');
+    assert(phaseOrder.indexOf('10') < phaseOrder.indexOf('11'), 'Phase 10 precedes Phase 11');
     await page.keyboard.press('Escape');
     assert.deepEqual(errors,[]);
     console.log(`PASS: ${total} answer comparisons; ${selectedChapters.length} selected chapters (${chapters.length} registered), review persistence, resume, aliases, deep links, history, and responsive layouts.`);

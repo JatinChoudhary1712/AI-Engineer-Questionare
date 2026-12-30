@@ -391,7 +391,16 @@ window.RECALL_ROADMAP = {
           "lines": [
             ""
           ],
-          "pointSerial": 17
+          "pointSerial": 17,
+          "sheetId": "1.1",
+          "supplements": [
+            {
+              "id": "1.1-supplement-0",
+              "title": "1.1 - Python Fundamentals",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.2",
@@ -466,7 +475,16 @@ window.RECALL_ROADMAP = {
             "- Docstrings",
             ""
           ],
-          "pointSerial": 8
+          "pointSerial": 8,
+          "sheetId": "1.2",
+          "supplements": [
+            {
+              "id": "1.2-supplement-0",
+              "title": "1.2 - Functions",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.3",
@@ -549,7 +567,16 @@ window.RECALL_ROADMAP = {
             "- Abstract classes with `ABC` - used heavily in LangChain, LlamaIndex",
             ""
           ],
-          "pointSerial": 9
+          "pointSerial": 9,
+          "sheetId": "1.3",
+          "supplements": [
+            {
+              "id": "1.3-supplement-0",
+              "title": "1.3 - Object-Oriented Programming",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.4",
@@ -608,7 +635,16 @@ window.RECALL_ROADMAP = {
             "- `collections` module: `Counter`, `defaultdict`, `deque`",
             ""
           ],
-          "pointSerial": 6
+          "pointSerial": 6,
+          "sheetId": "1.4",
+          "supplements": [
+            {
+              "id": "1.4-supplement-0",
+              "title": "1.4 - Pythonic Code & Idioms",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.5",
@@ -675,7 +711,16 @@ window.RECALL_ROADMAP = {
             "- `glob` - pattern matching files (useful for batch processing)",
             ""
           ],
-          "pointSerial": 7
+          "pointSerial": 7,
+          "sheetId": "1.5",
+          "supplements": [
+            {
+              "id": "1.5-supplement-0",
+              "title": "1.5 - File I/O & Data Handling",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.6",
@@ -742,7 +787,16 @@ window.RECALL_ROADMAP = {
             "- Reading tracebacks",
             ""
           ],
-          "pointSerial": 7
+          "pointSerial": 7,
+          "sheetId": "1.6",
+          "supplements": [
+            {
+              "id": "1.6-supplement-0",
+              "title": "1.6 - Error Handling & Debugging",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.7",
@@ -793,7 +847,16 @@ window.RECALL_ROADMAP = {
             "- Vectorization preference over Python loops",
             ""
           ],
-          "pointSerial": 5
+          "pointSerial": 5,
+          "sheetId": "1.7",
+          "supplements": [
+            {
+              "id": "1.7-supplement-0",
+              "title": "1.7 - Performance & Memory",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.8",
@@ -884,7 +947,16 @@ window.RECALL_ROADMAP = {
             "- `np.random` module",
             ""
           ],
-          "pointSerial": 10
+          "pointSerial": 10,
+          "sheetId": "1.8",
+          "supplements": [
+            {
+              "id": "1.8-supplement-0",
+              "title": "1.8 - NumPy",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.9",
@@ -959,7 +1031,16 @@ window.RECALL_ROADMAP = {
             "- Parsing dates: `pd.to_datetime()`",
             ""
           ],
-          "pointSerial": 8
+          "pointSerial": 8,
+          "sheetId": "1.9",
+          "supplements": [
+            {
+              "id": "1.9-supplement-0",
+              "title": "1.9 - Pandas",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.10",
@@ -1034,7 +1115,16 @@ window.RECALL_ROADMAP = {
             "- Linting with `ruff` or `flake8`, formatting with `black`",
             ""
           ],
-          "pointSerial": 8
+          "pointSerial": 8,
+          "sheetId": "1.10",
+          "supplements": [
+            {
+              "id": "1.10-supplement-0",
+              "title": "1.10 - Code Quality & Project Structure",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.11",
@@ -1109,7 +1199,16 @@ window.RECALL_ROADMAP = {
             "- Saving/loading models: `pickle`, `joblib`, `torch.save()`",
             ""
           ],
-          "pointSerial": 8
+          "pointSerial": 8,
+          "sheetId": "1.11",
+          "supplements": [
+            {
+              "id": "1.11-supplement-0",
+              "title": "1.11 - Python for AI Workflows",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "1.12",
@@ -1169,7 +1268,16 @@ window.RECALL_ROADMAP = {
             "",
             ""
           ],
-          "pointSerial": 6
+          "pointSerial": 6,
+          "sheetId": "1.12",
+          "supplements": [
+            {
+              "id": "1.12-supplement-0",
+              "title": "1.12 - Asynchronous Python",
+              "lines": [],
+              "points": []
+            }
+          ]
         }
       ],
       "projects": [
@@ -5503,7 +5611,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 5,
-          "sheetId": "8.1"
+          "sheetId": "8.1",
+          "supplements": [
+            {
+              "id": "8.1-supplement-0",
+              "title": "8.1 — RAG Fundamentals",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "8.2",
@@ -5571,7 +5687,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 7,
-          "sheetId": "8.2"
+          "sheetId": "8.2",
+          "supplements": [
+            {
+              "id": "8.2-supplement-0",
+              "title": "8.2 — Embeddings",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "8.3",
@@ -5639,7 +5763,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 7,
-          "sheetId": "8.3"
+          "sheetId": "8.3",
+          "supplements": [
+            {
+              "id": "8.3-supplement-0",
+              "title": "8.3 — Chunking Strategies",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "8.4",
@@ -6016,7 +6148,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 6,
-          "sheetId": "8.6"
+          "sheetId": "8.6",
+          "supplements": [
+            {
+              "id": "8.6-supplement-0",
+              "title": "8.7 — Production RAG",
+              "lines": [],
+              "points": []
+            }
+          ]
         }
       ],
       "projects": [
@@ -6115,7 +6255,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 5,
-          "sheetId": "9.1"
+          "sheetId": "9.1",
+          "supplements": [
+            {
+              "id": "9.1-supplement-0",
+              "title": "9.1 — AI Agent Fundamentals",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "9.2",
@@ -6289,7 +6437,21 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 17,
-          "sheetId": "9.2"
+          "sheetId": "9.2",
+          "supplements": [
+            {
+              "id": "9.2-supplement-0",
+              "title": "9.2 — Agent Tools & Memory",
+              "lines": [],
+              "points": []
+            },
+            {
+              "id": "9.2-supplement-1",
+              "title": "9.3 — Agent Planning & Reasoning",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "9.3",
@@ -6439,7 +6601,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 14,
-          "sheetId": "9.3"
+          "sheetId": "9.3",
+          "supplements": [
+            {
+              "id": "9.3-supplement-0",
+              "title": "9.4 — Function Calling & Tool Execution",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "9.4",
@@ -6581,7 +6751,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 13,
-          "sheetId": "9.4"
+          "sheetId": "9.4",
+          "supplements": [
+            {
+              "id": "9.4-supplement-0",
+              "title": "9.5 — Multi-Agent Systems",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "9.5",
@@ -7400,7 +7578,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 4,
-          "sheetId": "11.1"
+          "sheetId": "11.1",
+          "supplements": [
+            {
+              "id": "11.1-supplement-0",
+              "title": "11.1 — Variational Autoencoders (VAEs)",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "11.2",
@@ -7460,7 +7646,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 6,
-          "sheetId": "11.2"
+          "sheetId": "11.2",
+          "supplements": [
+            {
+              "id": "11.2-supplement-0",
+              "title": "11.2 — Generative Adversarial Networks (GANs)",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "11.3",
@@ -7536,7 +7730,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 8,
-          "sheetId": "11.3"
+          "sheetId": "11.3",
+          "supplements": [
+            {
+              "id": "11.3-supplement-0",
+              "title": "11.3 — Diffusion Models",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "11.4",
@@ -7596,7 +7798,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 6,
-          "sheetId": "11.4"
+          "sheetId": "11.4",
+          "supplements": [
+            {
+              "id": "11.4-supplement-0",
+              "title": "11.4 — Text-to-Image Generation",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "11.5",
@@ -7664,7 +7874,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 7,
-          "sheetId": "11.5"
+          "sheetId": "11.5",
+          "supplements": [
+            {
+              "id": "11.5-supplement-0",
+              "title": "11.5 — Multimodal AI",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "11.6",
@@ -7716,7 +7934,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 5,
-          "sheetId": "11.6"
+          "sheetId": "11.6",
+          "supplements": [
+            {
+              "id": "11.6-supplement-0",
+              "title": "11.6 — Audio AI",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "11.7",
@@ -7761,7 +7987,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 4,
-          "sheetId": "11.7"
+          "sheetId": "11.7",
+          "supplements": [
+            {
+              "id": "11.7-supplement-0",
+              "title": "11.7 — Video AI",
+              "lines": [],
+              "points": []
+            }
+          ]
         }
       ],
       "projects": [
@@ -7857,7 +8091,22 @@ window.RECALL_ROADMAP = {
             "- Data pipelines - Airflow, Prefect, Luigi",
             ""
           ],
-          "pointSerial": 5
+          "pointSerial": 5,
+          "sheetId": "12.1",
+          "supplements": [
+            {
+              "id": "12.1-supplement-0",
+              "title": "12.1 — MLOps & LLMOps Fundamentals",
+              "lines": [],
+              "points": []
+            },
+            {
+              "id": "12.1-supplement-1",
+              "title": "12.2 — Data Management & Versioning",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "12.2",
@@ -7900,7 +8149,16 @@ window.RECALL_ROADMAP = {
             "- Comparing runs and reporting",
             ""
           ],
-          "pointSerial": 4
+          "pointSerial": 4,
+          "sheetId": "12.2",
+          "supplements": [
+            {
+              "id": "12.2-supplement-0",
+              "title": "12.3 — Experiment Tracking",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "12.3",
@@ -7951,7 +8209,16 @@ window.RECALL_ROADMAP = {
             "- Training monitoring and alerting",
             ""
           ],
-          "pointSerial": 5
+          "pointSerial": 5,
+          "sheetId": "12.3",
+          "supplements": [
+            {
+              "id": "12.3-supplement-0",
+              "title": "12.4 — Training Infrastructure",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "12.4",
@@ -8043,7 +8310,16 @@ window.RECALL_ROADMAP = {
           "lines": [
             ""
           ],
-          "pointSerial": 8
+          "pointSerial": 8,
+          "sheetId": "12.4",
+          "supplements": [
+            {
+              "id": "12.4-supplement-0",
+              "title": "12.5 — Model Evaluation & Testing",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "12.5",
@@ -8200,7 +8476,28 @@ window.RECALL_ROADMAP = {
           "lines": [
             ""
           ],
-          "pointSerial": 15
+          "pointSerial": 15,
+          "sheetId": "12.5",
+          "supplements": [
+            {
+              "id": "12.5-supplement-0",
+              "title": "12.6 — Model Deployment & API Serving",
+              "lines": [],
+              "points": []
+            },
+            {
+              "id": "12.5-supplement-1",
+              "title": "12.7 — Model Optimization",
+              "lines": [],
+              "points": []
+            },
+            {
+              "id": "12.5-supplement-2",
+              "title": "12.8 — LLM Inference Engines",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "12.6",
@@ -8275,7 +8572,16 @@ window.RECALL_ROADMAP = {
             "- GPU scheduling in K8s",
             ""
           ],
-          "pointSerial": 8
+          "pointSerial": 8,
+          "sheetId": "12.6",
+          "supplements": [
+            {
+              "id": "12.6-supplement-0",
+              "title": "12.9 — Containerization & Orchestration",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "12.7",
@@ -8408,7 +8714,16 @@ window.RECALL_ROADMAP = {
           "lines": [
             ""
           ],
-          "pointSerial": 12
+          "pointSerial": 12,
+          "sheetId": "12.7",
+          "supplements": [
+            {
+              "id": "12.7-supplement-0",
+              "title": "12.10 — Cloud Deployment",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "12.8",
@@ -8540,7 +8855,16 @@ window.RECALL_ROADMAP = {
           "lines": [
             ""
           ],
-          "pointSerial": 13
+          "pointSerial": 13,
+          "sheetId": "12.8",
+          "supplements": [
+            {
+              "id": "12.8-supplement-0",
+              "title": "12.11 — Monitoring & Observability",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "12.9",
@@ -8607,7 +8931,16 @@ window.RECALL_ROADMAP = {
             "- Blue-green deployments",
             ""
           ],
-          "pointSerial": 7
+          "pointSerial": 7,
+          "sheetId": "12.9",
+          "supplements": [
+            {
+              "id": "12.9-supplement-0",
+              "title": "12.12 — CI/CD for AI Systems",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "12.10",
@@ -8757,7 +9090,16 @@ window.RECALL_ROADMAP = {
           "lines": [
             ""
           ],
-          "pointSerial": 14
+          "pointSerial": 14,
+          "sheetId": "12.10",
+          "supplements": [
+            {
+              "id": "12.10-supplement-0",
+              "title": "12.13 — LLM Security & Safety",
+              "lines": [],
+              "points": []
+            }
+          ]
         }
       ],
       "projects": [
@@ -9723,7 +10065,16 @@ window.RECALL_ROADMAP = {
             "- Using `bitsandbytes` library for 4-bit/8-bit",
             ""
           ],
-          "pointSerial": 8
+          "pointSerial": 8,
+          "sheetId": "15.1",
+          "supplements": [
+            {
+              "id": "15.1-supplement-0",
+              "title": "15.1 — Model Quantization",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "15.2",
@@ -9782,7 +10133,16 @@ window.RECALL_ROADMAP = {
             "- Pipeline parallelism - pipelining layers across GPUs",
             ""
           ],
-          "pointSerial": 6
+          "pointSerial": 6,
+          "sheetId": "15.2",
+          "supplements": [
+            {
+              "id": "15.2-supplement-0",
+              "title": "15.2 — Inference Optimization",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "15.3",
@@ -9849,7 +10209,16 @@ window.RECALL_ROADMAP = {
             "- On-device AI with SLMs",
             ""
           ],
-          "pointSerial": 7
+          "pointSerial": 7,
+          "sheetId": "15.3",
+          "supplements": [
+            {
+              "id": "15.3-supplement-0",
+              "title": "15.3 — Small Language Models (SLMs)",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "15.4",
@@ -9908,7 +10277,16 @@ window.RECALL_ROADMAP = {
             "- Applications: deploy 7B capability in 1B parameters",
             ""
           ],
-          "pointSerial": 6
+          "pointSerial": 6,
+          "sheetId": "15.4",
+          "supplements": [
+            {
+              "id": "15.4-supplement-0",
+              "title": "15.4 — Knowledge Distillation",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "15.5",
@@ -9968,7 +10346,16 @@ window.RECALL_ROADMAP = {
             "",
             ""
           ],
-          "pointSerial": 6
+          "pointSerial": 6,
+          "sheetId": "15.5",
+          "supplements": [
+            {
+              "id": "15.5-supplement-0",
+              "title": "15.5 — Model Serving Efficiency",
+              "lines": [],
+              "points": []
+            }
+          ]
         }
       ],
       "projects": [
@@ -10080,7 +10467,16 @@ window.RECALL_ROADMAP = {
             "- Discount factor (γ)",
             ""
           ],
-          "pointSerial": 7
+          "pointSerial": 7,
+          "sheetId": "16.1",
+          "supplements": [
+            {
+              "id": "16.1-supplement-0",
+              "title": "16.1 — Reinforcement Learning Fundamentals",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "16.2",
@@ -10115,7 +10511,16 @@ window.RECALL_ROADMAP = {
             "- Double DQN, Dueling DQN, Prioritized Experience Replay",
             ""
           ],
-          "pointSerial": 3
+          "pointSerial": 3,
+          "sheetId": "16.2",
+          "supplements": [
+            {
+              "id": "16.2-supplement-0",
+              "title": "16.2 — Value-Based Methods",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "16.3",
@@ -10158,7 +10563,16 @@ window.RECALL_ROADMAP = {
             "- GRPO (Group Relative Policy Optimization) - used in DeepSeek R1",
             ""
           ],
-          "pointSerial": 4
+          "pointSerial": 4,
+          "sheetId": "16.3",
+          "supplements": [
+            {
+              "id": "16.3-supplement-0",
+              "title": "16.3 — Policy-Based Methods",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "16.4",
@@ -10233,7 +10647,16 @@ window.RECALL_ROADMAP = {
             "- Outcome Reward Models (ORMs) - reward only at final answer",
             ""
           ],
-          "pointSerial": 8
+          "pointSerial": 8,
+          "sheetId": "16.4",
+          "supplements": [
+            {
+              "id": "16.4-supplement-0",
+              "title": "16.4 — Reinforcement Learning for LLMs",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "16.5",
@@ -10373,7 +10796,16 @@ window.RECALL_ROADMAP = {
             "- Dual-use concerns",
             ""
           ],
-          "pointSerial": 5
+          "pointSerial": 5,
+          "sheetId": "17.1",
+          "supplements": [
+            {
+              "id": "17.1-supplement-0",
+              "title": "17.1 — AI Safety Fundamentals",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "17.2",
@@ -10424,7 +10856,16 @@ window.RECALL_ROADMAP = {
             "- Adversarial testing / red teaming",
             ""
           ],
-          "pointSerial": 5
+          "pointSerial": 5,
+          "sheetId": "17.2",
+          "supplements": [
+            {
+              "id": "17.2-supplement-0",
+              "title": "17.2 — Prompt Injection & Security",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "17.3",
@@ -10475,7 +10916,16 @@ window.RECALL_ROADMAP = {
             "- Mitigation: reweighting, resampling, constraint-based training",
             ""
           ],
-          "pointSerial": 5
+          "pointSerial": 5,
+          "sheetId": "17.3",
+          "supplements": [
+            {
+              "id": "17.3-supplement-0",
+              "title": "17.3 — Bias & Fairness",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "17.4",
@@ -10534,7 +10984,16 @@ window.RECALL_ROADMAP = {
             "- Federated learning - train without centralizing data",
             ""
           ],
-          "pointSerial": 6
+          "pointSerial": 6,
+          "sheetId": "17.4",
+          "supplements": [
+            {
+              "id": "17.4-supplement-0",
+              "title": "17.4 — Privacy & Data Governance",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "17.5",
@@ -10593,7 +11052,16 @@ window.RECALL_ROADMAP = {
             "- Chain of thought as explainability",
             ""
           ],
-          "pointSerial": 6
+          "pointSerial": 6,
+          "sheetId": "17.5",
+          "supplements": [
+            {
+              "id": "17.5-supplement-0",
+              "title": "17.5 — AI Transparency & Explainability",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "17.6",
@@ -10653,7 +11121,16 @@ window.RECALL_ROADMAP = {
             "",
             ""
           ],
-          "pointSerial": 6
+          "pointSerial": 6,
+          "sheetId": "17.6",
+          "supplements": [
+            {
+              "id": "17.6-supplement-0",
+              "title": "17.6 — Responsible AI in Production",
+              "lines": [],
+              "points": []
+            }
+          ]
         }
       ],
       "projects": [],
@@ -10924,6 +11401,789 @@ window.RECALL_ROADMAP = {
     }
   ],
   "questions": [
+    {
+      "chapterId": "1.1",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.1:1vom8jg",
+      "text": "What are Python's built-in data types, and how do type conversion, type(), and isinstance() work?",
+      "sourceTopic": "1.1 - Python Fundamentals",
+      "topicId": "1.1-supplement-0"
+    },
+    {
+      "chapterId": "1.1",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.1:l9igjq",
+      "text": "What is the difference between mutable and immutable objects, and how does Python handle object references?",
+      "sourceTopic": "1.1 - Python Fundamentals",
+      "topicId": "1.1-supplement-0"
+    },
+    {
+      "chapterId": "1.1",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.1:aaptkd",
+      "text": "How do string indexing, slicing, formatting, and common string manipulation methods work?",
+      "sourceTopic": "1.1 - Python Fundamentals",
+      "topicId": "1.1-supplement-0"
+    },
+    {
+      "chapterId": "1.1",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.1:12kvo3g",
+      "text": "How do lists, tuples, dictionaries, and sets differ in functionality, mutability, performance, and use cases?",
+      "sourceTopic": "1.1 - Python Fundamentals",
+      "topicId": "1.1-supplement-0"
+    },
+    {
+      "chapterId": "1.1",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.1:19dx0le",
+      "text": "How do you access, modify, and iterate over nested collections in Python?",
+      "sourceTopic": "1.1 - Python Fundamentals",
+      "topicId": "1.1-supplement-0"
+    },
+    {
+      "chapterId": "1.1",
+      "phase": 1,
+      "id": "question-06",
+      "key": "1.1:18afskt",
+      "text": "How do conditional statements, for loops, while loops, break, and continue work?",
+      "sourceTopic": "1.1 - Python Fundamentals",
+      "topicId": "1.1-supplement-0"
+    },
+    {
+      "chapterId": "1.1",
+      "phase": 1,
+      "id": "question-07",
+      "key": "1.1:nqjblv",
+      "text": "How do range(), enumerate(), and zip() simplify iteration?",
+      "sourceTopic": "1.1 - Python Fundamentals",
+      "topicId": "1.1-supplement-0"
+    },
+    {
+      "chapterId": "1.2",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.2:wxs8xm",
+      "text": "How do Python functions work with positional arguments, keyword arguments, default parameters, and return values?",
+      "sourceTopic": "1.2 - Functions",
+      "topicId": "1.2-supplement-0"
+    },
+    {
+      "chapterId": "1.2",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.2:1adlfkf",
+      "text": "What are *args and **kwargs, and how are they used in Python libraries and AI SDKs?",
+      "sourceTopic": "1.2 - Functions",
+      "topicId": "1.2-supplement-0"
+    },
+    {
+      "chapterId": "1.2",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.2:t2656k",
+      "text": "What are local, global, and nonlocal scopes, and how does the LEGB rule work?",
+      "sourceTopic": "1.2 - Functions",
+      "topicId": "1.2-supplement-0"
+    },
+    {
+      "chapterId": "1.2",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.2:1vzf8vu",
+      "text": "What are lambda functions, and when should you use them instead of regular functions?",
+      "sourceTopic": "1.2 - Functions",
+      "topicId": "1.2-supplement-0"
+    },
+    {
+      "chapterId": "1.2",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.2:3r4j8q",
+      "text": "What is recursion, and how does it differ from iteration?",
+      "sourceTopic": "1.2 - Functions",
+      "topicId": "1.2-supplement-0"
+    },
+    {
+      "chapterId": "1.2",
+      "phase": 1,
+      "id": "question-06",
+      "key": "1.2:gazsq0",
+      "text": "What are decorators and closures, and how are they used in frameworks such as FastAPI?",
+      "sourceTopic": "1.2 - Functions",
+      "topicId": "1.2-supplement-0"
+    },
+    {
+      "chapterId": "1.2",
+      "phase": 1,
+      "id": "question-07",
+      "key": "1.2:iid92f",
+      "text": "How do docstrings and function annotations improve code readability and maintainability?",
+      "sourceTopic": "1.2 - Functions",
+      "topicId": "1.2-supplement-0"
+    },
+    {
+      "chapterId": "1.3",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.3:febi88",
+      "text": "What are classes, objects, constructors, and instance methods, and what is the purpose of self?",
+      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "topicId": "1.3-supplement-0"
+    },
+    {
+      "chapterId": "1.3",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.3:1qdxdoq",
+      "text": "What is the difference between class variables and instance variables?",
+      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "topicId": "1.3-supplement-0"
+    },
+    {
+      "chapterId": "1.3",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.3:1hvhpov",
+      "text": "What are encapsulation, inheritance, polymorphism, and abstraction in Python?",
+      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "topicId": "1.3-supplement-0"
+    },
+    {
+      "chapterId": "1.3",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.3:1kune1j",
+      "text": "How do method overriding, super(), multiple inheritance, and Method Resolution Order (MRO) work?",
+      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "topicId": "1.3-supplement-0"
+    },
+    {
+      "chapterId": "1.3",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.3:13j2mw3",
+      "text": "What are magic methods such as __init__, __repr__, __str__, __len__, and __getitem__?",
+      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "topicId": "1.3-supplement-0"
+    },
+    {
+      "chapterId": "1.3",
+      "phase": 1,
+      "id": "question-06",
+      "key": "1.3:17e8f5q",
+      "text": "How do instance methods, @classmethod, @staticmethod, and @property differ?",
+      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "topicId": "1.3-supplement-0"
+    },
+    {
+      "chapterId": "1.3",
+      "phase": 1,
+      "id": "question-07",
+      "key": "1.3:43vd3n",
+      "text": "What are abstract classes and interfaces, and how does Python's ABC module enforce abstraction?",
+      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "topicId": "1.3-supplement-0"
+    },
+    {
+      "chapterId": "1.3",
+      "phase": 1,
+      "id": "question-08",
+      "key": "1.3:1g0fsnd",
+      "text": "What is the difference between inheritance and composition, and when should you prefer each?",
+      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "topicId": "1.3-supplement-0"
+    },
+    {
+      "chapterId": "1.4",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.4:zoyckt",
+      "text": "How do list, dictionary, and set comprehensions simplify Python code?",
+      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "topicId": "1.4-supplement-0"
+    },
+    {
+      "chapterId": "1.4",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.4:1v0vpgu",
+      "text": "How do map(), filter(), and reduce() work, and when should you prefer comprehensions?",
+      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "topicId": "1.4-supplement-0"
+    },
+    {
+      "chapterId": "1.4",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.4:1rfeq5l",
+      "text": "How do iterable unpacking, tuple unpacking, and starred expressions work?",
+      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "topicId": "1.4-supplement-0"
+    },
+    {
+      "chapterId": "1.4",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.4:ziv48n",
+      "text": "How do any(), all(), sorted(), and custom sorting keys work?",
+      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "topicId": "1.4-supplement-0"
+    },
+    {
+      "chapterId": "1.4",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.4:14wb1i8",
+      "text": "How do Counter, defaultdict, and deque solve common programming problems?",
+      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "topicId": "1.4-supplement-0"
+    },
+    {
+      "chapterId": "1.4",
+      "phase": 1,
+      "id": "question-06",
+      "key": "1.4:12fzdeb",
+      "text": "What are iterables, iterators, and generators, and how do iter(), next(), and yield work?",
+      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "topicId": "1.4-supplement-0"
+    },
+    {
+      "chapterId": "1.5",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.5:o0o9zu",
+      "text": "How do you read and write files using open(), file modes, and context managers?",
+      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "topicId": "1.5-supplement-0"
+    },
+    {
+      "chapterId": "1.5",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.5:44742v",
+      "text": "How do you read, write, and process CSV and JSON files using Python?",
+      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "topicId": "1.5-supplement-0"
+    },
+    {
+      "chapterId": "1.5",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.5:syp6jj",
+      "text": "What are serialization and deserialization, and how do JSON, Pickle, and Joblib differ?",
+      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "topicId": "1.5-supplement-0"
+    },
+    {
+      "chapterId": "1.5",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.5:gp9mh2",
+      "text": "How do os, pathlib, and glob help manage files, directories, paths, and batch file processing?",
+      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "topicId": "1.5-supplement-0"
+    },
+    {
+      "chapterId": "1.5",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.5:3ggth9",
+      "text": "How do you process large files without loading their entire contents into memory?",
+      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "topicId": "1.5-supplement-0"
+    },
+    {
+      "chapterId": "1.6",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.6:k178lk",
+      "text": "How do try, except, else, finally, and raise work in Python exception handling?",
+      "sourceTopic": "1.6 - Error Handling & Debugging",
+      "topicId": "1.6-supplement-0"
+    },
+    {
+      "chapterId": "1.6",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.6:1cs4g1h",
+      "text": "How do built-in exceptions, custom exceptions, and exception propagation work?",
+      "sourceTopic": "1.6 - Error Handling & Debugging",
+      "topicId": "1.6-supplement-0"
+    },
+    {
+      "chapterId": "1.6",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.6:1ltw9md",
+      "text": "How do you implement structured logging using Python's logging module and appropriate log levels?",
+      "sourceTopic": "1.6 - Error Handling & Debugging",
+      "topicId": "1.6-supplement-0"
+    },
+    {
+      "chapterId": "1.6",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.6:1oi94l3",
+      "text": "How do you read tracebacks and debug Python applications using pdb and breakpoint()?",
+      "sourceTopic": "1.6 - Error Handling & Debugging",
+      "topicId": "1.6-supplement-0"
+    },
+    {
+      "chapterId": "1.7",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.7:ciwrqr",
+      "text": "How does Python manage memory using reference counting and garbage collection?",
+      "sourceTopic": "1.7 - Performance & Memory",
+      "topicId": "1.7-supplement-0"
+    },
+    {
+      "chapterId": "1.7",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.7:1p0o9rt",
+      "text": "What is the difference between shallow copy and deep copy?",
+      "sourceTopic": "1.7 - Performance & Memory",
+      "topicId": "1.7-supplement-0"
+    },
+    {
+      "chapterId": "1.7",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.7:1i5ta59",
+      "text": "How do generators, lazy evaluation, and itertools improve memory efficiency?",
+      "sourceTopic": "1.7 - Performance & Memory",
+      "topicId": "1.7-supplement-0"
+    },
+    {
+      "chapterId": "1.7",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.7:uneqw6",
+      "text": "How do Python lists, dictionaries, sets, and tuples differ in time and space complexity?",
+      "sourceTopic": "1.7 - Performance & Memory",
+      "topicId": "1.7-supplement-0"
+    },
+    {
+      "chapterId": "1.7",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.7:22s5nw",
+      "text": "How do timeit and cProfile identify performance bottlenecks?",
+      "sourceTopic": "1.7 - Performance & Memory",
+      "topicId": "1.7-supplement-0"
+    },
+    {
+      "chapterId": "1.7",
+      "phase": 1,
+      "id": "question-06",
+      "key": "1.7:1j00uc9",
+      "text": "What is vectorization, and why is it generally faster than traditional Python loops for numerical computations?",
+      "sourceTopic": "1.7 - Performance & Memory",
+      "topicId": "1.7-supplement-0"
+    },
+    {
+      "chapterId": "1.7",
+      "phase": 1,
+      "id": "question-07",
+      "key": "1.7:nad4gt",
+      "text": "What is the Global Interpreter Lock (GIL) in CPython, and how does it affect multithreading?",
+      "sourceTopic": "1.7 - Performance & Memory",
+      "topicId": "1.7-supplement-0"
+    },
+    {
+      "chapterId": "1.7",
+      "phase": 1,
+      "id": "question-08",
+      "key": "1.7:1tlfvcr",
+      "text": "How do multithreading, multiprocessing, and asynchronous programming differ, and when should you use each?",
+      "sourceTopic": "1.7 - Performance & Memory",
+      "topicId": "1.7-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.8:1vb6yqk",
+      "text": "What is NumPy, and how do NumPy arrays differ from Python lists in memory layout and performance?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.8:zngcxb",
+      "text": "How do array creation, shape, dimensions, data types, and array initialization work?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.8:1trvwkl",
+      "text": "How do NumPy indexing, slicing, boolean masking, and np.where() work?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.8:4o3jxa",
+      "text": "How do reshape(), flatten(), ravel(), and transpose operations manipulate array dimensions?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.8:136nb0c",
+      "text": "How do stack(), hstack(), vstack(), and concatenate() combine arrays?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-06",
+      "key": "1.8:1cpljcr",
+      "text": "What is broadcasting, and how does NumPy perform operations between arrays of different shapes?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-07",
+      "key": "1.8:4gvzb1",
+      "text": "How do element-wise multiplication, dot products, and matrix multiplication differ?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-08",
+      "key": "1.8:rh823e",
+      "text": "How do matrix inversion, eigenvalue decomposition, and other linear algebra operations work in NumPy?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-09",
+      "key": "1.8:1ydvur1",
+      "text": "How do aggregation functions and the axis parameter operate on multidimensional arrays?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-10",
+      "key": "1.8:1qzixae",
+      "text": "How do random number generation, probability distributions, and random seeds work in NumPy?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.8",
+      "phase": 1,
+      "id": "question-11",
+      "key": "1.8:fxpz8t",
+      "text": "What is the difference between NumPy views and copies, and how does it affect memory usage?",
+      "sourceTopic": "1.8 - NumPy",
+      "topicId": "1.8-supplement-0"
+    },
+    {
+      "chapterId": "1.9",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.9:yl6j53",
+      "text": "What are Pandas Series and DataFrames, and how do you create, inspect, and manipulate them?",
+      "sourceTopic": "1.9 - Pandas",
+      "topicId": "1.9-supplement-0"
+    },
+    {
+      "chapterId": "1.9",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.9:1hrfong",
+      "text": "What is the difference between loc, iloc, and boolean indexing?",
+      "sourceTopic": "1.9 - Pandas",
+      "topicId": "1.9-supplement-0"
+    },
+    {
+      "chapterId": "1.9",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.9:lhicwy",
+      "text": "How do you detect and handle missing values, duplicate records, and inconsistent data types?",
+      "sourceTopic": "1.9 - Pandas",
+      "topicId": "1.9-supplement-0"
+    },
+    {
+      "chapterId": "1.9",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.9:fbtgou",
+      "text": "How do groupby(), agg(), pivot_table(), and value_counts() perform data aggregation and analysis?",
+      "sourceTopic": "1.9 - Pandas",
+      "topicId": "1.9-supplement-0"
+    },
+    {
+      "chapterId": "1.9",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.9:9bm0tp",
+      "text": "How do merge(), join(), and concat() combine datasets?",
+      "sourceTopic": "1.9 - Pandas",
+      "topicId": "1.9-supplement-0"
+    },
+    {
+      "chapterId": "1.9",
+      "phase": 1,
+      "id": "question-06",
+      "key": "1.9:io9bl0",
+      "text": "How do melt() and pivot() transform data between wide and long formats?",
+      "sourceTopic": "1.9 - Pandas",
+      "topicId": "1.9-supplement-0"
+    },
+    {
+      "chapterId": "1.9",
+      "phase": 1,
+      "id": "question-07",
+      "key": "1.9:t4i55n",
+      "text": "How do you parse, filter, and manipulate dates and time-series data in Pandas?",
+      "sourceTopic": "1.9 - Pandas",
+      "topicId": "1.9-supplement-0"
+    },
+    {
+      "chapterId": "1.9",
+      "phase": 1,
+      "id": "question-08",
+      "key": "1.9:1eqp9yh",
+      "text": "How do vectorized operations, apply(), and row-wise iteration differ in performance?",
+      "sourceTopic": "1.9 - Pandas",
+      "topicId": "1.9-supplement-0"
+    },
+    {
+      "chapterId": "1.9",
+      "phase": 1,
+      "id": "question-09",
+      "key": "1.9:f8p9fm",
+      "text": "How do you efficiently process large datasets using Pandas?",
+      "sourceTopic": "1.9 - Pandas",
+      "topicId": "1.9-supplement-0"
+    },
+    {
+      "chapterId": "1.10",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.10:opft4e",
+      "text": "How do virtual environments, dependency management, requirements.txt, and pyproject.toml work?",
+      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "topicId": "1.10-supplement-0"
+    },
+    {
+      "chapterId": "1.10",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.10:3sfdso",
+      "text": "What are Python modules and packages, and how do imports and __init__.py work?",
+      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "topicId": "1.10-supplement-0"
+    },
+    {
+      "chapterId": "1.10",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.10:18wqjot",
+      "text": "How do you structure a modular, maintainable, production-ready Python project?",
+      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "topicId": "1.10-supplement-0"
+    },
+    {
+      "chapterId": "1.10",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.10:nu0zqi",
+      "text": "How do type hints, Optional, Union, generics, and static type checking work?",
+      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "topicId": "1.10-supplement-0"
+    },
+    {
+      "chapterId": "1.10",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.10:zipr3h",
+      "text": "How do Python dictionaries, dataclasses, and Pydantic models differ, and when should you use each?",
+      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "topicId": "1.10-supplement-0"
+    },
+    {
+      "chapterId": "1.10",
+      "phase": 1,
+      "id": "question-06",
+      "key": "1.10:g3wz7x",
+      "text": "What are the SOLID, DRY, KISS, YAGNI, and separation of concerns principles?",
+      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "topicId": "1.10-supplement-0"
+    },
+    {
+      "chapterId": "1.10",
+      "phase": 1,
+      "id": "question-07",
+      "key": "1.10:15cfim1",
+      "text": "How do unit testing, integration testing, fixtures, mocking, and parameterized testing work with pytest?",
+      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "topicId": "1.10-supplement-0"
+    },
+    {
+      "chapterId": "1.10",
+      "phase": 1,
+      "id": "question-08",
+      "key": "1.10:b1kob0",
+      "text": "How do Ruff, Flake8, Black, and MyPy improve code quality, formatting, and type safety?",
+      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "topicId": "1.10-supplement-0"
+    },
+    {
+      "chapterId": "1.11",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.11:1dflsfm",
+      "text": "How do Jupyter notebooks and Google Colab support AI experimentation, and when should you move notebook code into Python scripts?",
+      "sourceTopic": "1.11 - Python for AI Workflows",
+      "topicId": "1.11-supplement-0"
+    },
+    {
+      "chapterId": "1.11",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.11:1d7sbt",
+      "text": "How do argparse and tqdm improve command-line AI scripts and long-running processing tasks?",
+      "sourceTopic": "1.11 - Python for AI Workflows",
+      "topicId": "1.11-supplement-0"
+    },
+    {
+      "chapterId": "1.11",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.11:1lv7u2e",
+      "text": "How do YAML, Hydra, and configuration files help manage AI experiments and application settings?",
+      "sourceTopic": "1.11 - Python for AI Workflows",
+      "topicId": "1.11-supplement-0"
+    },
+    {
+      "chapterId": "1.11",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.11:1qlu3ik",
+      "text": "How do environment variables and python-dotenv securely manage API keys and application configurations?",
+      "sourceTopic": "1.11 - Python for AI Workflows",
+      "topicId": "1.11-supplement-0"
+    },
+    {
+      "chapterId": "1.11",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.11:1r7tu6d",
+      "text": "How do random seeds enable reproducibility across Python, NumPy, and PyTorch, and what are their limitations?",
+      "sourceTopic": "1.11 - Python for AI Workflows",
+      "topicId": "1.11-supplement-0"
+    },
+    {
+      "chapterId": "1.11",
+      "phase": 1,
+      "id": "question-06",
+      "key": "1.11:1kk8epm",
+      "text": "How do you save and load trained models using Pickle, Joblib, PyTorch serialization, and SafeTensors?",
+      "sourceTopic": "1.11 - Python for AI Workflows",
+      "topicId": "1.11-supplement-0"
+    },
+    {
+      "chapterId": "1.12",
+      "phase": 1,
+      "id": "question-01",
+      "key": "1.12:14x3hup",
+      "text": "What is asynchronous programming, and how do async, await, coroutines, and the event loop work?",
+      "sourceTopic": "1.12 - Asynchronous Python",
+      "topicId": "1.12-supplement-0"
+    },
+    {
+      "chapterId": "1.12",
+      "phase": 1,
+      "id": "question-02",
+      "key": "1.12:11qgcoi",
+      "text": "What is the difference between concurrency and parallelism, and between blocking and non-blocking operations?",
+      "sourceTopic": "1.12 - Asynchronous Python",
+      "topicId": "1.12-supplement-0"
+    },
+    {
+      "chapterId": "1.12",
+      "phase": 1,
+      "id": "question-03",
+      "key": "1.12:1dbq8pr",
+      "text": "How do asyncio.gather(), create_task(), and TaskGroup execute concurrent operations?",
+      "sourceTopic": "1.12 - Asynchronous Python",
+      "topicId": "1.12-supplement-0"
+    },
+    {
+      "chapterId": "1.12",
+      "phase": 1,
+      "id": "question-04",
+      "key": "1.12:cle2va",
+      "text": "How do httpx and aiohttp enable asynchronous API requests, connection pooling, and efficient HTTP communication?",
+      "sourceTopic": "1.12 - Asynchronous Python",
+      "topicId": "1.12-supplement-0"
+    },
+    {
+      "chapterId": "1.12",
+      "phase": 1,
+      "id": "question-05",
+      "key": "1.12:1jzbmd5",
+      "text": "How do asynchronous generators enable streaming LLM responses?",
+      "sourceTopic": "1.12 - Asynchronous Python",
+      "topicId": "1.12-supplement-0"
+    },
+    {
+      "chapterId": "1.12",
+      "phase": 1,
+      "id": "question-06",
+      "key": "1.12:1mzxplb",
+      "text": "How do semaphores, locks, and asynchronous queues control concurrency?",
+      "sourceTopic": "1.12 - Asynchronous Python",
+      "topicId": "1.12-supplement-0"
+    },
+    {
+      "chapterId": "1.12",
+      "phase": 1,
+      "id": "question-07",
+      "key": "1.12:37l16a",
+      "text": "How do timeout handling, task cancellation, and exception handling work in asynchronous Python?",
+      "sourceTopic": "1.12 - Asynchronous Python",
+      "topicId": "1.12-supplement-0"
+    },
+    {
+      "chapterId": "1.12",
+      "phase": 1,
+      "id": "question-08",
+      "key": "1.12:1cfm9f4",
+      "text": "How do you integrate blocking or CPU-intensive operations into an asynchronous application without blocking the event loop?",
+      "sourceTopic": "1.12 - Asynchronous Python",
+      "topicId": "1.12-supplement-0"
+    },
     {
       "chapterId": "3.1",
       "phase": 3,
@@ -11963,145 +13223,161 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-15",
-      "key": "3.4:7tf2qj",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do scaling and high-dimensional embeddings affect DBSCAN?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:sv211l",
+      "text": "How do scaling and high-dimensional embeddings affect DBSCAN?",
       "sourceTopic": "DBSCAN",
-      "topicId": "3.4-point-1"
+      "topicId": "3.4-point-1",
+      "previousKey": "3.4:7tf2qj"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-16",
-      "key": "3.4:1jujl76",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I identify DBSCAN clusters and noise in Python?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:m5nzfo",
+      "text": "How do I identify DBSCAN clusters and noise in Python?",
       "sourceTopic": "DBSCAN",
-      "topicId": "3.4-point-1"
+      "topicId": "3.4-point-1",
+      "previousKey": "3.4:1jujl76"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-17",
-      "key": "3.4:8t3ksu",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">What is PCA, and how does it reduce dimensions?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:1spzfd4",
+      "text": "What is PCA, and how does it reduce dimensions?",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
-      "topicId": "3.4-point-2"
+      "topicId": "3.4-point-2",
+      "previousKey": "3.4:8t3ksu"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-18",
-      "key": "3.4:1m2xb03",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How is a point projected onto principal components?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:llja31",
+      "text": "How is a point projected onto principal components?",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
-      "topicId": "3.4-point-2"
+      "topicId": "3.4-point-2",
+      "previousKey": "3.4:1m2xb03"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-19",
-      "key": "3.4:1rzfpu4",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Can you show a simple PCA projection?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:m9n442",
+      "text": "Can you show a simple PCA projection?",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
-      "topicId": "3.4-point-2"
+      "topicId": "3.4-point-2",
+      "previousKey": "3.4:1rzfpu4"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-20",
-      "key": "3.4:q6yutq",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I choose the number of PCA components?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:1nb2pu8",
+      "text": "How do I choose the number of PCA components?",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
-      "topicId": "3.4-point-2"
+      "topicId": "3.4-point-2",
+      "previousKey": "3.4:q6yutq"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-21",
-      "key": "3.4:d8hv9l",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Should I standardize features before PCA?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:2f6s3j",
+      "text": "Should I standardize features before PCA?",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
-      "topicId": "3.4-point-2"
+      "topicId": "3.4-point-2",
+      "previousKey": "3.4:d8hv9l"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-22",
-      "key": "3.4:1odja5",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How does PCA compress embeddings, and what can be lost?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:lu5i8v",
+      "text": "How does PCA compress embeddings, and what can be lost?",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
-      "topicId": "3.4-point-2"
+      "topicId": "3.4-point-2",
+      "previousKey": "3.4:1odja5"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-23",
-      "key": "3.4:u2lgxh",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I fit PCA and reuse the projection for new embeddings?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:1r78gsv",
+      "text": "How do I fit PCA and reuse the projection for new embeddings?",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
-      "topicId": "3.4-point-2"
+      "topicId": "3.4-point-2",
+      "previousKey": "3.4:u2lgxh"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-24",
-      "key": "3.4:y7vlcz",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Why use t-SNE or UMAP to visualize high-dimensional embeddings?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:y27pq5",
+      "text": "Why use t-SNE or UMAP to visualize high-dimensional embeddings?",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
-      "topicId": "3.4-point-3"
+      "topicId": "3.4-point-3",
+      "previousKey": "3.4:y7vlcz"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-25",
-      "key": "3.4:a52gh",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">What does UMAP do differently from PCA?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:11qjyg7",
+      "text": "What does UMAP do differently from PCA?",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
-      "topicId": "3.4-point-3"
+      "topicId": "3.4-point-3",
+      "previousKey": "3.4:a52gh"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-26",
-      "key": "3.4:1021wuz",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">What does t-SNE perplexity control?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:s41u9p",
+      "text": "What does t-SNE perplexity control?",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
-      "topicId": "3.4-point-3"
+      "topicId": "3.4-point-3",
+      "previousKey": "3.4:1021wuz"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-27",
-      "key": "3.4:1bkrhxd",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">What do UMAP n_neighbors, min_dist, and metric control?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:jdyntv",
+      "text": "What do UMAP n_neighbors, min_dist, and metric control?",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
-      "topicId": "3.4-point-3"
+      "topicId": "3.4-point-3",
+      "previousKey": "3.4:1bkrhxd"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-28",
-      "key": "3.4:1dbhuth",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Should I use PCA, t-SNE, or UMAP for new incoming embeddings?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:1irougr",
+      "text": "Should I use PCA, t-SNE, or UMAP for new incoming embeddings?",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
-      "topicId": "3.4-point-3"
+      "topicId": "3.4-point-3",
+      "previousKey": "3.4:1dbhuth"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-29",
-      "key": "3.4:1hl0ly4",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Can I treat separated islands in a 2D plot as proven clusters?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:1ffxocu",
+      "text": "Can I treat separated islands in a 2D plot as proven clusters?",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
-      "topicId": "3.4-point-3"
+      "topicId": "3.4-point-3",
+      "previousKey": "3.4:1hl0ly4"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-30",
-      "key": "3.4:koppsl",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I plot the same high-dimensional vectors with t-SNE and UMAP?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.4:r5vw1v",
+      "text": "How do I plot the same high-dimensional vectors with t-SNE and UMAP?",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
-      "topicId": "3.4-point-3"
+      "topicId": "3.4-point-3",
+      "previousKey": "3.4:koppsl"
     },
     {
       "chapterId": "3.5",
@@ -12134,10 +13410,11 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-04",
-      "key": "3.5:1szsybn",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How many model fits does a grid search require?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:1szl2el",
+      "text": "How many model fits does a grid search require?",
       "sourceTopic": "Grid search and random search",
-      "topicId": "3.5-point-0"
+      "topicId": "3.5-point-0",
+      "previousKey": "3.5:1szsybn"
     },
     {
       "chapterId": "3.5",
@@ -12152,19 +13429,21 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-06",
-      "key": "3.5:htss7q",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Which data should tuning use, and how do I avoid leakage?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:1gatjy4",
+      "text": "Which data should tuning use, and how do I avoid leakage?",
       "sourceTopic": "Grid search and random search",
-      "topicId": "3.5-point-0"
+      "topicId": "3.5-point-0",
+      "previousKey": "3.5:htss7q"
     },
     {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-07",
-      "key": "3.5:1chi78q",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I run grid search and random search in scikit-learn?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:v8ictw",
+      "text": "How do I run grid search and random search in scikit-learn?",
       "sourceTopic": "Grid search and random search",
-      "topicId": "3.5-point-0"
+      "topicId": "3.5-point-0",
+      "previousKey": "3.5:1chi78q"
     },
     {
       "chapterId": "3.5",
@@ -12260,37 +13539,41 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-18",
-      "key": "3.5:1w56a4g",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How many updates occur for 1,000 examples, batch size 128, and 10 epochs?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:cyasua",
+      "text": "How many updates occur for 1,000 examples, batch size 128, and 10 epochs?",
       "sourceTopic": "Learning rate, batch size, epochs, and layers",
-      "topicId": "3.5-point-2"
+      "topicId": "3.5-point-2",
+      "previousKey": "3.5:1w56a4g"
     },
     {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-19",
-      "key": "3.5:1w3vvn8",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Why search learning rates on a logarithmic scale?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:rydalm",
+      "text": "Why search learning rates on a logarithmic scale?",
       "sourceTopic": "Learning rate, batch size, epochs, and layers",
-      "topicId": "3.5-point-2"
+      "topicId": "3.5-point-2",
+      "previousKey": "3.5:1w3vvn8"
     },
     {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-20",
-      "key": "3.5:nvifbs",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Why should batch size and learning rate be tuned together?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:7xvbm",
+      "text": "Why should batch size and learning rate be tuned together?",
       "sourceTopic": "Learning rate, batch size, epochs, and layers",
-      "topicId": "3.5-point-2"
+      "topicId": "3.5-point-2",
+      "previousKey": "3.5:nvifbs"
     },
     {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-21",
-      "key": "3.5:1gbtfuf",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How should maximum epochs interact with hyperparameter tuning?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:17ty0gl",
+      "text": "How should maximum epochs interact with hyperparameter tuning?",
       "sourceTopic": "Learning rate, batch size, epochs, and layers",
-      "topicId": "3.5-point-2"
+      "topicId": "3.5-point-2",
+      "previousKey": "3.5:1gbtfuf"
     },
     {
       "chapterId": "3.5",
@@ -12305,55 +13588,61 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-23",
-      "key": "3.5:16cy1qc",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Why monitor validation loss rather than only training loss?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:jsdbye",
+      "text": "Why monitor validation loss rather than only training loss?",
       "sourceTopic": "Early stopping",
-      "topicId": "3.5-point-3"
+      "topicId": "3.5-point-3",
+      "previousKey": "3.5:16cy1qc"
     },
     {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-24",
-      "key": "3.5:lmz9h6",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">What do patience, min_delta, and mode mean?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:yapays",
+      "text": "What do patience, min_delta, and mode mean?",
       "sourceTopic": "Early stopping",
-      "topicId": "3.5-point-3"
+      "topicId": "3.5-point-3",
+      "previousKey": "3.5:lmz9h6"
     },
     {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-25",
-      "key": "3.5:1ww8b1v",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">When would patience = 2 stop this validation-loss sequence?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:metiqt",
+      "text": "When would patience = 2 stop this validation-loss sequence?",
       "sourceTopic": "Early stopping",
-      "topicId": "3.5-point-3"
+      "topicId": "3.5-point-3",
+      "previousKey": "3.5:1ww8b1v"
     },
     {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-26",
-      "key": "3.5:1shvgto",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Why restore the best weights instead of keeping the final weights?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:1irm9di",
+      "text": "Why restore the best weights instead of keeping the final weights?",
       "sourceTopic": "Early stopping",
-      "topicId": "3.5-point-3"
+      "topicId": "3.5-point-3",
+      "previousKey": "3.5:1shvgto"
     },
     {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-27",
-      "key": "3.5:1o6e58s",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How is early stopping different from reducing the learning rate?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:n8c3xa",
+      "text": "How is early stopping different from reducing the learning rate?",
       "sourceTopic": "Early stopping",
-      "topicId": "3.5-point-3"
+      "topicId": "3.5-point-3",
+      "previousKey": "3.5:1o6e58s"
     },
     {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-28",
-      "key": "3.5:s1hid8",
-      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I apply early stopping to a small Keras network?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "key": "3.5:1rgr3cy",
+      "text": "How do I apply early stopping to a small Keras network?",
       "sourceTopic": "Early stopping",
-      "topicId": "3.5-point-3"
+      "topicId": "3.5-point-3",
+      "previousKey": "3.5:s1hid8"
     },
     {
       "chapterId": "4.1",
@@ -12404,13 +13693,11 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-06",
-      "key": "4.1:ztntfp",
-      "text": {
-        "text": "Why can a single perceptron not solve the XOR problem, and how does an MLP solve it?",
-        "reviewLater": true
-      },
+      "key": "4.1:1t4z5ro",
+      "text": "Why can a single perceptron not solve the XOR problem, and how does an MLP solve it?",
       "sourceTopic": "Neuron, Perceptron, MLP",
-      "topicId": "4.1-point-0"
+      "topicId": "4.1-point-0",
+      "previousKey": "4.1:7v9uwa"
     },
     {
       "chapterId": "4.1",
@@ -12470,37 +13757,31 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-13",
-      "key": "4.1:ztntfp",
-      "text": {
-        "text": "What is GELU, and how does its behaviour differ from ReLU?",
-        "reviewLater": true
-      },
+      "key": "4.1:o3aqug",
+      "text": "What is GELU, and how does its behaviour differ from ReLU?",
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
-      "topicId": "4.1-point-1"
+      "topicId": "4.1-point-1",
+      "previousKey": "4.1:16hulym"
     },
     {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-14",
-      "key": "4.1:ztntfp-14",
-      "text": {
-        "text": "What is SwiGLU, and how does its gated mechanism work?",
-        "reviewLater": true
-      },
+      "key": "4.1:on0b64",
+      "text": "What is SwiGLU, and how does its gated mechanism work?",
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
-      "topicId": "4.1-point-1"
+      "topicId": "4.1-point-1",
+      "previousKey": "4.1:2962s2"
     },
     {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-15",
-      "key": "4.1:ztntfp-15",
-      "text": {
-        "text": "How do Sigmoid, Tanh, ReLU, GELU, and SwiGLU compare?",
-        "reviewLater": true
-      },
+      "key": "4.1:1jqmpru",
+      "text": "How do Sigmoid, Tanh, ReLU, GELU, and SwiGLU compare?",
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
-      "topicId": "4.1-point-1"
+      "topicId": "4.1-point-1",
+      "previousKey": "4.1:hfz0ys"
     },
     {
       "chapterId": "4.1",
@@ -12524,13 +13805,11 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-18",
-      "key": "4.1:ztntfp",
-      "text": {
-        "text": "Why are intermediate activations saved during the forward pass in training, and how does inference mode differ?",
-        "reviewLater": true
-      },
+      "key": "4.1:103w63a",
+      "text": "Why are intermediate activations saved during the forward pass in training, and how does inference mode differ?",
       "sourceTopic": "Forward pass - how information flows",
-      "topicId": "4.1-point-2"
+      "topicId": "4.1-point-2",
+      "previousKey": "4.1:1o9apow"
     },
     {
       "chapterId": "4.1",
@@ -12554,13 +13833,11 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-21",
-      "key": "4.1:ztntfp",
-      "text": {
-        "text": "Why do we call zero_grad() before backward() in a training loop?",
-        "reviewLater": true
-      },
+      "key": "4.1:zvwa0i",
+      "text": "Why do we call zero_grad() before backward() in a training loop?",
       "sourceTopic": "Backpropagation - how gradients flow backward",
-      "topicId": "4.1-point-3"
+      "topicId": "4.1-point-3",
+      "previousKey": "4.1:xlm5e4"
     },
     {
       "chapterId": "4.1",
@@ -12611,25 +13888,21 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-27",
-      "key": "4.1:ztntfp",
-      "text": {
-        "text": "Why do vanishing and exploding gradients happen in deep networks?",
-        "reviewLater": true
-      },
+      "key": "4.1:i9kr3a",
+      "text": "Why do vanishing and exploding gradients happen in deep networks?",
       "sourceTopic": "Vanishing / exploding gradient problem",
-      "topicId": "4.1-point-5"
+      "topicId": "4.1-point-5",
+      "previousKey": "4.1:dbkf4w"
     },
     {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-28",
-      "key": "4.1:ztntfp-28",
-      "text": {
-        "text": "How do you fix vanishing and exploding gradients in practice?",
-        "reviewLater": true
-      },
+      "key": "4.1:u1jh3c",
+      "text": "How do you fix vanishing and exploding gradients in practice?",
       "sourceTopic": "Vanishing / exploding gradient problem",
-      "topicId": "4.1-point-5"
+      "topicId": "4.1-point-5",
+      "previousKey": "4.1:r1f0ni"
     },
     {
       "chapterId": "4.2",
@@ -14966,7 +16239,7 @@ window.RECALL_ROADMAP = {
       "chapterId": "6.1",
       "phase": 6,
       "id": "question-27",
-      "key": "6.1:1r8xcbf",
+      "key": "6.1:1r8xcbf-2",
       "text": "Quick Note: SFT vs RLHF vs Constitutional AI vs DPO",
       "sourceTopic": "SFT vs RLHF vs Constitutional AI vs DPO (Quick Note)",
       "topicId": "6.1-supplement-15"
@@ -16337,7 +17610,7 @@ window.RECALL_ROADMAP = {
       "key": "8.1:7ujbgn",
       "text": "What is RAG, why do we need it, and how does it overcome knowledge cutoffs, hallucinations, and limitations in accessing private data?",
       "sourceTopic": "8.1 — RAG Fundamentals",
-      "topicId": "8.1-point-0"
+      "topicId": "8.1-supplement-0"
     },
     {
       "chapterId": "8.1",
@@ -16346,7 +17619,7 @@ window.RECALL_ROADMAP = {
       "key": "8.1:1aj9zoo",
       "text": "How does RAG differ from fine-tuning, and when should you choose one over the other?",
       "sourceTopic": "8.1 — RAG Fundamentals",
-      "topicId": "8.1-point-0"
+      "topicId": "8.1-supplement-0"
     },
     {
       "chapterId": "8.2",
@@ -16355,7 +17628,7 @@ window.RECALL_ROADMAP = {
       "key": "8.2:1jdd2r2",
       "text": "What are embeddings, and how do they represent semantic meaning in numerical vectors?",
       "sourceTopic": "8.2 — Embeddings",
-      "topicId": "8.2-point-0"
+      "topicId": "8.2-supplement-0"
     },
     {
       "chapterId": "8.2",
@@ -16364,7 +17637,7 @@ window.RECALL_ROADMAP = {
       "key": "8.2:gr0pdu",
       "text": "How do embedding models such as OpenAI, MiniLM, BGE, and Cohere differ, and how do you select the right embedding model?",
       "sourceTopic": "8.2 — Embeddings",
-      "topicId": "8.2-point-0"
+      "topicId": "8.2-supplement-0"
     },
     {
       "chapterId": "8.2",
@@ -16373,7 +17646,7 @@ window.RECALL_ROADMAP = {
       "key": "8.2:1rn9d19",
       "text": "What are embedding dimensions, and how do they affect retrieval quality, storage, and computational cost?",
       "sourceTopic": "8.2 — Embeddings",
-      "topicId": "8.2-point-0"
+      "topicId": "8.2-supplement-0"
     },
     {
       "chapterId": "8.2",
@@ -16382,7 +17655,7 @@ window.RECALL_ROADMAP = {
       "key": "8.2:1yuu37v",
       "text": "How do cosine similarity, dot product, and Euclidean distance work, and when should you use each?",
       "sourceTopic": "8.2 — Embeddings",
-      "topicId": "8.2-point-0"
+      "topicId": "8.2-supplement-0"
     },
     {
       "chapterId": "8.2",
@@ -16391,7 +17664,7 @@ window.RECALL_ROADMAP = {
       "key": "8.2:6urbjx",
       "text": "What is batch embedding, and how does it improve indexing efficiency?",
       "sourceTopic": "8.2 — Embeddings",
-      "topicId": "8.2-point-0"
+      "topicId": "8.2-supplement-0"
     },
     {
       "chapterId": "8.3",
@@ -16400,7 +17673,7 @@ window.RECALL_ROADMAP = {
       "key": "8.3:14sb8tn",
       "text": "What is chunking in RAG, and why is it necessary?",
       "sourceTopic": "8.3 — Chunking Strategies",
-      "topicId": "8.3-point-0"
+      "topicId": "8.3-supplement-0"
     },
     {
       "chapterId": "8.3",
@@ -16409,7 +17682,7 @@ window.RECALL_ROADMAP = {
       "key": "8.3:84z7g8",
       "text": "How do fixed-size, sentence-based, recursive, semantic, and document-based chunking strategies work, and when should you use each?",
       "sourceTopic": "8.3 — Chunking Strategies",
-      "topicId": "8.3-point-0"
+      "topicId": "8.3-supplement-0"
     },
     {
       "chapterId": "8.3",
@@ -16418,7 +17691,7 @@ window.RECALL_ROADMAP = {
       "key": "8.3:10sr7an",
       "text": "How do chunk size and overlap affect retrieval accuracy, context preservation, and token consumption?",
       "sourceTopic": "8.3 — Chunking Strategies",
-      "topicId": "8.3-point-0"
+      "topicId": "8.3-supplement-0"
     },
     {
       "chapterId": "8.3",
@@ -16427,7 +17700,7 @@ window.RECALL_ROADMAP = {
       "key": "8.3:9ozpk0",
       "text": "What is chunk metadata, and how does it improve retrieval, filtering, and source attribution?",
       "sourceTopic": "8.3 — Chunking Strategies",
-      "topicId": "8.3-point-0"
+      "topicId": "8.3-supplement-0"
     },
     {
       "chapterId": "8.4",
@@ -16571,7 +17844,7 @@ window.RECALL_ROADMAP = {
       "key": "8.5:yvqlue",
       "text": "How do you evaluate a RAG system using faithfulness, answer relevance, context precision, and context recall?",
       "sourceTopic": "8.6 — RAG Evaluation",
-      "topicId": "8.5-point-0"
+      "topicId": "8.5-topic-2"
     },
     {
       "chapterId": "8.5",
@@ -16580,7 +17853,7 @@ window.RECALL_ROADMAP = {
       "key": "8.5:je4g3h",
       "text": "How do RAGAS, LangSmith, and TruLens help evaluate and debug RAG pipelines?",
       "sourceTopic": "8.6 — RAG Evaluation",
-      "topicId": "8.5-point-0"
+      "topicId": "8.5-topic-2"
     },
     {
       "chapterId": "8.6",
@@ -16589,7 +17862,7 @@ window.RECALL_ROADMAP = {
       "key": "8.6:q44hr",
       "text": "How do incremental indexing and document versioning handle document additions, updates, and deletions?",
       "sourceTopic": "8.7 — Production RAG",
-      "topicId": "8.6-point-0"
+      "topicId": "8.6-supplement-0"
     },
     {
       "chapterId": "8.6",
@@ -16598,7 +17871,7 @@ window.RECALL_ROADMAP = {
       "key": "8.6:1syez13",
       "text": "How do you implement multi-tenant data isolation and access control in a production RAG system?",
       "sourceTopic": "8.7 — Production RAG",
-      "topicId": "8.6-point-0"
+      "topicId": "8.6-supplement-0"
     },
     {
       "chapterId": "8.6",
@@ -16607,7 +17880,7 @@ window.RECALL_ROADMAP = {
       "key": "8.6:4egy9m",
       "text": "How do embedding caching and query-result caching reduce latency and operational costs?",
       "sourceTopic": "8.7 — Production RAG",
-      "topicId": "8.6-point-0"
+      "topicId": "8.6-supplement-0"
     },
     {
       "chapterId": "8.6",
@@ -16616,7 +17889,7 @@ window.RECALL_ROADMAP = {
       "key": "8.6:1qgjq0z",
       "text": "How do you monitor retrieval quality, latency, cache hit rates, and system performance in production?",
       "sourceTopic": "8.7 — Production RAG",
-      "topicId": "8.6-point-0"
+      "topicId": "8.6-supplement-0"
     },
     {
       "chapterId": "8.6",
@@ -16625,7 +17898,7 @@ window.RECALL_ROADMAP = {
       "key": "8.6:1jvqfae",
       "text": "How do you handle insufficient context, irrelevant retrieval, and hallucinations using confidence thresholds and fallback mechanisms?",
       "sourceTopic": "8.7 — Production RAG",
-      "topicId": "8.6-point-0"
+      "topicId": "8.6-supplement-0"
     },
     {
       "chapterId": "9.1",
@@ -16634,7 +17907,7 @@ window.RECALL_ROADMAP = {
       "key": "9.1:18iy7yt",
       "text": "What is an AI agent, and how do LLMs, tools, memory, and planning work together?",
       "sourceTopic": "9.1 — AI Agent Fundamentals",
-      "topicId": "9.1-point-0"
+      "topicId": "9.1-supplement-0"
     },
     {
       "chapterId": "9.1",
@@ -16643,7 +17916,7 @@ window.RECALL_ROADMAP = {
       "key": "9.1:kpxa24",
       "text": "What is the difference between a chain and an agent, and when should you use each?",
       "sourceTopic": "9.1 — AI Agent Fundamentals",
-      "topicId": "9.1-point-0"
+      "topicId": "9.1-supplement-0"
     },
     {
       "chapterId": "9.1",
@@ -16652,7 +17925,7 @@ window.RECALL_ROADMAP = {
       "key": "9.1:hlybzb",
       "text": "What are the different types of AI agents, and what are their advantages and limitations?",
       "sourceTopic": "9.1 — AI Agent Fundamentals",
-      "topicId": "9.1-point-0"
+      "topicId": "9.1-supplement-0"
     },
     {
       "chapterId": "9.1",
@@ -16661,7 +17934,7 @@ window.RECALL_ROADMAP = {
       "key": "9.1:1hwf4nu",
       "text": "What are the key principles of Agentic AI: autonomy, goal-directedness, persistence, and adaptability?",
       "sourceTopic": "9.1 — AI Agent Fundamentals",
-      "topicId": "9.1-point-0"
+      "topicId": "9.1-supplement-0"
     },
     {
       "chapterId": "9.2",
@@ -16670,7 +17943,7 @@ window.RECALL_ROADMAP = {
       "key": "9.2:lgkyt",
       "text": "What are agent tools, and how do AI agents select and execute the appropriate tool dynamically?",
       "sourceTopic": "9.2 — Agent Tools & Memory",
-      "topicId": "9.2-point-0"
+      "topicId": "9.2-supplement-0"
     },
     {
       "chapterId": "9.2",
@@ -16679,7 +17952,7 @@ window.RECALL_ROADMAP = {
       "key": "9.2:1x3eq21",
       "text": "How do agents integrate web search, code execution, databases, file systems, external APIs, and MCP tools?",
       "sourceTopic": "9.2 — Agent Tools & Memory",
-      "topicId": "9.2-point-0"
+      "topicId": "9.2-supplement-0"
     },
     {
       "chapterId": "9.2",
@@ -16688,7 +17961,7 @@ window.RECALL_ROADMAP = {
       "key": "9.2:1hd810o",
       "text": "How do in-context, external, entity, summary, and episodic memory work, and when should you use each?",
       "sourceTopic": "9.2 — Agent Tools & Memory",
-      "topicId": "9.2-point-0"
+      "topicId": "9.2-supplement-0"
     },
     {
       "chapterId": "9.2",
@@ -16697,7 +17970,7 @@ window.RECALL_ROADMAP = {
       "key": "9.2:12g0bki",
       "text": "How do you implement persistent memory for agents across multiple sessions?",
       "sourceTopic": "9.2 — Agent Tools & Memory",
-      "topicId": "9.2-point-0"
+      "topicId": "9.2-supplement-0"
     },
     {
       "chapterId": "9.2",
@@ -16706,7 +17979,7 @@ window.RECALL_ROADMAP = {
       "key": "9.2:1u0aqwg",
       "text": "What is the ReAct framework, and how does its reasoning, action, and observation loop work?",
       "sourceTopic": "9.3 — Agent Planning & Reasoning",
-      "topicId": "9.2-point-4"
+      "topicId": "9.2-supplement-1"
     },
     {
       "chapterId": "9.2",
@@ -16715,7 +17988,7 @@ window.RECALL_ROADMAP = {
       "key": "9.2:1jjpew5",
       "text": "What is the Plan-and-Execute architecture, and how does it differ from ReAct?",
       "sourceTopic": "9.3 — Agent Planning & Reasoning",
-      "topicId": "9.2-point-4"
+      "topicId": "9.2-supplement-1"
     },
     {
       "chapterId": "9.2",
@@ -16724,7 +17997,7 @@ window.RECALL_ROADMAP = {
       "key": "9.2:9sp2f1",
       "text": "What is Tree of Thoughts, and how does it explore multiple reasoning paths?",
       "sourceTopic": "9.3 — Agent Planning & Reasoning",
-      "topicId": "9.2-point-4"
+      "topicId": "9.2-supplement-1"
     },
     {
       "chapterId": "9.2",
@@ -16733,7 +18006,7 @@ window.RECALL_ROADMAP = {
       "key": "9.2:1cng2hq",
       "text": "What is MRKL architecture, and how does it combine LLM reasoning with external knowledge and specialized tools?",
       "sourceTopic": "9.3 — Agent Planning & Reasoning",
-      "topicId": "9.2-point-4"
+      "topicId": "9.2-supplement-1"
     },
     {
       "chapterId": "9.3",
@@ -16742,7 +18015,7 @@ window.RECALL_ROADMAP = {
       "key": "9.3:rb0rmd",
       "text": "What is function calling, and how does the complete tool execution lifecycle work between an LLM and an application?",
       "sourceTopic": "9.4 — Function Calling & Tool Execution",
-      "topicId": "9.3-point-0"
+      "topicId": "9.3-supplement-0"
     },
     {
       "chapterId": "9.3",
@@ -16751,7 +18024,7 @@ window.RECALL_ROADMAP = {
       "key": "9.3:e9ksoj",
       "text": "How do OpenAI and Anthropic implement tool calling, and how do their tool definitions and response formats differ?",
       "sourceTopic": "9.4 — Function Calling & Tool Execution",
-      "topicId": "9.3-point-0"
+      "topicId": "9.3-supplement-0"
     },
     {
       "chapterId": "9.3",
@@ -16760,7 +18033,7 @@ window.RECALL_ROADMAP = {
       "key": "9.3:48t8b9",
       "text": "What is parallel tool calling, and when should tools execute sequentially versus in parallel?",
       "sourceTopic": "9.4 — Function Calling & Tool Execution",
-      "topicId": "9.3-point-0"
+      "topicId": "9.3-supplement-0"
     },
     {
       "chapterId": "9.3",
@@ -16769,7 +18042,7 @@ window.RECALL_ROADMAP = {
       "key": "9.3:14fo733",
       "text": "How do you build robust tool systems using schema validation, error handling, timeouts, and retries?",
       "sourceTopic": "9.4 — Function Calling & Tool Execution",
-      "topicId": "9.3-point-0"
+      "topicId": "9.3-supplement-0"
     },
     {
       "chapterId": "9.3",
@@ -16778,7 +18051,7 @@ window.RECALL_ROADMAP = {
       "key": "9.3:qrdm9i",
       "text": "How do tool authorization, permission boundaries, and sandboxed execution prevent unauthorized or unsafe actions?",
       "sourceTopic": "9.4 — Function Calling & Tool Execution",
-      "topicId": "9.3-point-0"
+      "topicId": "9.3-supplement-0"
     },
     {
       "chapterId": "9.4",
@@ -16787,7 +18060,7 @@ window.RECALL_ROADMAP = {
       "key": "9.4:16z2af0",
       "text": "What is a multi-agent system, and when should you choose it over a single-agent architecture?",
       "sourceTopic": "9.5 — Multi-Agent Systems",
-      "topicId": "9.4-point-0"
+      "topicId": "9.4-supplement-0"
     },
     {
       "chapterId": "9.4",
@@ -16796,7 +18069,7 @@ window.RECALL_ROADMAP = {
       "key": "9.4:1fmnpl3",
       "text": "How do supervisor-worker, peer-to-peer, sequential pipeline, and generator-critic architectures work, and when should you use each?",
       "sourceTopic": "9.5 — Multi-Agent Systems",
-      "topicId": "9.4-point-0"
+      "topicId": "9.4-supplement-0"
     },
     {
       "chapterId": "9.4",
@@ -16805,7 +18078,7 @@ window.RECALL_ROADMAP = {
       "key": "9.4:jegv0h",
       "text": "How does LangGraph implement multi-agent workflows using shared state, conditional edges, and parallel execution?",
       "sourceTopic": "9.5 — Multi-Agent Systems",
-      "topicId": "9.4-point-0"
+      "topicId": "9.4-supplement-0"
     },
     {
       "chapterId": "9.4",
@@ -16814,7 +18087,7 @@ window.RECALL_ROADMAP = {
       "key": "9.4:154vxuq",
       "text": "How do agents communicate, delegate tasks, and coordinate their results in multi-agent systems?",
       "sourceTopic": "9.5 — Multi-Agent Systems",
-      "topicId": "9.4-point-0"
+      "topicId": "9.4-supplement-0"
     },
     {
       "chapterId": "9.4",
@@ -16823,7 +18096,7 @@ window.RECALL_ROADMAP = {
       "key": "9.4:1mz8uao",
       "text": "How does human-in-the-loop work in agentic workflows using checkpoints, approvals, and escalations?",
       "sourceTopic": "9.5 — Multi-Agent Systems",
-      "topicId": "9.4-point-0"
+      "topicId": "9.4-supplement-0"
     },
     {
       "chapterId": "9.4",
@@ -16832,7 +18105,7 @@ window.RECALL_ROADMAP = {
       "key": "9.4:3bl27f",
       "text": "How do you design multi-agent systems for real-world applications such as code review, research, software development, and customer support?",
       "sourceTopic": "9.5 — Multi-Agent Systems",
-      "topicId": "9.4-point-0"
+      "topicId": "9.4-supplement-0"
     },
     {
       "chapterId": "9.5",
@@ -16841,7 +18114,7 @@ window.RECALL_ROADMAP = {
       "key": "9.5:1lqjze1",
       "text": "How do agents decompose complex tasks into subtasks, track progress, and determine task completion?",
       "sourceTopic": "9.6 — Production Agentic Systems",
-      "topicId": "9.5-point-0"
+      "topicId": "9.5-topic-1"
     },
     {
       "chapterId": "9.5",
@@ -16850,7 +18123,7 @@ window.RECALL_ROADMAP = {
       "key": "9.5:1lciu1k",
       "text": "How do you implement persistence, checkpointing, and error recovery in long-running agentic workflows?",
       "sourceTopic": "9.6 — Production Agentic Systems",
-      "topicId": "9.5-point-0"
+      "topicId": "9.5-topic-1"
     },
     {
       "chapterId": "9.5",
@@ -16859,7 +18132,7 @@ window.RECALL_ROADMAP = {
       "key": "9.5:ifhxqy",
       "text": "How do you prevent infinite loops, unnecessary tool calls, and excessive token consumption using execution limits and cost controls?",
       "sourceTopic": "9.6 — Production Agentic Systems",
-      "topicId": "9.5-point-0"
+      "topicId": "9.5-topic-1"
     },
     {
       "chapterId": "9.5",
@@ -16868,7 +18141,7 @@ window.RECALL_ROADMAP = {
       "key": "9.5:1dgxyzw",
       "text": "How do you implement observability and audit trails for agent decisions, tool calls, latency, and costs?",
       "sourceTopic": "9.6 — Production Agentic Systems",
-      "topicId": "9.5-point-0"
+      "topicId": "9.5-topic-1"
     },
     {
       "chapterId": "9.5",
@@ -16877,7 +18150,7 @@ window.RECALL_ROADMAP = {
       "key": "9.5:1yekanz",
       "text": "How do you prevent agent hallucinations, prompt injection, and unsafe tool execution using guardrails and input/output validation?",
       "sourceTopic": "9.6 — Production Agentic Systems",
-      "topicId": "9.5-point-0"
+      "topicId": "9.5-topic-1"
     },
     {
       "chapterId": "9.5",
@@ -16886,7 +18159,7 @@ window.RECALL_ROADMAP = {
       "key": "9.5:1y96cjm",
       "text": "How do you evaluate the reliability and performance of an agentic system using task success rate, tool selection accuracy, latency, and cost?",
       "sourceTopic": "9.6 — Production Agentic Systems",
-      "topicId": "9.5-point-0"
+      "topicId": "9.5-topic-1"
     },
     {
       "chapterId": "10.1",
@@ -17147,7 +18420,7 @@ window.RECALL_ROADMAP = {
       "key": "11.1:uv1mfr",
       "text": "What is a Variational Autoencoder (VAE), and how do its encoder, latent space, and decoder work together?",
       "sourceTopic": "11.1 — Variational Autoencoders (VAEs)",
-      "topicId": "11.1-point-0"
+      "topicId": "11.1-supplement-0"
     },
     {
       "chapterId": "11.1",
@@ -17156,7 +18429,7 @@ window.RECALL_ROADMAP = {
       "key": "11.1:iwwr3j",
       "text": "How does a VAE differ from a traditional autoencoder?",
       "sourceTopic": "11.1 — Variational Autoencoders (VAEs)",
-      "topicId": "11.1-point-0"
+      "topicId": "11.1-supplement-0"
     },
     {
       "chapterId": "11.1",
@@ -17165,7 +18438,7 @@ window.RECALL_ROADMAP = {
       "key": "11.1:1h9cdsr",
       "text": "How do reconstruction loss, KL divergence, and the reparameterization trick enable VAE training?",
       "sourceTopic": "11.1 — Variational Autoencoders (VAEs)",
-      "topicId": "11.1-point-0"
+      "topicId": "11.1-supplement-0"
     },
     {
       "chapterId": "11.1",
@@ -17174,7 +18447,7 @@ window.RECALL_ROADMAP = {
       "key": "11.1:rb8hhr",
       "text": "How are VAEs used for image generation and anomaly detection, and what are their limitations?",
       "sourceTopic": "11.1 — Variational Autoencoders (VAEs)",
-      "topicId": "11.1-point-0"
+      "topicId": "11.1-supplement-0"
     },
     {
       "chapterId": "11.2",
@@ -17183,7 +18456,7 @@ window.RECALL_ROADMAP = {
       "key": "11.2:e9cj57",
       "text": "What is a GAN, and how do the generator and discriminator learn through adversarial training and the minimax objective?",
       "sourceTopic": "11.2 — Generative Adversarial Networks (GANs)",
-      "topicId": "11.2-point-0"
+      "topicId": "11.2-supplement-0"
     },
     {
       "chapterId": "11.2",
@@ -17192,7 +18465,7 @@ window.RECALL_ROADMAP = {
       "key": "11.2:182m81w",
       "text": "What is mode collapse, why does GAN training become unstable, and how can these problems be addressed?",
       "sourceTopic": "11.2 — Generative Adversarial Networks (GANs)",
-      "topicId": "11.2-point-0"
+      "topicId": "11.2-supplement-0"
     },
     {
       "chapterId": "11.2",
@@ -17201,7 +18474,7 @@ window.RECALL_ROADMAP = {
       "key": "11.2:kk9b9f",
       "text": "How do Conditional GANs, DCGAN, and StyleGAN differ in architecture and applications?",
       "sourceTopic": "11.2 — Generative Adversarial Networks (GANs)",
-      "topicId": "11.2-point-0"
+      "topicId": "11.2-supplement-0"
     },
     {
       "chapterId": "11.3",
@@ -17210,7 +18483,7 @@ window.RECALL_ROADMAP = {
       "key": "11.3:xi3m0n",
       "text": "What is a diffusion model, and how do forward noise addition and reverse denoising enable image generation?",
       "sourceTopic": "11.3 — Diffusion Models",
-      "topicId": "11.3-point-0"
+      "topicId": "11.3-supplement-0"
     },
     {
       "chapterId": "11.3",
@@ -17219,7 +18492,7 @@ window.RECALL_ROADMAP = {
       "key": "11.3:128vgr3",
       "text": "What are DDPM and score matching, and how do they help diffusion models learn the denoising process?",
       "sourceTopic": "11.3 — Diffusion Models",
-      "topicId": "11.3-point-0"
+      "topicId": "11.3-supplement-0"
     },
     {
       "chapterId": "11.3",
@@ -17228,7 +18501,7 @@ window.RECALL_ROADMAP = {
       "key": "11.3:x9stsn",
       "text": "How does DDIM differ from DDPM, and how does it accelerate image generation?",
       "sourceTopic": "11.3 — Diffusion Models",
-      "topicId": "11.3-point-0"
+      "topicId": "11.3-supplement-0"
     },
     {
       "chapterId": "11.3",
@@ -17237,7 +18510,7 @@ window.RECALL_ROADMAP = {
       "key": "11.3:1ixd7r0",
       "text": "What is classifier-free guidance, and how does guidance scale affect generated images?",
       "sourceTopic": "11.3 — Diffusion Models",
-      "topicId": "11.3-point-0"
+      "topicId": "11.3-supplement-0"
     },
     {
       "chapterId": "11.3",
@@ -17246,7 +18519,7 @@ window.RECALL_ROADMAP = {
       "key": "11.3:r0a9yu",
       "text": "How does Stable Diffusion work using a text encoder, denoising network, latent space, scheduler, and VAE?",
       "sourceTopic": "11.3 — Diffusion Models",
-      "topicId": "11.3-point-0"
+      "topicId": "11.3-supplement-0"
     },
     {
       "chapterId": "11.3",
@@ -17255,7 +18528,7 @@ window.RECALL_ROADMAP = {
       "key": "11.3:w82lwo",
       "text": "What is ControlNet, and how does it enable controlled image generation using poses, edges, and depth maps?",
       "sourceTopic": "11.3 — Diffusion Models",
-      "topicId": "11.3-point-0"
+      "topicId": "11.3-supplement-0"
     },
     {
       "chapterId": "11.3",
@@ -17264,7 +18537,7 @@ window.RECALL_ROADMAP = {
       "key": "11.3:pcco0m",
       "text": "How do VAEs, GANs, and diffusion models compare in generation quality, diversity, training stability, and computational cost?",
       "sourceTopic": "11.3 — Diffusion Models",
-      "topicId": "11.3-point-0"
+      "topicId": "11.3-supplement-0"
     },
     {
       "chapterId": "11.4",
@@ -17273,7 +18546,7 @@ window.RECALL_ROADMAP = {
       "key": "11.4:eu6y9",
       "text": "How do text-to-image models convert natural language prompts into images?",
       "sourceTopic": "11.4 — Text-to-Image Generation",
-      "topicId": "11.4-point-0"
+      "topicId": "11.4-supplement-0"
     },
     {
       "chapterId": "11.4",
@@ -17282,7 +18555,7 @@ window.RECALL_ROADMAP = {
       "key": "11.4:w7kfpd",
       "text": "How do DALL-E, Stable Diffusion, Midjourney, Ideogram, and FLUX differ, and when should you choose each?",
       "sourceTopic": "11.4 — Text-to-Image Generation",
-      "topicId": "11.4-point-0"
+      "topicId": "11.4-supplement-0"
     },
     {
       "chapterId": "11.4",
@@ -17291,7 +18564,7 @@ window.RECALL_ROADMAP = {
       "key": "11.4:zn9gt9",
       "text": "How do you integrate hosted and self-hosted image generation models into an application?",
       "sourceTopic": "11.4 — Text-to-Image Generation",
-      "topicId": "11.4-point-0"
+      "topicId": "11.4-supplement-0"
     },
     {
       "chapterId": "11.4",
@@ -17300,7 +18573,7 @@ window.RECALL_ROADMAP = {
       "key": "11.4:1qmlqvx",
       "text": "How do prompts, negative prompts, seeds, inference steps, and guidance scale influence image generation?",
       "sourceTopic": "11.4 — Text-to-Image Generation",
-      "topicId": "11.4-point-0"
+      "topicId": "11.4-supplement-0"
     },
     {
       "chapterId": "11.4",
@@ -17309,7 +18582,7 @@ window.RECALL_ROADMAP = {
       "key": "11.4:mg0b1c",
       "text": "What are image-to-image generation, inpainting, and outpainting, and how do they work?",
       "sourceTopic": "11.4 — Text-to-Image Generation",
-      "topicId": "11.4-point-0"
+      "topicId": "11.4-supplement-0"
     },
     {
       "chapterId": "11.5",
@@ -17318,7 +18591,7 @@ window.RECALL_ROADMAP = {
       "key": "11.5:1r6hvsf",
       "text": "What is multimodal AI, and how do Vision-Language Models (VLMs) process images and text together?",
       "sourceTopic": "11.5 — Multimodal AI",
-      "topicId": "11.5-point-0"
+      "topicId": "11.5-supplement-0"
     },
     {
       "chapterId": "11.5",
@@ -17327,7 +18600,7 @@ window.RECALL_ROADMAP = {
       "key": "11.5:1hwf0sk",
       "text": "What is CLIP, and how does contrastive learning align image and text embeddings?",
       "sourceTopic": "11.5 — Multimodal AI",
-      "topicId": "11.5-point-0"
+      "topicId": "11.5-supplement-0"
     },
     {
       "chapterId": "11.5",
@@ -17336,7 +18609,7 @@ window.RECALL_ROADMAP = {
       "key": "11.5:14pkokh",
       "text": "How do vision encoders, modality projectors, and LLMs work together in multimodal architectures?",
       "sourceTopic": "11.5 — Multimodal AI",
-      "topicId": "11.5-point-0"
+      "topicId": "11.5-supplement-0"
     },
     {
       "chapterId": "11.5",
@@ -17345,7 +18618,7 @@ window.RECALL_ROADMAP = {
       "key": "11.5:s9pdir",
       "text": "How do OpenAI, Claude, Gemini, and open-source models such as LLaVA differ in multimodal capabilities?",
       "sourceTopic": "11.5 — Multimodal AI",
-      "topicId": "11.5-point-0"
+      "topicId": "11.5-supplement-0"
     },
     {
       "chapterId": "11.5",
@@ -17354,7 +18627,7 @@ window.RECALL_ROADMAP = {
       "key": "11.5:fgk49h",
       "text": "How do VLMs perform image captioning, visual question answering, OCR, and document understanding?",
       "sourceTopic": "11.5 — Multimodal AI",
-      "topicId": "11.5-point-0"
+      "topicId": "11.5-supplement-0"
     },
     {
       "chapterId": "11.6",
@@ -17363,7 +18636,7 @@ window.RECALL_ROADMAP = {
       "key": "11.6:9mdtlx",
       "text": "What is Automatic Speech Recognition (ASR), and how does OpenAI Whisper convert speech into text?",
       "sourceTopic": "11.6 — Audio AI",
-      "topicId": "11.6-point-0"
+      "topicId": "11.6-supplement-0"
     },
     {
       "chapterId": "11.6",
@@ -17372,7 +18645,7 @@ window.RECALL_ROADMAP = {
       "key": "11.6:11skczk",
       "text": "What is Text-to-Speech (TTS), and how do TTS systems convert text into natural-sounding audio?",
       "sourceTopic": "11.6 — Audio AI",
-      "topicId": "11.6-point-0"
+      "topicId": "11.6-supplement-0"
     },
     {
       "chapterId": "11.6",
@@ -17381,7 +18654,7 @@ window.RECALL_ROADMAP = {
       "key": "11.6:1b1vd0e",
       "text": "How do TTS solutions such as OpenAI TTS, ElevenLabs, and Coqui differ, and when should you choose each?",
       "sourceTopic": "11.6 — Audio AI",
-      "topicId": "11.6-point-0"
+      "topicId": "11.6-supplement-0"
     },
     {
       "chapterId": "11.6",
@@ -17390,7 +18663,7 @@ window.RECALL_ROADMAP = {
       "key": "11.6:114v4me",
       "text": "What is voice cloning, and how do speaker embeddings and reference audio enable voice reproduction?",
       "sourceTopic": "11.6 — Audio AI",
-      "topicId": "11.6-point-0"
+      "topicId": "11.6-supplement-0"
     },
     {
       "chapterId": "11.6",
@@ -17399,7 +18672,7 @@ window.RECALL_ROADMAP = {
       "key": "11.6:1cqpu81",
       "text": "How do Voice Activity Detection (VAD), streaming ASR, and streaming TTS enable low-latency voice agents?",
       "sourceTopic": "11.6 — Audio AI",
-      "topicId": "11.6-point-0"
+      "topicId": "11.6-supplement-0"
     },
     {
       "chapterId": "11.6",
@@ -17408,7 +18681,7 @@ window.RECALL_ROADMAP = {
       "key": "11.6:p3zvni",
       "text": "How do speech-to-speech models differ from traditional ASR → LLM → TTS pipelines?",
       "sourceTopic": "11.6 — Audio AI",
-      "topicId": "11.6-point-0"
+      "topicId": "11.6-supplement-0"
     },
     {
       "chapterId": "11.6",
@@ -17417,7 +18690,7 @@ window.RECALL_ROADMAP = {
       "key": "11.6:1mzas67",
       "text": "How do generative music models such as Suno and Udio generate audio from text prompts?",
       "sourceTopic": "11.6 — Audio AI",
-      "topicId": "11.6-point-0"
+      "topicId": "11.6-supplement-0"
     },
     {
       "chapterId": "11.7",
@@ -17426,7 +18699,7 @@ window.RECALL_ROADMAP = {
       "key": "11.7:np83yb",
       "text": "How do text-to-video and image-to-video generation models work?",
       "sourceTopic": "11.7 — Video AI",
-      "topicId": "11.7-point-0"
+      "topicId": "11.7-supplement-0"
     },
     {
       "chapterId": "11.7",
@@ -17435,7 +18708,7 @@ window.RECALL_ROADMAP = {
       "key": "11.7:1rg4w2w",
       "text": "How do video generation systems such as Sora, Runway, and Pika differ?",
       "sourceTopic": "11.7 — Video AI",
-      "topicId": "11.7-point-0"
+      "topicId": "11.7-supplement-0"
     },
     {
       "chapterId": "11.7",
@@ -17444,7 +18717,7 @@ window.RECALL_ROADMAP = {
       "key": "11.7:19sqr1m",
       "text": "How do multimodal models understand videos using frame sampling, temporal information, and audio?",
       "sourceTopic": "11.7 — Video AI",
-      "topicId": "11.7-point-0"
+      "topicId": "11.7-supplement-0"
     },
     {
       "chapterId": "11.7",
@@ -17453,7 +18726,1348 @@ window.RECALL_ROADMAP = {
       "key": "11.7:nd32q3",
       "text": "What are the major challenges in video generation, including temporal consistency, motion coherence, and computational cost?",
       "sourceTopic": "11.7 — Video AI",
-      "topicId": "11.7-point-0"
+      "topicId": "11.7-supplement-0"
+    },
+    {
+      "chapterId": "12.1",
+      "phase": 12,
+      "id": "question-01",
+      "key": "12.1:du0ng2",
+      "text": "What are MLOps and LLMOps, how do they differ from traditional DevOps, and why are they necessary?",
+      "sourceTopic": "12.1 — MLOps & LLMOps Fundamentals",
+      "topicId": "12.1-supplement-0"
+    },
+    {
+      "chapterId": "12.1",
+      "phase": 12,
+      "id": "question-02",
+      "key": "12.1:1ru805",
+      "text": "What does the end-to-end production AI lifecycle look like, from data collection and training to deployment, monitoring, and continuous improvement?",
+      "sourceTopic": "12.1 — MLOps & LLMOps Fundamentals",
+      "topicId": "12.1-supplement-0"
+    },
+    {
+      "chapterId": "12.1",
+      "phase": 12,
+      "id": "question-03",
+      "key": "12.1:9ecglo",
+      "text": "How does DVC version datasets, models, and ML pipelines alongside Git?",
+      "sourceTopic": "12.2 — Data Management & Versioning",
+      "topicId": "12.1-supplement-1"
+    },
+    {
+      "chapterId": "12.1",
+      "phase": 12,
+      "id": "question-04",
+      "key": "12.1:l7ba45",
+      "text": "What are data validation and data lineage, and how do tools like Great Expectations and Pandera maintain data quality?",
+      "sourceTopic": "12.2 — Data Management & Versioning",
+      "topicId": "12.1-supplement-1"
+    },
+    {
+      "chapterId": "12.1",
+      "phase": 12,
+      "id": "question-05",
+      "key": "12.1:ax9j24",
+      "text": "What is a feature store, and how do Feast and Tecton maintain consistency between training and inference?",
+      "sourceTopic": "12.2 — Data Management & Versioning",
+      "topicId": "12.1-supplement-1"
+    },
+    {
+      "chapterId": "12.1",
+      "phase": 12,
+      "id": "question-06",
+      "key": "12.1:1ajhu5d",
+      "text": "How do Airflow, Prefect, and Luigi orchestrate data and ML pipelines, and when should you choose each?",
+      "sourceTopic": "12.2 — Data Management & Versioning",
+      "topicId": "12.1-supplement-1"
+    },
+    {
+      "chapterId": "12.2",
+      "phase": 12,
+      "id": "question-01",
+      "key": "12.2:1tcg123",
+      "text": "How do you track hyperparameters, metrics, artifacts, datasets, and code versions to make ML experiments reproducible?",
+      "sourceTopic": "12.3 — Experiment Tracking",
+      "topicId": "12.2-supplement-0"
+    },
+    {
+      "chapterId": "12.2",
+      "phase": 12,
+      "id": "question-02",
+      "key": "12.2:rq1zg8",
+      "text": "How do Weights & Biases and MLflow differ in experiment tracking, model registry, and lifecycle management?",
+      "sourceTopic": "12.3 — Experiment Tracking",
+      "topicId": "12.2-supplement-0"
+    },
+    {
+      "chapterId": "12.3",
+      "phase": 12,
+      "id": "question-01",
+      "key": "12.3:11f5ilb",
+      "text": "How do you select GPU hardware and cloud infrastructure based on model size, memory requirements, workload, and cost?",
+      "sourceTopic": "12.4 — Training Infrastructure",
+      "topicId": "12.3-supplement-0"
+    },
+    {
+      "chapterId": "12.3",
+      "phase": 12,
+      "id": "question-02",
+      "key": "12.3:20xpce",
+      "text": "What is distributed training, and how do data parallelism, tensor parallelism, and pipeline parallelism work?",
+      "sourceTopic": "12.4 — Training Infrastructure",
+      "topicId": "12.3-supplement-0"
+    },
+    {
+      "chapterId": "12.3",
+      "phase": 12,
+      "id": "question-03",
+      "key": "12.3:x971qe",
+      "text": "How do PyTorch DDP, FSDP, and DeepSpeed differ in distributed model training?",
+      "sourceTopic": "12.4 — Training Infrastructure",
+      "topicId": "12.3-supplement-0"
+    },
+    {
+      "chapterId": "12.3",
+      "phase": 12,
+      "id": "question-04",
+      "key": "12.3:15yv8f4",
+      "text": "What is mixed-precision training, and how do FP32, FP16, and BF16 affect memory consumption, numerical stability, and training speed?",
+      "sourceTopic": "12.4 — Training Infrastructure",
+      "topicId": "12.3-supplement-0"
+    },
+    {
+      "chapterId": "12.3",
+      "phase": 12,
+      "id": "question-05",
+      "key": "12.3:qqhbkw",
+      "text": "How do model checkpointing, training monitoring, and failure recovery work in large-scale training jobs?",
+      "sourceTopic": "12.4 — Training Infrastructure",
+      "topicId": "12.3-supplement-0"
+    },
+    {
+      "chapterId": "12.4",
+      "phase": 12,
+      "id": "question-01",
+      "key": "12.4:yof0jh",
+      "text": "What is the difference between offline and online model evaluation, and how do they complement each other?",
+      "sourceTopic": "12.5 — Model Evaluation & Testing",
+      "topicId": "12.4-supplement-0"
+    },
+    {
+      "chapterId": "12.4",
+      "phase": 12,
+      "id": "question-02",
+      "key": "12.4:1i60wh2",
+      "text": "How does red teaming identify vulnerabilities, unreliable behavior, and safety issues in AI systems?",
+      "sourceTopic": "12.5 — Model Evaluation & Testing",
+      "topicId": "12.4-supplement-0"
+    },
+    {
+      "chapterId": "12.4",
+      "phase": 12,
+      "id": "question-03",
+      "key": "12.4:1r7qdb5",
+      "text": "How do A/B testing, shadow deployment, and canary releases help evaluate new models safely in production?",
+      "sourceTopic": "12.5 — Model Evaluation & Testing",
+      "topicId": "12.4-supplement-0"
+    },
+    {
+      "chapterId": "12.4",
+      "phase": 12,
+      "id": "question-04",
+      "key": "12.4:1gbf4it",
+      "text": "How do you collect and utilize user feedback to continuously evaluate and improve AI applications?",
+      "sourceTopic": "12.5 — Model Evaluation & Testing",
+      "topicId": "12.4-supplement-0"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-01",
+      "key": "12.5:136044i",
+      "text": "How do you deploy an ML or LLM model as a production-ready API using FastAPI?",
+      "sourceTopic": "12.6 — Model Deployment & API Serving",
+      "topicId": "12.5-supplement-0"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-02",
+      "key": "12.5:1sjrejq",
+      "text": "How do FastAPI, Flask, gRPC, BentoML, and Ray Serve differ, and when should you choose each?",
+      "sourceTopic": "12.6 — Model Deployment & API Serving",
+      "topicId": "12.5-supplement-0"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-03",
+      "key": "12.5:1w8n7wf",
+      "text": "What is the difference between synchronous, asynchronous, batch, and streaming inference?",
+      "sourceTopic": "12.6 — Model Deployment & API Serving",
+      "topicId": "12.5-supplement-0"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-04",
+      "key": "12.5:ikzivg",
+      "text": "How do request batching, continuous batching, concurrency, and GPU utilization affect inference throughput and latency?",
+      "sourceTopic": "12.6 — Model Deployment & API Serving",
+      "topicId": "12.5-supplement-0"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-05",
+      "key": "12.5:1fmxcw",
+      "text": "How do you scale model-serving infrastructure using load balancing, model replicas, and request queues?",
+      "sourceTopic": "12.6 — Model Deployment & API Serving",
+      "topicId": "12.5-supplement-0"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-06",
+      "key": "12.5:j83fuz",
+      "text": "What are cold starts and model warm-up, and how do you minimize their impact on inference latency?",
+      "sourceTopic": "12.6 — Model Deployment & API Serving",
+      "topicId": "12.5-supplement-0"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-07",
+      "key": "12.5:33ntd8",
+      "text": "What is model quantization, and how do FP16, INT8, and INT4 affect model size, memory, accuracy, and inference speed?",
+      "sourceTopic": "12.7 — Model Optimization",
+      "topicId": "12.5-supplement-1"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-08",
+      "key": "12.5:117164u",
+      "text": "What is the difference between post-training quantization (PTQ) and quantization-aware training (QAT)?",
+      "sourceTopic": "12.7 — Model Optimization",
+      "topicId": "12.5-supplement-1"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-09",
+      "key": "12.5:f517x7",
+      "text": "How do AWQ, GPTQ, GGUF, and bitsandbytes differ in model quantization and deployment?",
+      "sourceTopic": "12.7 — Model Optimization",
+      "topicId": "12.5-supplement-1"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-10",
+      "key": "12.5:u3cb15",
+      "text": "What is model pruning, and how does it reduce computational requirements?",
+      "sourceTopic": "12.7 — Model Optimization",
+      "topicId": "12.5-supplement-1"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-11",
+      "key": "12.5:ie90ye",
+      "text": "What is knowledge distillation, and how does a smaller student model learn from a larger teacher model?",
+      "sourceTopic": "12.7 — Model Optimization",
+      "topicId": "12.5-supplement-1"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-12",
+      "key": "12.5:vmu0a0",
+      "text": "What are ONNX and TensorRT, and how do they optimize model inference?",
+      "sourceTopic": "12.7 — Model Optimization",
+      "topicId": "12.5-supplement-1"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-13",
+      "key": "12.5:pp29m5",
+      "text": "What is an LLM inference engine, and how does it differ from a model-serving API?",
+      "sourceTopic": "12.8 — LLM Inference Engines",
+      "topicId": "12.5-supplement-2"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-14",
+      "key": "12.5:1hhwrxw",
+      "text": "How does vLLM improve inference throughput using PagedAttention, continuous batching, and KV cache management?",
+      "sourceTopic": "12.8 — LLM Inference Engines",
+      "topicId": "12.5-supplement-2"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-15",
+      "key": "12.5:614b7f",
+      "text": "How do Ollama, vLLM, Hugging Face TGI, and NVIDIA NIM differ, and when should you choose each?",
+      "sourceTopic": "12.8 — LLM Inference Engines",
+      "topicId": "12.5-supplement-2"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-16",
+      "key": "12.5:t0gwng",
+      "text": "What is LiteLLM, and how does it provide a unified interface and gateway for multiple model providers?",
+      "sourceTopic": "12.8 — LLM Inference Engines",
+      "topicId": "12.5-supplement-2"
+    },
+    {
+      "chapterId": "12.5",
+      "phase": 12,
+      "id": "question-17",
+      "key": "12.5:1hqnd9x",
+      "text": "How do Time to First Token (TTFT), Time Per Output Token (TPOT), tokens per second, and throughput measure LLM inference performance?",
+      "sourceTopic": "12.8 — LLM Inference Engines",
+      "topicId": "12.5-supplement-2"
+    },
+    {
+      "chapterId": "12.6",
+      "phase": 12,
+      "id": "question-01",
+      "key": "12.6:1nni9cy",
+      "text": "What is Docker, and how do you containerize an AI service with its dependencies and GPU requirements?",
+      "sourceTopic": "12.9 — Containerization & Orchestration",
+      "topicId": "12.6-supplement-0"
+    },
+    {
+      "chapterId": "12.6",
+      "phase": 12,
+      "id": "question-02",
+      "key": "12.6:1977dfn",
+      "text": "How do Docker images, containers, volumes, networking, and multi-stage builds work?",
+      "sourceTopic": "12.9 — Containerization & Orchestration",
+      "topicId": "12.6-supplement-0"
+    },
+    {
+      "chapterId": "12.6",
+      "phase": 12,
+      "id": "question-03",
+      "key": "12.6:7kanuc",
+      "text": "How does Docker Compose manage multi-service AI applications involving APIs, databases, Redis, and inference servers?",
+      "sourceTopic": "12.9 — Containerization & Orchestration",
+      "topicId": "12.6-supplement-0"
+    },
+    {
+      "chapterId": "12.6",
+      "phase": 12,
+      "id": "question-04",
+      "key": "12.6:1byparj",
+      "text": "What is Kubernetes, and how do Pods, Deployments, Services, and Ingress work together?",
+      "sourceTopic": "12.9 — Containerization & Orchestration",
+      "topicId": "12.6-supplement-0"
+    },
+    {
+      "chapterId": "12.6",
+      "phase": 12,
+      "id": "question-05",
+      "key": "12.6:1ax16vb",
+      "text": "How do Kubernetes autoscaling, GPU scheduling, resource requests, and resource limits support AI workloads?",
+      "sourceTopic": "12.9 — Containerization & Orchestration",
+      "topicId": "12.6-supplement-0"
+    },
+    {
+      "chapterId": "12.6",
+      "phase": 12,
+      "id": "question-06",
+      "key": "12.6:1f9ipug",
+      "text": "What are Helm charts, and how do they simplify Kubernetes deployments?",
+      "sourceTopic": "12.9 — Containerization & Orchestration",
+      "topicId": "12.6-supplement-0"
+    },
+    {
+      "chapterId": "12.7",
+      "phase": 12,
+      "id": "question-01",
+      "key": "12.7:3b8hv1",
+      "text": "How do AWS, GCP, and Azure differ in their managed AI platforms and infrastructure offerings?",
+      "sourceTopic": "12.10 — Cloud Deployment",
+      "topicId": "12.7-supplement-0"
+    },
+    {
+      "chapterId": "12.7",
+      "phase": 12,
+      "id": "question-02",
+      "key": "12.7:13yiicc",
+      "text": "How do you design an AI deployment architecture using compute instances, object storage, container services, and monitoring?",
+      "sourceTopic": "12.10 — Cloud Deployment",
+      "topicId": "12.7-supplement-0"
+    },
+    {
+      "chapterId": "12.7",
+      "phase": 12,
+      "id": "question-03",
+      "key": "12.7:x7w14c",
+      "text": "When should you choose virtual machines, serverless functions, managed ML platforms, or Kubernetes for AI deployment?",
+      "sourceTopic": "12.10 — Cloud Deployment",
+      "topicId": "12.7-supplement-0"
+    },
+    {
+      "chapterId": "12.7",
+      "phase": 12,
+      "id": "question-04",
+      "key": "12.7:1gow3w9",
+      "text": "How do you optimize cloud infrastructure costs using autoscaling, spot instances, GPU utilization, and workload scheduling?",
+      "sourceTopic": "12.10 — Cloud Deployment",
+      "topicId": "12.7-supplement-0"
+    },
+    {
+      "chapterId": "12.8",
+      "phase": 12,
+      "id": "question-01",
+      "key": "12.8:yyhizb",
+      "text": "What is the difference between logging, monitoring, tracing, and observability in production AI systems?",
+      "sourceTopic": "12.11 — Monitoring & Observability",
+      "topicId": "12.8-supplement-0"
+    },
+    {
+      "chapterId": "12.8",
+      "phase": 12,
+      "id": "question-02",
+      "key": "12.8:1m6l3ow",
+      "text": "How do you monitor token consumption, cost per request, p50/p95/p99 latency, error rates, and provider availability?",
+      "sourceTopic": "12.11 — Monitoring & Observability",
+      "topicId": "12.8-supplement-0"
+    },
+    {
+      "chapterId": "12.8",
+      "phase": 12,
+      "id": "question-03",
+      "key": "12.8:pqpm6z",
+      "text": "What are data drift, concept drift, and model behavior drift, and how do you detect them?",
+      "sourceTopic": "12.11 — Monitoring & Observability",
+      "topicId": "12.8-supplement-0"
+    },
+    {
+      "chapterId": "12.8",
+      "phase": 12,
+      "id": "question-04",
+      "key": "12.8:1nzgrpm",
+      "text": "How do you monitor LLM response quality, hallucinations, and prompt performance in production?",
+      "sourceTopic": "12.11 — Monitoring & Observability",
+      "topicId": "12.8-supplement-0"
+    },
+    {
+      "chapterId": "12.8",
+      "phase": 12,
+      "id": "question-05",
+      "key": "12.8:ok5qqe",
+      "text": "How do LangSmith, Langfuse, and Helicone differ in LLM observability?",
+      "sourceTopic": "12.11 — Monitoring & Observability",
+      "topicId": "12.8-supplement-0"
+    },
+    {
+      "chapterId": "12.8",
+      "phase": 12,
+      "id": "question-06",
+      "key": "12.8:s63yc7",
+      "text": "How do Prometheus, Grafana, Datadog, and Sentry support infrastructure monitoring, alerting, and error tracking?",
+      "sourceTopic": "12.11 — Monitoring & Observability",
+      "topicId": "12.8-supplement-0"
+    },
+    {
+      "chapterId": "12.9",
+      "phase": 12,
+      "id": "question-01",
+      "key": "12.9:5kqgmz",
+      "text": "How does CI/CD for AI applications differ from traditional software CI/CD?",
+      "sourceTopic": "12.12 — CI/CD for AI Systems",
+      "topicId": "12.9-supplement-0"
+    },
+    {
+      "chapterId": "12.9",
+      "phase": 12,
+      "id": "question-02",
+      "key": "12.9:ugfpz0",
+      "text": "How do you build an automated AI deployment pipeline using GitHub Actions or GitLab CI?",
+      "sourceTopic": "12.12 — CI/CD for AI Systems",
+      "topicId": "12.9-supplement-0"
+    },
+    {
+      "chapterId": "12.9",
+      "phase": 12,
+      "id": "question-03",
+      "key": "12.9:e8oe3p",
+      "text": "How do unit tests, integration tests, model validation, prompt regression testing, and automated evaluation work together in CI?",
+      "sourceTopic": "12.12 — CI/CD for AI Systems",
+      "topicId": "12.9-supplement-0"
+    },
+    {
+      "chapterId": "12.9",
+      "phase": 12,
+      "id": "question-04",
+      "key": "12.9:5fs2v0",
+      "text": "How do model registries and versioning enable controlled model releases and rollbacks?",
+      "sourceTopic": "12.12 — CI/CD for AI Systems",
+      "topicId": "12.9-supplement-0"
+    },
+    {
+      "chapterId": "12.9",
+      "phase": 12,
+      "id": "question-05",
+      "key": "12.9:uar78b",
+      "text": "How do feature flags, rolling updates, and blue-green deployments reduce deployment risks?",
+      "sourceTopic": "12.12 — CI/CD for AI Systems",
+      "topicId": "12.9-supplement-0"
+    },
+    {
+      "chapterId": "12.10",
+      "phase": 12,
+      "id": "question-01",
+      "key": "12.10:a2wniv",
+      "text": "What are direct and indirect prompt injection attacks, and how do they affect LLM applications?",
+      "sourceTopic": "12.13 — LLM Security & Safety",
+      "topicId": "12.10-supplement-0"
+    },
+    {
+      "chapterId": "12.10",
+      "phase": 12,
+      "id": "question-02",
+      "key": "12.10:1b9q6lu",
+      "text": "How do instruction separation, least-privilege access, input/output validation, and tool authorization mitigate prompt injection?",
+      "sourceTopic": "12.13 — LLM Security & Safety",
+      "topicId": "12.10-supplement-0"
+    },
+    {
+      "chapterId": "12.10",
+      "phase": 12,
+      "id": "question-03",
+      "key": "12.10:1n7c4r0",
+      "text": "How do you protect document-processing and RAG systems against malicious instructions embedded in external content?",
+      "sourceTopic": "12.13 — LLM Security & Safety",
+      "topicId": "12.10-supplement-0"
+    },
+    {
+      "chapterId": "12.10",
+      "phase": 12,
+      "id": "question-04",
+      "key": "12.10:ysreft",
+      "text": "How do content moderation APIs and custom classifiers screen AI inputs and outputs?",
+      "sourceTopic": "12.13 — LLM Security & Safety",
+      "topicId": "12.10-supplement-0"
+    },
+    {
+      "chapterId": "12.10",
+      "phase": 12,
+      "id": "question-05",
+      "key": "12.10:e8yvqd",
+      "text": "How do you implement PII detection, masking, encryption, and secure handling of sensitive information?",
+      "sourceTopic": "12.13 — LLM Security & Safety",
+      "topicId": "12.10-supplement-0"
+    },
+    {
+      "chapterId": "12.10",
+      "phase": 12,
+      "id": "question-06",
+      "key": "12.10:1uq8wwy",
+      "text": "What are data residency, retention policies, and audit logs, and how do they influence AI deployment decisions?",
+      "sourceTopic": "12.13 — LLM Security & Safety",
+      "topicId": "12.10-supplement-0"
+    },
+    {
+      "chapterId": "12.10",
+      "phase": 12,
+      "id": "question-07",
+      "key": "12.10:1ddiecj",
+      "text": "When should organizations choose on-premise or private-cloud model deployment instead of external model APIs?",
+      "sourceTopic": "12.13 — LLM Security & Safety",
+      "topicId": "12.10-supplement-0"
+    },
+    {
+      "chapterId": "15.1",
+      "phase": 15,
+      "id": "question-01",
+      "key": "15.1:rkwmnr",
+      "text": "What is model quantization, and how does reducing numerical precision affect model size, VRAM consumption, inference speed, and accuracy?",
+      "sourceTopic": "15.1 — Model Quantization",
+      "topicId": "15.1-supplement-0"
+    },
+    {
+      "chapterId": "15.1",
+      "phase": 15,
+      "id": "question-02",
+      "key": "15.1:1bkaq0v",
+      "text": "How do FP32, FP16, BF16, INT8, and INT4 differ in numerical representation, precision, and memory requirements?",
+      "sourceTopic": "15.1 — Model Quantization",
+      "topicId": "15.1-supplement-0"
+    },
+    {
+      "chapterId": "15.1",
+      "phase": 15,
+      "id": "question-03",
+      "key": "15.1:14pgk3y",
+      "text": "What is the difference between Post-Training Quantization (PTQ) and Quantization-Aware Training (QAT)?",
+      "sourceTopic": "15.1 — Model Quantization",
+      "topicId": "15.1-supplement-0"
+    },
+    {
+      "chapterId": "15.1",
+      "phase": 15,
+      "id": "question-04",
+      "key": "15.1:6hu7tu",
+      "text": "How do GPTQ and AWQ work, and how do their quantization strategies differ?",
+      "sourceTopic": "15.1 — Model Quantization",
+      "topicId": "15.1-supplement-0"
+    },
+    {
+      "chapterId": "15.1",
+      "phase": 15,
+      "id": "question-05",
+      "key": "15.1:dk25qo",
+      "text": "What is GGUF, and how does it enable efficient local inference using llama.cpp?",
+      "sourceTopic": "15.1 — Model Quantization",
+      "topicId": "15.1-supplement-0"
+    },
+    {
+      "chapterId": "15.1",
+      "phase": 15,
+      "id": "question-06",
+      "key": "15.1:h9478f",
+      "text": "How does bitsandbytes enable 4-bit and 8-bit model loading and fine-tuning?",
+      "sourceTopic": "15.1 — Model Quantization",
+      "topicId": "15.1-supplement-0"
+    },
+    {
+      "chapterId": "15.1",
+      "phase": 15,
+      "id": "question-07",
+      "key": "15.1:u3za3a",
+      "text": "How do you estimate the GPU memory required to run a model at different precision levels?",
+      "sourceTopic": "15.1 — Model Quantization",
+      "topicId": "15.1-supplement-0"
+    },
+    {
+      "chapterId": "15.2",
+      "phase": 15,
+      "id": "question-01",
+      "key": "15.2:1bez9ml",
+      "text": "What is KV Cache, and how does it reduce redundant computation during autoregressive generation?",
+      "sourceTopic": "15.2 — Inference Optimization",
+      "topicId": "15.2-supplement-0"
+    },
+    {
+      "chapterId": "15.2",
+      "phase": 15,
+      "id": "question-02",
+      "key": "15.2:1vphalk",
+      "text": "What is continuous batching, and how does it differ from static and dynamic batching?",
+      "sourceTopic": "15.2 — Inference Optimization",
+      "topicId": "15.2-supplement-0"
+    },
+    {
+      "chapterId": "15.2",
+      "phase": 15,
+      "id": "question-03",
+      "key": "15.2:1kfex1u",
+      "text": "What is speculative decoding, and how does a smaller draft model accelerate inference without compromising the target model's output distribution?",
+      "sourceTopic": "15.2 — Inference Optimization",
+      "topicId": "15.2-supplement-0"
+    },
+    {
+      "chapterId": "15.2",
+      "phase": 15,
+      "id": "question-04",
+      "key": "15.2:6m20ue",
+      "text": "What is FlashAttention, and how does it reduce GPU memory access and improve attention efficiency?",
+      "sourceTopic": "15.2 — Inference Optimization",
+      "topicId": "15.2-supplement-0"
+    },
+    {
+      "chapterId": "15.2",
+      "phase": 15,
+      "id": "question-05",
+      "key": "15.2:1lmca98",
+      "text": "How do tensor parallelism and pipeline parallelism enable large-model inference across multiple GPUs?",
+      "sourceTopic": "15.2 — Inference Optimization",
+      "topicId": "15.2-supplement-0"
+    },
+    {
+      "chapterId": "15.2",
+      "phase": 15,
+      "id": "question-06",
+      "key": "15.2:1vev3ju",
+      "text": "What are compute-bound and memory-bound operations, and how do they affect LLM inference performance?",
+      "sourceTopic": "15.2 — Inference Optimization",
+      "topicId": "15.2-supplement-0"
+    },
+    {
+      "chapterId": "15.2",
+      "phase": 15,
+      "id": "question-07",
+      "key": "15.2:1wxsik",
+      "text": "How do prefill and decode phases differ in their computational requirements and optimization strategies?",
+      "sourceTopic": "15.2 — Inference Optimization",
+      "topicId": "15.2-supplement-0"
+    },
+    {
+      "chapterId": "15.3",
+      "phase": 15,
+      "id": "question-01",
+      "key": "15.3:1bho8n3",
+      "text": "What are Small Language Models, and how do they differ from Large Language Models in capabilities, cost, and resource requirements?",
+      "sourceTopic": "15.3 — Small Language Models (SLMs)",
+      "topicId": "15.3-supplement-0"
+    },
+    {
+      "chapterId": "15.3",
+      "phase": 15,
+      "id": "question-02",
+      "key": "15.3:1roaoc7",
+      "text": "How do Phi, Gemma, Mistral, Qwen, and SmolLM compare, and how do you select an SLM for a specific workload?",
+      "sourceTopic": "15.3 — Small Language Models (SLMs)",
+      "topicId": "15.3-supplement-0"
+    },
+    {
+      "chapterId": "15.3",
+      "phase": 15,
+      "id": "question-03",
+      "key": "15.3:m6a13s",
+      "text": "When can a specialized or fine-tuned SLM outperform a general-purpose LLM?",
+      "sourceTopic": "15.3 — Small Language Models (SLMs)",
+      "topicId": "15.3-supplement-0"
+    },
+    {
+      "chapterId": "15.3",
+      "phase": 15,
+      "id": "question-04",
+      "key": "15.3:lpjttl",
+      "text": "How do you use SLMs for intent classification, structured data extraction, SQL generation, tool routing, and other specialized tasks?",
+      "sourceTopic": "15.3 — Small Language Models (SLMs)",
+      "topicId": "15.3-supplement-0"
+    },
+    {
+      "chapterId": "15.3",
+      "phase": 15,
+      "id": "question-05",
+      "key": "15.3:xeiieq",
+      "text": "How do you deploy SLMs on edge devices, mobile devices, and resource-constrained environments?",
+      "sourceTopic": "15.3 — Small Language Models (SLMs)",
+      "topicId": "15.3-supplement-0"
+    },
+    {
+      "chapterId": "15.4",
+      "phase": 15,
+      "id": "question-01",
+      "key": "15.4:ie90ye",
+      "text": "What is knowledge distillation, and how does a smaller student model learn from a larger teacher model?",
+      "sourceTopic": "15.4 — Knowledge Distillation",
+      "topicId": "15.4-supplement-0"
+    },
+    {
+      "chapterId": "15.4",
+      "phase": 15,
+      "id": "question-02",
+      "key": "15.4:tn5frk",
+      "text": "What are hard labels, soft labels, temperature scaling, and distillation loss?",
+      "sourceTopic": "15.4 — Knowledge Distillation",
+      "topicId": "15.4-supplement-0"
+    },
+    {
+      "chapterId": "15.4",
+      "phase": 15,
+      "id": "question-03",
+      "key": "15.4:6qkim2",
+      "text": "How do output-based and intermediate-layer distillation differ?",
+      "sourceTopic": "15.4 — Knowledge Distillation",
+      "topicId": "15.4-supplement-0"
+    },
+    {
+      "chapterId": "15.4",
+      "phase": 15,
+      "id": "question-04",
+      "key": "15.4:uk8ewe",
+      "text": "How do distilled models such as DistilBERT achieve smaller model sizes while retaining useful capabilities?",
+      "sourceTopic": "15.4 — Knowledge Distillation",
+      "topicId": "15.4-supplement-0"
+    },
+    {
+      "chapterId": "15.4",
+      "phase": 15,
+      "id": "question-05",
+      "key": "15.4:v9mphv",
+      "text": "How do knowledge distillation, quantization, and pruning differ, and can they be combined?",
+      "sourceTopic": "15.4 — Knowledge Distillation",
+      "topicId": "15.4-supplement-0"
+    },
+    {
+      "chapterId": "15.5",
+      "phase": 15,
+      "id": "question-01",
+      "key": "15.5:13rf07l",
+      "text": "How does vLLM achieve high-throughput inference using PagedAttention, continuous batching, and efficient KV cache management?",
+      "sourceTopic": "15.5 — Model Serving Efficiency",
+      "topicId": "15.5-supplement-0"
+    },
+    {
+      "chapterId": "15.5",
+      "phase": 15,
+      "id": "question-02",
+      "key": "15.5:xicubi",
+      "text": "How do vLLM, TGI, Ollama, llama.cpp, ONNX Runtime, and TensorRT-LLM differ, and when should you choose each?",
+      "sourceTopic": "15.5 — Model Serving Efficiency",
+      "topicId": "15.5-supplement-0"
+    },
+    {
+      "chapterId": "15.5",
+      "phase": 15,
+      "id": "question-03",
+      "key": "15.5:1ib58d",
+      "text": "How do CPU inference and GPU inference differ in performance, cost, and supported workloads?",
+      "sourceTopic": "15.5 — Model Serving Efficiency",
+      "topicId": "15.5-supplement-0"
+    },
+    {
+      "chapterId": "15.5",
+      "phase": 15,
+      "id": "question-04",
+      "key": "15.5:y9jn3k",
+      "text": "How do you benchmark inference engines using TTFT, TPOT, tokens per second, throughput, VRAM utilization, and cost per million tokens?",
+      "sourceTopic": "15.5 — Model Serving Efficiency",
+      "topicId": "15.5-supplement-0"
+    },
+    {
+      "chapterId": "15.5",
+      "phase": 15,
+      "id": "question-05",
+      "key": "15.5:1fb4fwm",
+      "text": "How do batch size, concurrency, context length, and output length affect inference performance?",
+      "sourceTopic": "15.5 — Model Serving Efficiency",
+      "topicId": "15.5-supplement-0"
+    },
+    {
+      "chapterId": "15.5",
+      "phase": 15,
+      "id": "question-06",
+      "key": "15.5:ar7owt",
+      "text": "How do you identify and resolve performance bottlenecks in a production LLM inference system?",
+      "sourceTopic": "15.5 — Model Serving Efficiency",
+      "topicId": "15.5-supplement-0"
+    },
+    {
+      "chapterId": "16.1",
+      "phase": 16,
+      "id": "question-01",
+      "key": "16.1:1myq8z3",
+      "text": "What is Reinforcement Learning (RL), and how does it differ from supervised and unsupervised learning?",
+      "sourceTopic": "16.1 — Reinforcement Learning Fundamentals",
+      "topicId": "16.1-supplement-0"
+    },
+    {
+      "chapterId": "16.1",
+      "phase": 16,
+      "id": "question-02",
+      "key": "16.1:1ovslec",
+      "text": "What is a Markov Decision Process (MDP), and how do agents, environments, states, actions, rewards, and state transitions work together?",
+      "sourceTopic": "16.1 — Reinforcement Learning Fundamentals",
+      "topicId": "16.1-supplement-0"
+    },
+    {
+      "chapterId": "16.1",
+      "phase": 16,
+      "id": "question-03",
+      "key": "16.1:sqzguz",
+      "text": "What is a policy, and how do deterministic and stochastic policies differ?",
+      "sourceTopic": "16.1 — Reinforcement Learning Fundamentals",
+      "topicId": "16.1-supplement-0"
+    },
+    {
+      "chapterId": "16.1",
+      "phase": 16,
+      "id": "question-04",
+      "key": "16.1:13su47e",
+      "text": "What are the value function, Q-function, and advantage function, and how do they differ?",
+      "sourceTopic": "16.1 — Reinforcement Learning Fundamentals",
+      "topicId": "16.1-supplement-0"
+    },
+    {
+      "chapterId": "16.1",
+      "phase": 16,
+      "id": "question-05",
+      "key": "16.1:js080",
+      "text": "What are cumulative rewards, discount factors, and reward shaping, and how do they influence agent behavior?",
+      "sourceTopic": "16.1 — Reinforcement Learning Fundamentals",
+      "topicId": "16.1-supplement-0"
+    },
+    {
+      "chapterId": "16.1",
+      "phase": 16,
+      "id": "question-06",
+      "key": "16.1:1cddmlg",
+      "text": "What is the exploration vs exploitation trade-off, and how do epsilon-greedy and UCB address it?",
+      "sourceTopic": "16.1 — Reinforcement Learning Fundamentals",
+      "topicId": "16.1-supplement-0"
+    },
+    {
+      "chapterId": "16.1",
+      "phase": 16,
+      "id": "question-07",
+      "key": "16.1:k5weil",
+      "text": "What is the Bellman equation, and how does it help estimate the value of states and actions?",
+      "sourceTopic": "16.1 — Reinforcement Learning Fundamentals",
+      "topicId": "16.1-supplement-0"
+    },
+    {
+      "chapterId": "16.1",
+      "phase": 16,
+      "id": "question-08",
+      "key": "16.1:1x4mj8b",
+      "text": "What is the difference between on-policy and off-policy learning?",
+      "sourceTopic": "16.1 — Reinforcement Learning Fundamentals",
+      "topicId": "16.1-supplement-0"
+    },
+    {
+      "chapterId": "16.2",
+      "phase": 16,
+      "id": "question-01",
+      "key": "16.2:1mkw3da",
+      "text": "What is Q-learning, and how does an agent learn optimal actions using Q-value updates?",
+      "sourceTopic": "16.2 — Value-Based Methods",
+      "topicId": "16.2-supplement-0"
+    },
+    {
+      "chapterId": "16.2",
+      "phase": 16,
+      "id": "question-02",
+      "key": "16.2:1a7rpf9",
+      "text": "What is a Deep Q-Network (DQN), and how do neural networks, experience replay, and target networks overcome the limitations of traditional Q-learning?",
+      "sourceTopic": "16.2 — Value-Based Methods",
+      "topicId": "16.2-supplement-0"
+    },
+    {
+      "chapterId": "16.2",
+      "phase": 16,
+      "id": "question-03",
+      "key": "16.2:1tiex71",
+      "text": "How do Double DQN, Dueling DQN, and Prioritized Experience Replay improve standard DQN?",
+      "sourceTopic": "16.2 — Value-Based Methods",
+      "topicId": "16.2-supplement-0"
+    },
+    {
+      "chapterId": "16.3",
+      "phase": 16,
+      "id": "question-01",
+      "key": "16.3:cumbzn",
+      "text": "What are policy gradient methods, and how does the REINFORCE algorithm directly optimize a policy?",
+      "sourceTopic": "16.3 — Policy-Based Methods",
+      "topicId": "16.3-supplement-0"
+    },
+    {
+      "chapterId": "16.3",
+      "phase": 16,
+      "id": "question-02",
+      "key": "16.3:ffud3w",
+      "text": "What is the Actor-Critic architecture, and how do actor and critic networks work together?",
+      "sourceTopic": "16.3 — Policy-Based Methods",
+      "topicId": "16.3-supplement-0"
+    },
+    {
+      "chapterId": "16.3",
+      "phase": 16,
+      "id": "question-03",
+      "key": "16.3:d9f66s",
+      "text": "What is Generalized Advantage Estimation (GAE), and how does it balance bias and variance?",
+      "sourceTopic": "16.3 — Policy-Based Methods",
+      "topicId": "16.3-supplement-0"
+    },
+    {
+      "chapterId": "16.3",
+      "phase": 16,
+      "id": "question-04",
+      "key": "16.3:15i0m6k",
+      "text": "What is Proximal Policy Optimization (PPO), and how does its clipped objective ensure stable policy updates?",
+      "sourceTopic": "16.3 — Policy-Based Methods",
+      "topicId": "16.3-supplement-0"
+    },
+    {
+      "chapterId": "16.3",
+      "phase": 16,
+      "id": "question-05",
+      "key": "16.3:qm3vh1",
+      "text": "What is Group Relative Policy Optimization (GRPO), and how does it eliminate the need for a separate critic model?",
+      "sourceTopic": "16.3 — Policy-Based Methods",
+      "topicId": "16.3-supplement-0"
+    },
+    {
+      "chapterId": "16.3",
+      "phase": 16,
+      "id": "question-06",
+      "key": "16.3:d664sg",
+      "text": "How do Q-learning, DQN, REINFORCE, Actor-Critic, PPO, and GRPO differ, and when should you use each?",
+      "sourceTopic": "16.3 — Policy-Based Methods",
+      "topicId": "16.3-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-01",
+      "key": "16.4:g82wow",
+      "text": "How does reinforcement learning apply to LLM training, and how do states, actions, policies, and rewards map to text generation?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-02",
+      "key": "16.4:qd60e2",
+      "text": "How does the complete RLHF pipeline work, from supervised fine-tuning and human preference collection to reward modeling and PPO?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-03",
+      "key": "16.4:1h6dgzr",
+      "text": "How is a reward model trained using chosen and rejected responses?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-04",
+      "key": "16.4:r47ojo",
+      "text": "How does PPO use reward scores, advantage estimation, and KL divergence penalties to optimize an LLM?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-05",
+      "key": "16.4:1db94fg",
+      "text": "What is Direct Preference Optimization (DPO), and how does it optimize human preferences without a separate reward model or an explicit RL training loop?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-06",
+      "key": "16.4:42u2ku",
+      "text": "What is Reinforcement Learning from AI Feedback (RLAIF), and how does it differ from RLHF?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-07",
+      "key": "16.4:13cbhhw",
+      "text": "What is Constitutional AI, and how does it use predefined principles, self-critique, and AI feedback to align models?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-08",
+      "key": "16.4:glulib",
+      "text": "How do Process Reward Models (PRMs) and Outcome Reward Models (ORMs) differ in evaluating reasoning?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-09",
+      "key": "16.4:1lmt4gl",
+      "text": "What is Reinforcement Learning with Verifiable Rewards (RLVR), and how does it improve mathematical, coding, and reasoning capabilities?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-10",
+      "key": "16.4:1gz1z0b",
+      "text": "How does GRPO enable reasoning-oriented model training, as demonstrated by DeepSeek-R1?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-11",
+      "key": "16.4:invqrd",
+      "text": "What are reward hacking, reward model overoptimization, policy collapse, and reward sparsity, and how can they be mitigated?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "16.4",
+      "phase": 16,
+      "id": "question-12",
+      "key": "16.4:n8oxip",
+      "text": "How can reinforcement learning train AI agents to improve tool selection, planning, and multi-step task execution?",
+      "sourceTopic": "16.4 — Reinforcement Learning for LLMs",
+      "topicId": "16.4-supplement-0"
+    },
+    {
+      "chapterId": "17.1",
+      "phase": 17,
+      "id": "question-01",
+      "key": "17.1:d1emrs",
+      "text": "What is AI safety, and how do immediate, systemic, and long-term AI risks differ?",
+      "sourceTopic": "17.1 — AI Safety Fundamentals",
+      "topicId": "17.1-supplement-0"
+    },
+    {
+      "chapterId": "17.1",
+      "phase": 17,
+      "id": "question-02",
+      "key": "17.1:dsm9d8",
+      "text": "What is the AI alignment problem, and why is aligning model behavior with human intentions challenging?",
+      "sourceTopic": "17.1 — AI Safety Fundamentals",
+      "topicId": "17.1-supplement-0"
+    },
+    {
+      "chapterId": "17.1",
+      "phase": 17,
+      "id": "question-03",
+      "key": "17.1:1x4vo2e",
+      "text": "Why do LLMs hallucinate, and how can hallucinations be detected and mitigated?",
+      "sourceTopic": "17.1 — AI Safety Fundamentals",
+      "topicId": "17.1-supplement-0"
+    },
+    {
+      "chapterId": "17.1",
+      "phase": 17,
+      "id": "question-04",
+      "key": "17.1:1n9c5ts",
+      "text": "What are dual-use risks in AI, and how can organizations balance innovation with responsible usage?",
+      "sourceTopic": "17.1 — AI Safety Fundamentals",
+      "topicId": "17.1-supplement-0"
+    },
+    {
+      "chapterId": "17.2",
+      "phase": 17,
+      "id": "question-01",
+      "key": "17.2:1rrz1zz",
+      "text": "What are direct prompt injection, indirect prompt injection, and jailbreaking, and how do they differ?",
+      "sourceTopic": "17.2 — Prompt Injection & Security",
+      "topicId": "17.2-supplement-0"
+    },
+    {
+      "chapterId": "17.2",
+      "phase": 17,
+      "id": "question-02",
+      "key": "17.2:1st20ks",
+      "text": "How do instruction separation, input/output validation, permission boundaries, and guardrails protect AI applications?",
+      "sourceTopic": "17.2 — Prompt Injection & Security",
+      "topicId": "17.2-supplement-0"
+    },
+    {
+      "chapterId": "17.2",
+      "phase": 17,
+      "id": "question-03",
+      "key": "17.2:1s61res",
+      "text": "What are adversarial testing and red teaming, and how do they identify vulnerabilities in AI systems?",
+      "sourceTopic": "17.2 — Prompt Injection & Security",
+      "topicId": "17.2-supplement-0"
+    },
+    {
+      "chapterId": "17.3",
+      "phase": 17,
+      "id": "question-01",
+      "key": "17.3:g9i4m0",
+      "text": "What is bias in AI, and how do training data, labeling, and model design introduce bias?",
+      "sourceTopic": "17.3 — Bias & Fairness",
+      "topicId": "17.3-supplement-0"
+    },
+    {
+      "chapterId": "17.3",
+      "phase": 17,
+      "id": "question-02",
+      "key": "17.3:9p8aes",
+      "text": "What are demographic, representation, and measurement bias, and how do they affect model predictions?",
+      "sourceTopic": "17.3 — Bias & Fairness",
+      "topicId": "17.3-supplement-0"
+    },
+    {
+      "chapterId": "17.3",
+      "phase": 17,
+      "id": "question-03",
+      "key": "17.3:fcyeiz",
+      "text": "What are demographic parity, equal opportunity, and equalized odds, and how do they measure fairness?",
+      "sourceTopic": "17.3 — Bias & Fairness",
+      "topicId": "17.3-supplement-0"
+    },
+    {
+      "chapterId": "17.3",
+      "phase": 17,
+      "id": "question-04",
+      "key": "17.3:1x7xt7",
+      "text": "How do Fairlearn and AI Fairness 360 help detect and measure model bias?",
+      "sourceTopic": "17.3 — Bias & Fairness",
+      "topicId": "17.3-supplement-0"
+    },
+    {
+      "chapterId": "17.3",
+      "phase": 17,
+      "id": "question-05",
+      "key": "17.3:15e8ef7",
+      "text": "How do reweighting, resampling, constraint-based training, and post-processing mitigate bias?",
+      "sourceTopic": "17.3 — Bias & Fairness",
+      "topicId": "17.3-supplement-0"
+    },
+    {
+      "chapterId": "17.4",
+      "phase": 17,
+      "id": "question-01",
+      "key": "17.4:15t4uor",
+      "text": "How can AI models memorize and expose sensitive training data, and how do you prevent PII leakage during training and inference?",
+      "sourceTopic": "17.4 — Privacy & Data Governance",
+      "topicId": "17.4-supplement-0"
+    },
+    {
+      "chapterId": "17.4",
+      "phase": 17,
+      "id": "question-02",
+      "key": "17.4:11t5dh6",
+      "text": "What are data minimization, consent, retention, and the right to erasure, and how do they apply to AI systems under GDPR?",
+      "sourceTopic": "17.4 — Privacy & Data Governance",
+      "topicId": "17.4-supplement-0"
+    },
+    {
+      "chapterId": "17.4",
+      "phase": 17,
+      "id": "question-03",
+      "key": "17.4:wi3nj8",
+      "text": "What is differential privacy, and how does it protect individual information during model training?",
+      "sourceTopic": "17.4 — Privacy & Data Governance",
+      "topicId": "17.4-supplement-0"
+    },
+    {
+      "chapterId": "17.4",
+      "phase": 17,
+      "id": "question-04",
+      "key": "17.4:cpyou8",
+      "text": "What is federated learning, and how does it enable distributed model training without centralizing sensitive data?",
+      "sourceTopic": "17.4 — Privacy & Data Governance",
+      "topicId": "17.4-supplement-0"
+    },
+    {
+      "chapterId": "17.4",
+      "phase": 17,
+      "id": "question-05",
+      "key": "17.4:1jm541u",
+      "text": "What is machine unlearning, and how can models remove the influence of specific training data?",
+      "sourceTopic": "17.4 — Privacy & Data Governance",
+      "topicId": "17.4-supplement-0"
+    },
+    {
+      "chapterId": "17.5",
+      "phase": 17,
+      "id": "question-01",
+      "key": "17.5:ewybak",
+      "text": "What is Explainable AI (XAI), and why is it important for trustworthy AI systems?",
+      "sourceTopic": "17.5 — AI Transparency & Explainability",
+      "topicId": "17.5-supplement-0"
+    },
+    {
+      "chapterId": "17.5",
+      "phase": 17,
+      "id": "question-02",
+      "key": "17.5:r7jd0y",
+      "text": "What are model cards and system cards, and how do they document capabilities, limitations, and risks?",
+      "sourceTopic": "17.5 — AI Transparency & Explainability",
+      "topicId": "17.5-supplement-0"
+    },
+    {
+      "chapterId": "17.5",
+      "phase": 17,
+      "id": "question-03",
+      "key": "17.5:secgwl",
+      "text": "How do SHAP and LIME explain model predictions, and how do they differ?",
+      "sourceTopic": "17.5 — AI Transparency & Explainability",
+      "topicId": "17.5-supplement-0"
+    },
+    {
+      "chapterId": "17.5",
+      "phase": 17,
+      "id": "question-04",
+      "key": "17.5:wxz5xi",
+      "text": "How does attention visualization help interpret transformer models, and what are its limitations?",
+      "sourceTopic": "17.5 — AI Transparency & Explainability",
+      "topicId": "17.5-supplement-0"
+    },
+    {
+      "chapterId": "17.5",
+      "phase": 17,
+      "id": "question-05",
+      "key": "17.5:wsfsye",
+      "text": "Can generated chain-of-thought explanations reliably explain an LLM's actual decision-making process?",
+      "sourceTopic": "17.5 — AI Transparency & Explainability",
+      "topicId": "17.5-supplement-0"
+    },
+    {
+      "chapterId": "17.6",
+      "phase": 17,
+      "id": "question-01",
+      "key": "17.6:nf3o37",
+      "text": "How do you design a production safety architecture using content moderation, safety classifiers, and guardrails?",
+      "sourceTopic": "17.6 — Responsible AI in Production",
+      "topicId": "17.6-supplement-0"
+    },
+    {
+      "chapterId": "17.6",
+      "phase": 17,
+      "id": "question-02",
+      "key": "17.6:pdrzq0",
+      "text": "How does human-in-the-loop oversight reduce risks in high-stakes AI applications?",
+      "sourceTopic": "17.6 — Responsible AI in Production",
+      "topicId": "17.6-supplement-0"
+    },
+    {
+      "chapterId": "17.6",
+      "phase": 17,
+      "id": "question-03",
+      "key": "17.6:tz8n9v",
+      "text": "How do audit trails, risk assessments, and accountability mechanisms support responsible AI deployment?",
+      "sourceTopic": "17.6 — Responsible AI in Production",
+      "topicId": "17.6-supplement-0"
+    },
+    {
+      "chapterId": "17.6",
+      "phase": 17,
+      "id": "question-04",
+      "key": "17.6:q03bqq",
+      "text": "How do you implement incident detection, response, rollback, and recovery for AI system failures?",
+      "sourceTopic": "17.6 — Responsible AI in Production",
+      "topicId": "17.6-supplement-0"
+    },
+    {
+      "chapterId": "17.6",
+      "phase": 17,
+      "id": "question-05",
+      "key": "17.6:lc8lno",
+      "text": "What are the EU AI Act and NIST AI Risk Management Framework (AI RMF), and how do they influence AI development and deployment?",
+      "sourceTopic": "17.6 — Responsible AI in Production",
+      "topicId": "17.6-supplement-0"
+    },
+    {
+      "chapterId": "17.6",
+      "phase": 17,
+      "id": "question-06",
+      "key": "17.6:110qhbh",
+      "text": "How do you evaluate an AI application for safety, fairness, privacy, robustness, and regulatory compliance before production deployment?",
+      "sourceTopic": "17.6 — Responsible AI in Production",
+      "topicId": "17.6-supplement-0"
     }
   ]
 };

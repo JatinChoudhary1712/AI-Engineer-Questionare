@@ -1,0 +1,258 @@
+{
+    "phase":  "Phase 17 - AI Ethics, Safety \u0026 Governance",
+    "total_questions":  28,
+    "questions":  [
+                      {
+                          "id":  1,
+                          "number":  1,
+                          "section":  "17.1 — AI Safety Fundamentals",
+                          "bullet":  "17.1 — AI Safety Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What is AI safety, and how do immediate, systemic, and long-term AI risks differ?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  2,
+                          "number":  2,
+                          "section":  "17.1 — AI Safety Fundamentals",
+                          "bullet":  "17.1 — AI Safety Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What is the AI alignment problem, and why is aligning model behavior with human intentions challenging?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  3,
+                          "number":  3,
+                          "section":  "17.1 — AI Safety Fundamentals",
+                          "bullet":  "17.1 — AI Safety Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "Why do LLMs hallucinate, and how can hallucinations be detected and mitigated?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  4,
+                          "number":  4,
+                          "section":  "17.1 — AI Safety Fundamentals",
+                          "bullet":  "17.1 — AI Safety Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What are dual-use risks in AI, and how can organizations balance innovation with responsible usage?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  5,
+                          "number":  5,
+                          "section":  "17.2 — Prompt Injection \u0026 Security",
+                          "bullet":  "17.2 — Prompt Injection \u0026 Security",
+                          "type":  "conceptual",
+                          "question":  "What are direct prompt injection, indirect prompt injection, and jailbreaking, and how do they differ?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  6,
+                          "number":  6,
+                          "section":  "17.2 — Prompt Injection \u0026 Security",
+                          "bullet":  "17.2 — Prompt Injection \u0026 Security",
+                          "type":  "conceptual",
+                          "question":  "How do instruction separation, input/output validation, permission boundaries, and guardrails protect AI applications?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  7,
+                          "number":  7,
+                          "section":  "17.2 — Prompt Injection \u0026 Security",
+                          "bullet":  "17.2 — Prompt Injection \u0026 Security",
+                          "type":  "conceptual",
+                          "question":  "What are adversarial testing and red teaming, and how do they identify vulnerabilities in AI systems?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  8,
+                          "number":  8,
+                          "section":  "17.3 — Bias \u0026 Fairness",
+                          "bullet":  "17.3 — Bias \u0026 Fairness",
+                          "type":  "conceptual",
+                          "question":  "What is bias in AI, and how do training data, labeling, and model design introduce bias?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  9,
+                          "number":  9,
+                          "section":  "17.3 — Bias \u0026 Fairness",
+                          "bullet":  "17.3 — Bias \u0026 Fairness",
+                          "type":  "conceptual",
+                          "question":  "What are demographic, representation, and measurement bias, and how do they affect model predictions?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  10,
+                          "number":  10,
+                          "section":  "17.3 — Bias \u0026 Fairness",
+                          "bullet":  "17.3 — Bias \u0026 Fairness",
+                          "type":  "conceptual",
+                          "question":  "What are demographic parity, equal opportunity, and equalized odds, and how do they measure fairness?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  11,
+                          "number":  11,
+                          "section":  "17.3 — Bias \u0026 Fairness",
+                          "bullet":  "17.3 — Bias \u0026 Fairness",
+                          "type":  "conceptual",
+                          "question":  "How do Fairlearn and AI Fairness 360 help detect and measure model bias?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  12,
+                          "number":  12,
+                          "section":  "17.3 — Bias \u0026 Fairness",
+                          "bullet":  "17.3 — Bias \u0026 Fairness",
+                          "type":  "conceptual",
+                          "question":  "How do reweighting, resampling, constraint-based training, and post-processing mitigate bias?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  13,
+                          "number":  13,
+                          "section":  "17.4 — Privacy \u0026 Data Governance",
+                          "bullet":  "17.4 — Privacy \u0026 Data Governance",
+                          "type":  "conceptual",
+                          "question":  "How can AI models memorize and expose sensitive training data, and how do you prevent PII leakage during training and inference?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  14,
+                          "number":  14,
+                          "section":  "17.4 — Privacy \u0026 Data Governance",
+                          "bullet":  "17.4 — Privacy \u0026 Data Governance",
+                          "type":  "conceptual",
+                          "question":  "What are data minimization, consent, retention, and the right to erasure, and how do they apply to AI systems under GDPR?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  15,
+                          "number":  15,
+                          "section":  "17.4 — Privacy \u0026 Data Governance",
+                          "bullet":  "17.4 — Privacy \u0026 Data Governance",
+                          "type":  "conceptual",
+                          "question":  "What is differential privacy, and how does it protect individual information during model training?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  16,
+                          "number":  16,
+                          "section":  "17.4 — Privacy \u0026 Data Governance",
+                          "bullet":  "17.4 — Privacy \u0026 Data Governance",
+                          "type":  "conceptual",
+                          "question":  "What is federated learning, and how does it enable distributed model training without centralizing sensitive data?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  17,
+                          "number":  17,
+                          "section":  "17.4 — Privacy \u0026 Data Governance",
+                          "bullet":  "17.4 — Privacy \u0026 Data Governance",
+                          "type":  "conceptual",
+                          "question":  "What is machine unlearning, and how can models remove the influence of specific training data?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  18,
+                          "number":  18,
+                          "section":  "17.5 — AI Transparency \u0026 Explainability",
+                          "bullet":  "17.5 — AI Transparency \u0026 Explainability",
+                          "type":  "conceptual",
+                          "question":  "What is Explainable AI (XAI), and why is it important for trustworthy AI systems?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  19,
+                          "number":  19,
+                          "section":  "17.5 — AI Transparency \u0026 Explainability",
+                          "bullet":  "17.5 — AI Transparency \u0026 Explainability",
+                          "type":  "conceptual",
+                          "question":  "What are model cards and system cards, and how do they document capabilities, limitations, and risks?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  20,
+                          "number":  20,
+                          "section":  "17.5 — AI Transparency \u0026 Explainability",
+                          "bullet":  "17.5 — AI Transparency \u0026 Explainability",
+                          "type":  "conceptual",
+                          "question":  "How do SHAP and LIME explain model predictions, and how do they differ?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  21,
+                          "number":  21,
+                          "section":  "17.5 — AI Transparency \u0026 Explainability",
+                          "bullet":  "17.5 — AI Transparency \u0026 Explainability",
+                          "type":  "conceptual",
+                          "question":  "How does attention visualization help interpret transformer models, and what are its limitations?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  22,
+                          "number":  22,
+                          "section":  "17.5 — AI Transparency \u0026 Explainability",
+                          "bullet":  "17.5 — AI Transparency \u0026 Explainability",
+                          "type":  "conceptual",
+                          "question":  "Can generated chain-of-thought explanations reliably explain an LLM\u0027s actual decision-making process?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  23,
+                          "number":  23,
+                          "section":  "17.6 — Responsible AI in Production",
+                          "bullet":  "17.6 — Responsible AI in Production",
+                          "type":  "conceptual",
+                          "question":  "How do you design a production safety architecture using content moderation, safety classifiers, and guardrails?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  24,
+                          "number":  24,
+                          "section":  "17.6 — Responsible AI in Production",
+                          "bullet":  "17.6 — Responsible AI in Production",
+                          "type":  "conceptual",
+                          "question":  "How does human-in-the-loop oversight reduce risks in high-stakes AI applications?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  25,
+                          "number":  25,
+                          "section":  "17.6 — Responsible AI in Production",
+                          "bullet":  "17.6 — Responsible AI in Production",
+                          "type":  "conceptual",
+                          "question":  "How do audit trails, risk assessments, and accountability mechanisms support responsible AI deployment?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  26,
+                          "number":  26,
+                          "section":  "17.6 — Responsible AI in Production",
+                          "bullet":  "17.6 — Responsible AI in Production",
+                          "type":  "conceptual",
+                          "question":  "How do you implement incident detection, response, rollback, and recovery for AI system failures?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  27,
+                          "number":  27,
+                          "section":  "17.6 — Responsible AI in Production",
+                          "bullet":  "17.6 — Responsible AI in Production",
+                          "type":  "conceptual",
+                          "question":  "What are the EU AI Act and NIST AI Risk Management Framework (AI RMF), and how do they influence AI development and deployment?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  28,
+                          "number":  28,
+                          "section":  "17.6 — Responsible AI in Production",
+                          "bullet":  "17.6 — Responsible AI in Production",
+                          "type":  "conceptual",
+                          "question":  "How do you evaluate an AI application for safety, fairness, privacy, robustness, and regulatory compliance before production deployment?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      }
+                  ]
+}

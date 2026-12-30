@@ -10,11 +10,13 @@ const root = path.resolve(__dirname, '..');
 const state = {window: {}};
 vm.runInNewContext(fs.readFileSync(path.join(root, 'study-data.js'), 'utf8'), state);
 const chapters = state.window.STUDY_CHAPTERS;
-const pages = ['index.html', ...new Set(chapters.map(c => c.href.split('/')[0] + '/index.html')), 'PHASE%2010%20-%20Fine-Tuning%20%26%20Model%20Customization/index.html', ...chapters.map(c => c.href)];
+const legacyPhases = [...new Set(chapters.map(c => c.href.split('/')[0] + '/index.html'))]
+  .filter(page => fs.existsSync(path.join(root, decodeURIComponent(page))));
+const pages = ['index.html', 'phase.html', 'resources.html', ...legacyPhases, ...chapters.map(c => c.href)];
 for (const page of pages) {
   const file = path.join(root, decodeURIComponent(page));
   const html = fs.readFileSync(file, 'utf8');
-  assert.equal((html.match(/src="[^"]*theme\.js"/g) || []).length, 1, page);
+  assert.equal((html.match(/src="[^"]*theme\.js(?:\?v=[^"]*)?"/g) || []).length, 1, page);
   assert(html.indexOf('theme.js') < html.indexOf('study-ui.css'), 'Initialize before shared CSS: ' + page);
 }
 const server = http.createServer((req,res) => {

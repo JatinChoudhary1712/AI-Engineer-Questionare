@@ -1,0 +1,276 @@
+{
+    "phase":  "Phase 15 - Quantization, Optimization \u0026 Efficiency",
+    "total_questions":  30,
+    "questions":  [
+                      {
+                          "id":  1,
+                          "number":  1,
+                          "section":  "15.1 — Model Quantization",
+                          "bullet":  "15.1 — Model Quantization",
+                          "type":  "conceptual",
+                          "question":  "What is model quantization, and how does reducing numerical precision affect model size, VRAM consumption, inference speed, and accuracy?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  2,
+                          "number":  2,
+                          "section":  "15.1 — Model Quantization",
+                          "bullet":  "15.1 — Model Quantization",
+                          "type":  "conceptual",
+                          "question":  "How do FP32, FP16, BF16, INT8, and INT4 differ in numerical representation, precision, and memory requirements?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  3,
+                          "number":  3,
+                          "section":  "15.1 — Model Quantization",
+                          "bullet":  "15.1 — Model Quantization",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between Post-Training Quantization (PTQ) and Quantization-Aware Training (QAT)?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  4,
+                          "number":  4,
+                          "section":  "15.1 — Model Quantization",
+                          "bullet":  "15.1 — Model Quantization",
+                          "type":  "conceptual",
+                          "question":  "How do GPTQ and AWQ work, and how do their quantization strategies differ?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  5,
+                          "number":  5,
+                          "section":  "15.1 — Model Quantization",
+                          "bullet":  "15.1 — Model Quantization",
+                          "type":  "conceptual",
+                          "question":  "What is GGUF, and how does it enable efficient local inference using llama.cpp?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  6,
+                          "number":  6,
+                          "section":  "15.1 — Model Quantization",
+                          "bullet":  "15.1 — Model Quantization",
+                          "type":  "conceptual",
+                          "question":  "How does bitsandbytes enable 4-bit and 8-bit model loading and fine-tuning?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  7,
+                          "number":  7,
+                          "section":  "15.1 — Model Quantization",
+                          "bullet":  "15.1 — Model Quantization",
+                          "type":  "conceptual",
+                          "question":  "How do you estimate the GPU memory required to run a model at different precision levels?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  8,
+                          "number":  8,
+                          "section":  "15.2 — Inference Optimization",
+                          "bullet":  "15.2 — Inference Optimization",
+                          "type":  "conceptual",
+                          "question":  "What is KV Cache, and how does it reduce redundant computation during autoregressive generation?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  9,
+                          "number":  9,
+                          "section":  "15.2 — Inference Optimization",
+                          "bullet":  "15.2 — Inference Optimization",
+                          "type":  "conceptual",
+                          "question":  "What is continuous batching, and how does it differ from static and dynamic batching?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  10,
+                          "number":  10,
+                          "section":  "15.2 — Inference Optimization",
+                          "bullet":  "15.2 — Inference Optimization",
+                          "type":  "conceptual",
+                          "question":  "What is speculative decoding, and how does a smaller draft model accelerate inference without compromising the target model\u0027s output distribution?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  11,
+                          "number":  11,
+                          "section":  "15.2 — Inference Optimization",
+                          "bullet":  "15.2 — Inference Optimization",
+                          "type":  "conceptual",
+                          "question":  "What is FlashAttention, and how does it reduce GPU memory access and improve attention efficiency?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  12,
+                          "number":  12,
+                          "section":  "15.2 — Inference Optimization",
+                          "bullet":  "15.2 — Inference Optimization",
+                          "type":  "conceptual",
+                          "question":  "How do tensor parallelism and pipeline parallelism enable large-model inference across multiple GPUs?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  13,
+                          "number":  13,
+                          "section":  "15.2 — Inference Optimization",
+                          "bullet":  "15.2 — Inference Optimization",
+                          "type":  "conceptual",
+                          "question":  "What are compute-bound and memory-bound operations, and how do they affect LLM inference performance?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  14,
+                          "number":  14,
+                          "section":  "15.2 — Inference Optimization",
+                          "bullet":  "15.2 — Inference Optimization",
+                          "type":  "conceptual",
+                          "question":  "How do prefill and decode phases differ in their computational requirements and optimization strategies?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  15,
+                          "number":  15,
+                          "section":  "15.3 — Small Language Models (SLMs)",
+                          "bullet":  "15.3 — Small Language Models (SLMs)",
+                          "type":  "conceptual",
+                          "question":  "What are Small Language Models, and how do they differ from Large Language Models in capabilities, cost, and resource requirements?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  16,
+                          "number":  16,
+                          "section":  "15.3 — Small Language Models (SLMs)",
+                          "bullet":  "15.3 — Small Language Models (SLMs)",
+                          "type":  "conceptual",
+                          "question":  "How do Phi, Gemma, Mistral, Qwen, and SmolLM compare, and how do you select an SLM for a specific workload?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  17,
+                          "number":  17,
+                          "section":  "15.3 — Small Language Models (SLMs)",
+                          "bullet":  "15.3 — Small Language Models (SLMs)",
+                          "type":  "conceptual",
+                          "question":  "When can a specialized or fine-tuned SLM outperform a general-purpose LLM?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  18,
+                          "number":  18,
+                          "section":  "15.3 — Small Language Models (SLMs)",
+                          "bullet":  "15.3 — Small Language Models (SLMs)",
+                          "type":  "conceptual",
+                          "question":  "How do you use SLMs for intent classification, structured data extraction, SQL generation, tool routing, and other specialized tasks?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  19,
+                          "number":  19,
+                          "section":  "15.3 — Small Language Models (SLMs)",
+                          "bullet":  "15.3 — Small Language Models (SLMs)",
+                          "type":  "conceptual",
+                          "question":  "How do you deploy SLMs on edge devices, mobile devices, and resource-constrained environments?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  20,
+                          "number":  20,
+                          "section":  "15.4 — Knowledge Distillation",
+                          "bullet":  "15.4 — Knowledge Distillation",
+                          "type":  "conceptual",
+                          "question":  "What is knowledge distillation, and how does a smaller student model learn from a larger teacher model?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  21,
+                          "number":  21,
+                          "section":  "15.4 — Knowledge Distillation",
+                          "bullet":  "15.4 — Knowledge Distillation",
+                          "type":  "conceptual",
+                          "question":  "What are hard labels, soft labels, temperature scaling, and distillation loss?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  22,
+                          "number":  22,
+                          "section":  "15.4 — Knowledge Distillation",
+                          "bullet":  "15.4 — Knowledge Distillation",
+                          "type":  "conceptual",
+                          "question":  "How do output-based and intermediate-layer distillation differ?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  23,
+                          "number":  23,
+                          "section":  "15.4 — Knowledge Distillation",
+                          "bullet":  "15.4 — Knowledge Distillation",
+                          "type":  "conceptual",
+                          "question":  "How do distilled models such as DistilBERT achieve smaller model sizes while retaining useful capabilities?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  24,
+                          "number":  24,
+                          "section":  "15.4 — Knowledge Distillation",
+                          "bullet":  "15.4 — Knowledge Distillation",
+                          "type":  "conceptual",
+                          "question":  "How do knowledge distillation, quantization, and pruning differ, and can they be combined?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  25,
+                          "number":  25,
+                          "section":  "15.5 — Model Serving Efficiency",
+                          "bullet":  "15.5 — Model Serving Efficiency",
+                          "type":  "conceptual",
+                          "question":  "How does vLLM achieve high-throughput inference using PagedAttention, continuous batching, and efficient KV cache management?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  26,
+                          "number":  26,
+                          "section":  "15.5 — Model Serving Efficiency",
+                          "bullet":  "15.5 — Model Serving Efficiency",
+                          "type":  "conceptual",
+                          "question":  "How do vLLM, TGI, Ollama, llama.cpp, ONNX Runtime, and TensorRT-LLM differ, and when should you choose each?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  27,
+                          "number":  27,
+                          "section":  "15.5 — Model Serving Efficiency",
+                          "bullet":  "15.5 — Model Serving Efficiency",
+                          "type":  "conceptual",
+                          "question":  "How do CPU inference and GPU inference differ in performance, cost, and supported workloads?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  28,
+                          "number":  28,
+                          "section":  "15.5 — Model Serving Efficiency",
+                          "bullet":  "15.5 — Model Serving Efficiency",
+                          "type":  "conceptual",
+                          "question":  "How do you benchmark inference engines using TTFT, TPOT, tokens per second, throughput, VRAM utilization, and cost per million tokens?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  29,
+                          "number":  29,
+                          "section":  "15.5 — Model Serving Efficiency",
+                          "bullet":  "15.5 — Model Serving Efficiency",
+                          "type":  "conceptual",
+                          "question":  "How do batch size, concurrency, context length, and output length affect inference performance?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  30,
+                          "number":  30,
+                          "section":  "15.5 — Model Serving Efficiency",
+                          "bullet":  "15.5 — Model Serving Efficiency",
+                          "type":  "conceptual",
+                          "question":  "How do you identify and resolve performance bottlenecks in a production LLM inference system?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      }
+                  ]
+}

@@ -42,6 +42,15 @@
       localStorage.setItem('recall.activation-questions.v1','done');
     }
   } catch { /* Keep learning available when storage is unavailable. */ }
+  window.RecallQuestionProgress = (values, questions) => {
+    for (const {key, previousKey} of questions || []) {
+      if (previousKey && values[previousKey] === true) {
+        values[key] = true;
+        delete values[previousKey];
+      }
+    }
+    return values;
+  };
   const key = 'recall.theme.v1';
   const preference = window.matchMedia('(prefers-color-scheme: dark)');
   const valid = value => value === 'dark' || value === 'light' || value === 'eye' || value === 'system';

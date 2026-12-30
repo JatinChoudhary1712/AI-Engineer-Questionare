@@ -1,6 +1,102 @@
 // Chapter metadata for the static study interface.
 window.STUDY_CHAPTERS = [
   {
+    "id": "1.1",
+    "phase": 1,
+    "title": "Python Fundamentals",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.1%20Python%20Fundamentals/index.html",
+    "count": 7,
+    "topics": 1
+  },
+  {
+    "id": "1.2",
+    "phase": 1,
+    "title": "Functions",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.2%20Functions/index.html",
+    "count": 7,
+    "topics": 1
+  },
+  {
+    "id": "1.3",
+    "phase": 1,
+    "title": "Object-Oriented Programming",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.3%20Object-Oriented%20Programming/index.html",
+    "count": 8,
+    "topics": 1
+  },
+  {
+    "id": "1.4",
+    "phase": 1,
+    "title": "Pythonic Code & Idioms",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.4%20Pythonic%20Code%20%26%20Idioms/index.html",
+    "count": 6,
+    "topics": 1
+  },
+  {
+    "id": "1.5",
+    "phase": 1,
+    "title": "File I/O & Data Handling",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.5%20File%20I-O%20%26%20Data%20Handling/index.html",
+    "count": 5,
+    "topics": 1
+  },
+  {
+    "id": "1.6",
+    "phase": 1,
+    "title": "Error Handling & Debugging",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.6%20Error%20Handling%20%26%20Debugging/index.html",
+    "count": 4,
+    "topics": 1
+  },
+  {
+    "id": "1.7",
+    "phase": 1,
+    "title": "Performance & Memory",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.7%20Performance%20%26%20Memory/index.html",
+    "count": 8,
+    "topics": 1
+  },
+  {
+    "id": "1.8",
+    "phase": 1,
+    "title": "NumPy",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.8%20NumPy%20(Non-Negotiable%20for%20AI)/index.html",
+    "count": 11,
+    "topics": 1
+  },
+  {
+    "id": "1.9",
+    "phase": 1,
+    "title": "Pandas",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.9%20Pandas%20(Essential%20for%20Data%20Work)/index.html",
+    "count": 9,
+    "topics": 1
+  },
+  {
+    "id": "1.10",
+    "phase": 1,
+    "title": "Code Quality & Project Structure",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.10%20Code%20Quality%20%26%20Project%20Structure/index.html",
+    "count": 8,
+    "topics": 1
+  },
+  {
+    "id": "1.11",
+    "phase": 1,
+    "title": "Python for AI Workflows",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.11%20Python%20for%20AI%20Workflows/index.html",
+    "count": 6,
+    "topics": 1
+  },
+  {
+    "id": "1.12",
+    "phase": 1,
+    "title": "Asynchronous Python",
+    "href": "PHASE%201%20-%20Programming%20Foundation/1.12%20Async%20Python%20(Critical%20for%20AI%20APIs)/index.html",
+    "count": 8,
+    "topics": 1
+  },
+  {
     "id": "3.1",
     "phase": 3,
     "title": "Core ML Concepts",
@@ -32,7 +128,7 @@ window.STUDY_CHAPTERS = [
     "phase": 3,
     "title": "Unsupervised Learning",
     "href": "PHASE%203%20-%20Machine%20Learning%20Fundamentals/3.4%20Unsupervised%20Learning/index.html",
-    "count": 28,
+    "count": 30,
     "topics": 4,
     "description": "Discover groups and useful representations in data without target labels."
   },
@@ -50,7 +146,7 @@ window.STUDY_CHAPTERS = [
     "phase": 4,
     "title": "Neural Network Fundamentals",
     "href": "PHASE%204%20-%20Deep%20Learning/4.1%20Neural%20Network%20Fundamentals/index.html",
-    "count": 25,
+    "count": 28,
     "topics": 6,
     "description": "Build intuition for neurons, activations, gradients, and how networks learn."
   },
@@ -68,7 +164,7 @@ window.STUDY_CHAPTERS = [
     "phase": 4,
     "title": "Convolutional Neural Networks (CNN)",
     "href": "PHASE%204%20-%20Deep%20Learning/4.3%20Convolutional%20Neural%20Networks%20(CNN)/index.html",
-    "count": 16,
+    "count": 18,
     "topics": 5,
     "description": "Understand filters, visual features, and the foundations of image models."
   },
@@ -77,7 +173,7 @@ window.STUDY_CHAPTERS = [
     "phase": 4,
     "title": "Recurrent Neural Networks (RNN)",
     "href": "PHASE%204%20-%20Deep%20Learning/4.4%20Recurrent%20Neural%20Networks%20(RNN)/index.html",
-    "count": 21,
+    "count": 22,
     "topics": 8,
     "description": "Follow information through sequences, hidden states, and recurrent models."
   },
@@ -104,7 +200,7 @@ window.STUDY_CHAPTERS = [
     "phase": 4,
     "title": "Transfer Learning",
     "href": "PHASE%204%20-%20Deep%20Learning/4.7%20Transfer%20Learning/index.html",
-    "count": 11,
+    "count": 13,
     "topics": 5,
     "description": "Reuse pretrained knowledge and adapt it to a new task."
   },
@@ -131,7 +227,7 @@ window.STUDY_CHAPTERS = [
     "phase": 5,
     "title": "Word Embeddings",
     "href": "PHASE%205%20-%20Natural%20Language%20Processing%20%26%20Transformers/5.3%20Word%20Embeddings/index.html",
-    "count": 14,
+    "count": 16,
     "topics": 7,
     "description": "Understand how learned vectors capture word usage and contextual relationships."
   },
@@ -149,7 +245,7 @@ window.STUDY_CHAPTERS = [
     "phase": 5,
     "title": "Transformer Architecture (Master This)",
     "href": "PHASE%205%20-%20Natural%20Language%20Processing%20%26%20Transformers/5.5%20Transformer%20Architecture%20(Master%20This)/index.html",
-    "count": 24,
+    "count": 25,
     "topics": 12,
     "description": "Build intuition for attention, transformer blocks, and the three main architecture patterns."
   },
@@ -158,7 +254,7 @@ window.STUDY_CHAPTERS = [
     "phase": 5,
     "title": "Language Modeling",
     "href": "PHASE%205%20-%20Natural%20Language%20Processing%20%26%20Transformers/5.6%20Language%20Modeling/index.html",
-    "count": 12,
+    "count": 13,
     "topics": 6,
     "description": "Understand prediction objectives, token generation, sampling, and likelihood-based evaluation."
   },
@@ -176,8 +272,8 @@ window.STUDY_CHAPTERS = [
     "phase": 5,
     "title": "NLP Evaluation Metrics",
     "href": "PHASE%205%20-%20Natural%20Language%20Processing%20%26%20Transformers/5.8%20NLP%20Evaluation%20Metrics/index.html",
-    "count": 14,
-    "topics": 7,
+    "count": 15,
+    "topics": 8,
     "description": "Evaluate NLP outputs with suitable automatic metrics and clear human criteria."
   },
   {
@@ -194,8 +290,8 @@ window.STUDY_CHAPTERS = [
     "phase": 6,
     "title": "LLM Fundamentals",
     "href": "PHASE%206%20-%20Large%20Language%20Models%20%26%20AI%20Engineering/6.1%20LLM%20Fundamentals/index.html",
-    "count": 14,
-    "topics": 14,
+    "count": 28,
+    "topics": 17,
     "description": "Understand large-scale transformers, efficient attention, and how language models are trained."
   },
   {
@@ -213,7 +309,7 @@ window.STUDY_CHAPTERS = [
     "title": "Working with AI APIs",
     "href": "PHASE%206%20-%20Large%20Language%20Models%20%26%20AI%20Engineering/6.3%20Working%20with%20AI%20APIs/index.html",
     "count": 32,
-    "topics": 32,
+    "topics": 6,
     "description": "Compare provider request formats, tools, multimodal inputs, and local model workflows."
   },
   {
@@ -275,8 +371,8 @@ window.STUDY_CHAPTERS = [
     "phase": 7,
     "title": "LLM Orchestration Frameworks",
     "href": "PHASE%207%20-%20Multi-LLM%20Orchestration%20(Your%20Specialty)/7.5%20LLM%20Orchestration%20Frameworks/index.html",
-    "count": 29,
-    "topics": 29,
+    "count": 31,
+    "topics": 6,
     "description": "Compare chains, graphs, retrieval workflows, and multi-agent orchestration patterns."
   },
   {
@@ -503,5 +599,205 @@ window.STUDY_CHAPTERS = [
     "count": 4,
     "topics": 1,
     "description": "Distinguish video generation from understanding and evaluate temporal evidence."
+  },
+  {
+    "id": "12.1",
+    "phase": 12,
+    "title": "Data Management & Versioning",
+    "href": "PHASE%2012%20-%20MLOps%2C%20LLMOps%20%26%20Production%20Systems/12.1%20Data%20Management%20%26%20Versioning/index.html",
+    "count": 6,
+    "topics": 2
+  },
+  {
+    "id": "12.2",
+    "phase": 12,
+    "title": "Experiment Tracking",
+    "href": "PHASE%2012%20-%20MLOps%2C%20LLMOps%20%26%20Production%20Systems/12.2%20Experiment%20Tracking/index.html",
+    "count": 2,
+    "topics": 1
+  },
+  {
+    "id": "12.3",
+    "phase": 12,
+    "title": "Model Development & Training Infrastructure",
+    "href": "PHASE%2012%20-%20MLOps%2C%20LLMOps%20%26%20Production%20Systems/12.3%20Model%20Development%20%26%20Training%20Infrastructure/index.html",
+    "count": 5,
+    "topics": 1
+  },
+  {
+    "id": "12.4",
+    "phase": 12,
+    "title": "Model Evaluation & Testing",
+    "href": "PHASE%2012%20-%20MLOps%2C%20LLMOps%20%26%20Production%20Systems/12.4%20Model%20Evaluation%20%26%20Testing/index.html",
+    "count": 4,
+    "topics": 1
+  },
+  {
+    "id": "12.5",
+    "phase": 12,
+    "title": "Model Deployment & Serving",
+    "href": "PHASE%2012%20-%20MLOps%2C%20LLMOps%20%26%20Production%20Systems/12.5%20Model%20Deployment%20%26%20Serving/index.html",
+    "count": 17,
+    "topics": 3
+  },
+  {
+    "id": "12.6",
+    "phase": 12,
+    "title": "Containerization & Orchestration",
+    "href": "PHASE%2012%20-%20MLOps%2C%20LLMOps%20%26%20Production%20Systems/12.6%20Containerization%20%26%20Orchestration/index.html",
+    "count": 6,
+    "topics": 1
+  },
+  {
+    "id": "12.7",
+    "phase": 12,
+    "title": "Cloud Deployment",
+    "href": "PHASE%2012%20-%20MLOps%2C%20LLMOps%20%26%20Production%20Systems/12.7%20Cloud%20Deployment/index.html",
+    "count": 4,
+    "topics": 1
+  },
+  {
+    "id": "12.8",
+    "phase": 12,
+    "title": "Monitoring & Logging",
+    "href": "PHASE%2012%20-%20MLOps%2C%20LLMOps%20%26%20Production%20Systems/12.8%20Monitoring%20%26%20Logging/index.html",
+    "count": 6,
+    "topics": 1
+  },
+  {
+    "id": "12.9",
+    "phase": 12,
+    "title": "CI/CD for AI",
+    "href": "PHASE%2012%20-%20MLOps%2C%20LLMOps%20%26%20Production%20Systems/12.9%20CI-CD%20for%20AI/index.html",
+    "count": 5,
+    "topics": 1
+  },
+  {
+    "id": "12.10",
+    "phase": 12,
+    "title": "LLM Security & Safety",
+    "href": "PHASE%2012%20-%20MLOps%2C%20LLMOps%20%26%20Production%20Systems/12.10%20LLM%20Security%20%26%20Safety/index.html",
+    "count": 7,
+    "topics": 1
+  },
+  {
+    "id": "15.1",
+    "phase": 15,
+    "title": "Model Quantization",
+    "href": "PHASE%2015%20-%20Quantization%2C%20Optimization%20%26%20Efficiency/15.1%20Model%20Quantization/index.html",
+    "count": 7,
+    "topics": 1
+  },
+  {
+    "id": "15.2",
+    "phase": 15,
+    "title": "Inference Optimization",
+    "href": "PHASE%2015%20-%20Quantization%2C%20Optimization%20%26%20Efficiency/15.2%20Inference%20Optimization/index.html",
+    "count": 7,
+    "topics": 1
+  },
+  {
+    "id": "15.3",
+    "phase": 15,
+    "title": "Small Language Models (SLMs)",
+    "href": "PHASE%2015%20-%20Quantization%2C%20Optimization%20%26%20Efficiency/15.3%20Small%20Language%20Models%20(SLMs)/index.html",
+    "count": 5,
+    "topics": 1
+  },
+  {
+    "id": "15.4",
+    "phase": 15,
+    "title": "Knowledge Distillation",
+    "href": "PHASE%2015%20-%20Quantization%2C%20Optimization%20%26%20Efficiency/15.4%20Knowledge%20Distillation/index.html",
+    "count": 5,
+    "topics": 1
+  },
+  {
+    "id": "15.5",
+    "phase": 15,
+    "title": "Model Serving Efficiency",
+    "href": "PHASE%2015%20-%20Quantization%2C%20Optimization%20%26%20Efficiency/15.5%20Model%20Serving%20Efficiency/index.html",
+    "count": 6,
+    "topics": 1
+  },
+  {
+    "id": "16.1",
+    "phase": 16,
+    "title": "RL Fundamentals",
+    "href": "PHASE%2016%20-%20Reinforcement%20Learning%20for%20AI%20Engineers/16.1%20RL%20Fundamentals/index.html",
+    "count": 8,
+    "topics": 1
+  },
+  {
+    "id": "16.2",
+    "phase": 16,
+    "title": "Value-Based Methods",
+    "href": "PHASE%2016%20-%20Reinforcement%20Learning%20for%20AI%20Engineers/16.2%20Value-Based%20Methods/index.html",
+    "count": 3,
+    "topics": 1
+  },
+  {
+    "id": "16.3",
+    "phase": 16,
+    "title": "Policy-Based Methods",
+    "href": "PHASE%2016%20-%20Reinforcement%20Learning%20for%20AI%20Engineers/16.3%20Policy-Based%20Methods/index.html",
+    "count": 6,
+    "topics": 1
+  },
+  {
+    "id": "16.4",
+    "phase": 16,
+    "title": "RL for LLMs (RLHF & Beyond)",
+    "href": "PHASE%2016%20-%20Reinforcement%20Learning%20for%20AI%20Engineers/16.4%20RL%20for%20LLMs%20(RLHF%20%26%20Beyond)/index.html",
+    "count": 12,
+    "topics": 1
+  },
+  {
+    "id": "17.1",
+    "phase": 17,
+    "title": "AI Safety Fundamentals",
+    "href": "PHASE%2017%20-%20AI%20Ethics%2C%20Safety%20%26%20Governance/17.1%20AI%20Safety%20Fundamentals/index.html",
+    "count": 4,
+    "topics": 1
+  },
+  {
+    "id": "17.2",
+    "phase": 17,
+    "title": "Prompt Injection & Security",
+    "href": "PHASE%2017%20-%20AI%20Ethics%2C%20Safety%20%26%20Governance/17.2%20Prompt%20Injection%20%26%20Security/index.html",
+    "count": 3,
+    "topics": 1
+  },
+  {
+    "id": "17.3",
+    "phase": 17,
+    "title": "Bias & Fairness",
+    "href": "PHASE%2017%20-%20AI%20Ethics%2C%20Safety%20%26%20Governance/17.3%20Bias%20%26%20Fairness/index.html",
+    "count": 5,
+    "topics": 1
+  },
+  {
+    "id": "17.4",
+    "phase": 17,
+    "title": "Privacy & Data Governance",
+    "href": "PHASE%2017%20-%20AI%20Ethics%2C%20Safety%20%26%20Governance/17.4%20Privacy%20%26%20Data%20Governance/index.html",
+    "count": 5,
+    "topics": 1
+  },
+  {
+    "id": "17.5",
+    "phase": 17,
+    "title": "AI Transparency & Explainability",
+    "href": "PHASE%2017%20-%20AI%20Ethics%2C%20Safety%20%26%20Governance/17.5%20AI%20Transparency%20%26%20Explainability/index.html",
+    "count": 5,
+    "topics": 1
+  },
+  {
+    "id": "17.6",
+    "phase": 17,
+    "title": "Responsible AI in Production",
+    "href": "PHASE%2017%20-%20AI%20Ethics%2C%20Safety%20%26%20Governance/17.6%20Responsible%20AI%20in%20Production/index.html",
+    "count": 6,
+    "topics": 1
   }
 ];

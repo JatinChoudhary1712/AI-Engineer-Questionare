@@ -3,8 +3,8 @@
   'use strict';
   const root = new URL('.', document.currentScript.src);
   const data = window.RECALL_ROADMAP;
-  if (!data) return;
   const sheets = window.STUDY_CHAPTERS;
+  if (!data || !sheets) return;
   const questions = data.questions;
   const home = new URL('index.html', root);
   const current = sheets.find(c => decodeURIComponent(new URL(c.href, root).pathname) === decodeURIComponent(location.pathname));
@@ -33,6 +33,7 @@
     inference:'M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
     'inference-map':'M13 2 3 14h9l-1 8 10-12h-9l1-8z',
     'interview-experience':'M23 7l-7 5 7 5V7zM14 5H3a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z',
+    'digital-avatar':'M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z',
     menu:'M3 6h18M3 12h18M3 18h18', arrow:'M4 12h16m-6-6 6 6-6 6',chevron:'m9 5 7 7-7 7',
     panel:'M15 18l-6-6 6-6'
   };
@@ -53,7 +54,8 @@
   const questionURL = q => new URL((sheetById.get(q.chapterId)?.href||'')+'?view=reading#'+q.id,root).href;
   const sheetURL = s => new URL(s.href+'?view=reading',root).href;
   const load = (key,fallback) => {try {const value=JSON.parse(localStorage.getItem(key));return value&&typeof value==='object'&&!Array.isArray(value)?value:fallback;} catch{return fallback;}};
-  let reviewed=load('recall.reviewed.v1',{}), bookmarks=load('recall.bookmarks.v1',{}), projects=load('recall.projects.v1',{}), checklistDone=load('recall.checklist.v1',{}), inferenceDone=load('recall.inference.v1',{});
+  const loadProgress = key => {const values=load(key,{});return window.RecallQuestionProgress?.(values,questions) ?? values;};
+  let reviewed=loadProgress('recall.reviewed.v1'), bookmarks=loadProgress('recall.bookmarks.v1'), projects=load('recall.projects.v1',{}), checklistDone=load('recall.checklist.v1',{}), inferenceDone=load('recall.inference.v1',{});
   const notebookKey='recall.notebooks.v1',draftKey='recall.notebook-drafts.v1';
   let notebookEntries=load(notebookKey,{}), notebookDrafts=load(draftKey,{});
   const notebookTypes={
@@ -202,6 +204,14 @@
   };
   window.showToast=showToast;
   const save = (key,value) => {try{localStorage.setItem(key,JSON.stringify(value));}catch{announce.textContent='Your change works for this visit. Browser storage is unavailable.';}};
+  const savedQuestion = (chapter, position) => {
+    const list = qsByChapter.get(chapter) || [];
+    if (position.chapterId !== chapter) return;
+    const matchesText = q => q.text === position.question || `${q.text} Review Later` === position.question;
+    return (position.questionKey && list.find(q => q.key === position.questionKey || q.previousKey === position.questionKey))
+      || list.find(q => q.id === position.questionId && (!position.question || matchesText(q)))
+      || list.find(matchesText);
+  };
   const countDone = list => list.filter(q=>reviewed[q.key]===true).length;
   const percent = list => list.length?Math.round(countDone(list)/list.length*100):0;
   const badge = count => `<span class="availability ${count?'available':'upcoming'}">${count?'Available':'Coming Soon'}</span>`;
@@ -232,7 +242,7 @@
     ['Learning', [['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['checklist','Checklist']]],
     ['Projects & Engineering', [['projects','Projects'],['inference','Inference Engine'],['inference-map','LLM Inference P&S']]],
     ['Career', [['jobs','Job Websites'],['interview-experience','Interview Experience'],['interviews',notebookTypes.interviews.title]]],
-    ['Personal Space', [['bookmarks','Bookmarks'],['resources',notebookTypes.resources.title],['ux',notebookTypes.ux.title],['miscellaneous',notebookTypes.miscellaneous.title]]]
+    ['Personal Space', [['bookmarks','Bookmarks'],['resources',notebookTypes.resources.title],['ux',notebookTypes.ux.title],['digital-avatar','Digital Avatar'],['miscellaneous',notebookTypes.miscellaneous.title]]]
   ];
   const navItems=navGroups.flatMap(([,items])=>items);
   const inferenceWeeks=[
@@ -617,7 +627,7 @@
     updateNav('roadmap');
     topbarSection.innerHTML=`<span>Phase ${current.phase}</span><small>/</small><span>${esc(current.id)} ${esc(current.title)}</span>`;
     document.querySelectorAll('#questions details').forEach(detail=>{
-      const q=questions.find(q=>q.chapterId===current.id&&q.id===detail.id);if(!q)return;
+      const q=qsByChapter.get(current.id)?.find(q=>q.id===detail.id);if(!q)return;
       detail.querySelectorAll('.answer p').forEach(p=>{if(/^(Remember|One-liner|Takeaway):/i.test(p.textContent.trim()))p.classList.add('takeaway-line');});
       const btn=el('button','bookmark-button');btn.type='button';
       const sync=()=>{btn.textContent=bookmarks[q.key]?'Remove bookmark':'Bookmark';btn.setAttribute('aria-pressed',String(Boolean(bookmarks[q.key])));};
@@ -669,7 +679,7 @@
         if(cq.length){const a=el('a','primary-button',`Open learning sheet ${c.id} →`);a.href=sheetURL(sheets.find(s=>s.id===c.id));content.append(a);}else content.append(placeholder());
         if(c.lines.filter(l=>l.trim()).length)content.append(notes(c.lines,c.topics.length>0));
         for(const t of c.topics)content.append(topicRow(c,t));
-        if(c.supplements?.length){content.append(el('p','mapping-note','Additional sheet material · topic mapping needs review'));for(const t of c.supplements)content.append(topicRow(c,t));}
+        if(c.supplements?.length){content.append(el('p','mapping-note','Sheet topics'));for(const t of c.supplements)content.append(topicRow(c,t));}
         chapterDetail.append(content);body.append(chapterDetail);
       }return body;
   }
@@ -686,7 +696,7 @@
     const aside=el('aside','phase-learning-panel');aside.setAttribute('aria-label','Phase progress and navigation');
     const progress=el('section','phase-progress-panel');progress.innerHTML='<h2>Your progress</h2>';
     if(qs.length){progress.innerHTML+=`<strong class="phase-progress-value">${percent(qs)}%</strong><progress max="${qs.length}" value="${done}" aria-label="Phase questions reviewed"></progress><p>${done} of ${qs.length} questions reviewed</p>`;
-      let saved=load('recall.position.v1',{});const resume=available.find(s=>s.id===saved.chapterId)||available[0],question=questions.find(q=>q.chapterId===resume.id&&q.id===saved.questionId);
+      let saved=load('recall.position.v1',{});const resume=available.find(s=>s.id===saved.chapterId)||available[0],question=savedQuestion(resume.id,saved);
       const start=el('a','primary-button',question?'Continue learning →':'Start learning →');start.href=question?questionURL(question):sheetURL(resume);progress.append(start);
     }else progress.append(el('p','','Learning material for this phase is being prepared. Explore the chapter outlines below.'));
     aside.append(progress);
@@ -714,7 +724,7 @@
     const completedChapters=sheets.filter(s=>{const cq=questions.filter(q=>q.chapterId===s.id);return cq.length&&countDone(cq)===cq.length;}).length;
     let position=load('recall.position.v1',{}),last;try{last=localStorage.getItem('recall.last-chapter');}catch{}
     const resume=sheets.find(s=>s.id===(position.chapterId||last))||sheets[0];
-    const q=questions.find(q=>q.chapterId===resume.id&&q.id===position.questionId);const p=data.phases.find(p=>p.id===resume.phase);
+    const q=savedQuestion(resume.id,position);const p=data.phases.find(p=>p.id===resume.phase);
     const priorityPool=questions.filter(item=>item.chapterId===resume.id&&reviewed[item.key]!==true);
     const priorities=(priorityPool.length?priorityPool:questions.filter(item=>reviewed[item.key]!==true)).slice(0,3);
     main.innerHTML=`<div class="dashboard-header"><section class="dashboard-intro"><p class="greeting">Welcome back, Jatin</p><h1>AI Engineering Workspace</h1><p>Track mastery across 19 roadmap phases, active recall sheets, and interview prep.</p></section></div>
@@ -955,7 +965,7 @@
     }
     function draw(){
       const terms=text.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-      const found=questions.filter(q=>(view!=='revision'||reviewed[q.key]!==true)&&(view!=='bookmarks'||bookmarks[q.key])&&(!quickBookmarkedOnly||bookmarks[q.key])&&(!phase.value||String(q.phase)===phase.value)&&(!chapter.value||q.chapterId===chapter.value)&&(!topic.value||q.topicId===topic.value)&&(!review.value||(review.value==='done')===(reviewed[q.key]===true))&&terms.every(t=>(q.text+' '+q.sourceTopic).toLowerCase().includes(t)));
+      const found=questions.filter(q=>(view!=='revision'||reviewed[q.key]!==true)&&(view!=='bookmarks'||bookmarks[q.key])&&(!quickBookmarkedOnly||bookmarks[q.key])&&(!phase.value||String(q.phase)===phase.value)&&(!chapter.value||q.chapterId===chapter.value)&&(!topic.value||`${q.chapterId}:${q.sourceTopic}`===topic.value)&&(!review.value||(review.value==='done')===(reviewed[q.key]===true))&&terms.every(t=>(q.text+' '+q.sourceTopic).toLowerCase().includes(t)));
       const totalPages=Math.max(1,Math.ceil(found.length/pageSize));
       if(page>totalPages)page=totalPages;
       const slice=found.slice((page-1)*pageSize,page*pageSize);
@@ -976,8 +986,17 @@
       }
       drawPager(found.length,totalPages);
     }
-    phase.onchange=()=>{options(chapter,sheets.filter(s=>!phase.value||String(s.phase)===phase.value).map(s=>[s.id,s.id+' '+s.title]),'All chapters');options(topic,[],'All topics');page=1;draw();};phase.onchange();
-    chapter.onchange=()=>{const qs=questions.filter(q=>(!chapter.value||q.chapterId===chapter.value)&&(!phase.value||String(q.phase)===phase.value));const seen=new Map(qs.map(q=>[q.topicId,q.sourceTopic]));options(topic,[...seen],'All topics');page=1;draw();};chapter.onchange();
+    chapter.onchange=()=>{
+      const qs=questions.filter(q=>(!chapter.value||q.chapterId===chapter.value)&&(!phase.value||String(q.phase)===phase.value));
+      const groups=new Map(qs.map(q=>[`${q.chapterId}:${q.sourceTopic}`,q.sourceTopic]));
+      options(topic,[...groups],'All topics');
+      page=1;draw();
+    };
+    phase.onchange=()=>{
+      options(chapter,sheets.filter(s=>!phase.value||String(s.phase)===phase.value).map(s=>[s.id,s.id+' '+s.title]),'All chapters');
+      chapter.onchange();
+    };
+    phase.onchange();
     for(const control of [text,topic,review])control.addEventListener('input',()=>{page=1;draw();});main.append(filters,metaBar,list,pager);draw();
   }
   function projectPage(params){
@@ -1533,11 +1552,40 @@
     };
     renderExp();
   }
+  function digitalAvatarPage(){
+    const pdfUrl=new URL('Nobody%20Documentation.pdf',root).href;
+    const origUrl='https://lab.edizegemercan.com/posts/how-nobody-was-made/';
+    const head=el('div','section-head');
+    const titleWrap=el('div');
+    titleWrap.append(el('p','eyebrow','Personal Space'),el('h1','','Digital Avatar'),el('p','lead','Nobody Documentation — architecture, process, and technical breakdown.'));
+    const actions=el('div','');
+    actions.style.cssText='display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px;';
+    const openPdf=el('a','primary-button','Open PDF ↗');
+    openPdf.href=pdfUrl;openPdf.target='_blank';openPdf.rel='noopener noreferrer';
+    const dlPdf=el('a','outline-button','Download PDF');
+    dlPdf.href=pdfUrl;dlPdf.setAttribute('download','Nobody Documentation.pdf');
+    const origLink=el('a','outline-button','Original Documentation ↗');
+    origLink.href=origUrl;origLink.target='_blank';origLink.rel='noopener noreferrer';
+    actions.append(openPdf,dlPdf,origLink);
+    titleWrap.append(actions);
+    head.append(titleWrap);
+    const frameWrap=el('section','');
+    frameWrap.style.cssText='margin-top:16px;max-width:780px;border:1px solid var(--border,#e2e8f0);border-radius:12px;overflow:hidden;background:#ffffff;';
+    const iframe=el('iframe');
+    iframe.src=pdfUrl;
+    iframe.title='Nobody Documentation PDF';
+    iframe.style.cssText='width:100%;height:520px;min-height:400px;border:none;display:block;';
+    frameWrap.append(iframe);
+    const note=el('p','');
+    note.style.cssText='margin-top:10px;font-size:13px;opacity:0.8;';
+    note.innerHTML=`Source: <a href="${esc(origUrl)}" target="_blank" rel="noopener noreferrer">${esc(origUrl)}</a>`;
+    main.append(head,frameWrap,note);
+  }
   function render(){const params=new URL(location.href).searchParams;let view=params.get('page');if(!view)view=document.body.dataset.page||(document.body.dataset.phase?'roadmap':'overview');if(view!=='phase'&&!navItems.some(([k])=>k===view))view='overview';updateNav(view==='phase'?'roadmap':view);const sectionTitle=view==='phase'?'Roadmap Phase':navItems.find(([k])=>k===view)[1];topbarSection.innerHTML=`<span>Recall</span><small>/</small><span>${esc(sectionTitle)}</span>`;main.replaceChildren();main.classList.remove('resources-table-page','checklist-page','jobs-page','is-entering');void main.offsetWidth;main.classList.add('is-entering');document.title=sectionTitle+' | Recall';
-    if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='inference')inferencePage();else if(view==='inference-map')inferenceMapPage();else if(view==='checklist')checklistPage();else if(view==='jobs')jobsPage();else if(view==='interview-experience')interviewExperiencePage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
+    if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='inference')inferencePage();else if(view==='inference-map')inferenceMapPage();else if(view==='checklist')checklistPage();else if(view==='jobs')jobsPage();else if(view==='interview-experience')interviewExperiencePage();else if(view==='digital-avatar')digitalAvatarPage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
   }
   document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const dest=new URL(a.href);if(dest.origin===home.origin&&dest.pathname===home.pathname&&dest.searchParams.has('page')){e.preventDefault();history.pushState({},'',dest);closeDrawer();results.hidden=true;render();if(!dest.searchParams.has('topic')&&!dest.searchParams.has('project'))window.scrollTo(0,0);main.focus({preventScroll:true});}});
   window.addEventListener('popstate',render);
-  window.addEventListener('storage',e=>{if(e.key===notebookKey){notebookEntries=load(notebookKey,{});if(!Object.keys(notebookTypes).includes(new URL(location.href).searchParams.get('page')))render();return;}if(e.key===null||['recall.reviewed.v1','recall.bookmarks.v1','recall.projects.v1','recall.checklist.v1'].includes(e.key)){reviewed=load('recall.reviewed.v1',{});bookmarks=load('recall.bookmarks.v1',{});projects=load('recall.projects.v1',{});checklistDone=load('recall.checklist.v1',{});if(e.key===null){notebookEntries=load(notebookKey,{});notebookDrafts=load(draftKey,{});}syncBadges(false);render();}});
+  window.addEventListener('storage',e=>{if(e.key===notebookKey){notebookEntries=load(notebookKey,{});if(!Object.keys(notebookTypes).includes(new URL(location.href).searchParams.get('page')))render();return;}if(e.key===null||['recall.reviewed.v1','recall.bookmarks.v1','recall.projects.v1','recall.checklist.v1'].includes(e.key)){reviewed=loadProgress('recall.reviewed.v1');bookmarks=loadProgress('recall.bookmarks.v1');projects=load('recall.projects.v1',{});checklistDone=load('recall.checklist.v1',{});if(e.key===null){notebookEntries=load(notebookKey,{});notebookDrafts=load(draftKey,{});}syncBadges(false);render();}});
   render();
 })();

@@ -8,9 +8,12 @@
   const isChapter = Boolean(current && document.querySelector('#questions'));
   const activePhase = current ? current.phase : Number(document.body.dataset.phase) || null;
   const phaseURL = phase => {
-    const chapter = chapters.find(item => item.phase === phase);
-    return new URL(chapter.href.split('/')[0] + '/index.html', siteRoot).href;
+    const url = new URL('phase.html', siteRoot);
+    url.searchParams.set('phase', phase);
+    return url.href;
   };
+  const indexedQuestions = window.RECALL_ROADMAP?.questions;
+  const chapterQuestions = new Map(indexedQuestions?.filter(question => question.chapterId === current?.id).map(question => [question.id, question]));
   const storageKey = 'recall.reviewed.v1';
   let reviewed = {};
   let lastChapter = null;
@@ -18,7 +21,7 @@
   let storageFailed = false;
   try {
     const stored = JSON.parse(localStorage.getItem(storageKey) || '{}');
-    if (stored && typeof stored === 'object' && !Array.isArray(stored)) reviewed = stored;
+    if (stored && typeof stored === 'object' && !Array.isArray(stored)) reviewed = window.RecallQuestionProgress?.(stored, indexedQuestions) ?? stored;
     lastChapter = localStorage.getItem('recall.last-chapter');
     const position = JSON.parse(localStorage.getItem('recall.position.v1') || 'null');
     if (position && typeof position === 'object' && typeof position.chapterId === 'string' && /^question-\d+$/.test(position.questionId)) lastPosition = position;
@@ -58,7 +61,9 @@
     return url.href;
   };
   const totalQuestions = chapters.reduce((sum, chapter) => sum + chapter.count, 0);
-  const countReviewed = chapter => Object.keys(reviewed).filter(key => reviewed[key] === true && key.startsWith(chapter.id + ':')).length;
+  const countReviewed = chapter => indexedQuestions
+    ? indexedQuestions.filter(question => question.chapterId === chapter.id && reviewed[question.key] === true).length
+    : Object.keys(reviewed).filter(key => reviewed[key] === true && key.startsWith(chapter.id + ':')).length;
   const totalReviewed = () => chapters.reduce((sum, chapter) => sum + Math.min(chapter.count, countReviewed(chapter)), 0);
   const progressElements = [];
   function progressBlock(chapter) {
@@ -93,7 +98,7 @@
     overview.append(icon('grid'), create('span', '', 'Your library'));
     if (!activePhase) overview.setAttribute('aria-current', 'page');
     nav.append(overview);
-    const phaseLabels = {3: 'Machine learning', 4: 'Deep learning', 5: 'NLP & transformers', 6: 'LLMs & AI engineering', 7: 'Multi-LLM orchestration', 8: 'RAG & vector databases', 9: 'AI agents & agentic systems', 11: 'Generative AI beyond text'};
+    const phaseLabels = {3: 'Machine learning', 4: 'Deep learning', 5: 'NLP & transformers', 6: 'LLMs & AI engineering', 7: 'Multi-LLM orchestration', 8: 'RAG & vector databases', 9: 'AI agents & agentic systems', 10: 'Fine-tuning & model customization', 11: 'Generative AI beyond text', 12: 'MLOps & production systems', 16: 'Reinforcement learning'};
     for (const phase of [...new Set(chapters.map(chapter => chapter.phase))]) {
       const group = create('details', 'sidebar-phase');
       group.dataset.phase = String(phase);
@@ -116,10 +121,6 @@
       group.append(children);
       nav.append(group);
     }
-    const upcoming = link('Phase 10 · Fine-tuning — Coming soon', new URL('PHASE%2010%20-%20Fine-Tuning%20%26%20Model%20Customization/index.html', siteRoot).href, 'sidebar-home');
-    if (activePhase === 10) upcoming.setAttribute('aria-current', 'page');
-    const laterPhase = [...nav.children].find(element => Number(element.dataset.phase) > 10);
-    nav.insertBefore(upcoming, laterPhase || null);
     return nav;
   }
   document.body.classList.add('guided-ui', isChapter ? 'study-page' : 'library-page');
@@ -229,7 +230,7 @@
   hero.querySelector('h1').before(breadcrumbs);
   const eyebrow = create('p', 'study-eyebrow', `Phase ${current.phase} / Chapter ${current.id}`);
   hero.querySelector('h1').before(eyebrow);
-  hero.append(create('p', 'study-description', current.description));
+  if (current.description) hero.append(create('p', 'study-description', current.description));
   const overview = create('div', 'chapter-overview');
   overview.append(create('span', '', `${current.count} questions`));
   if (current.topics > 1) overview.append(create('span', '', `${current.topics} topics`));
@@ -324,9 +325,12 @@
   for (const detail of document.querySelectorAll('#questions details')) {
     const summary = detail.querySelector('summary');
     const number = summary.querySelector('.q-number').textContent;
-    const question = summary.children[1].textContent;
-    const key = `${current.id}:${hash(question)}`;
     detail.id = `question-${number}`;
+    const indexed = chapterQuestions.get(detail.id);
+    const renderedText = summary.children[1].textContent;
+    const matchesIndex = indexed && (indexed.text === renderedText || `${indexed.text} Review Later` === renderedText);
+    const question = matchesIndex ? indexed.text : renderedText;
+    const key = matchesIndex ? indexed.key : `${current.id}:${hash(renderedText)}`;
     const badge = create('span', 'reviewed-label', 'Reviewed');
     summary.append(badge);
     const actions = create('div', 'review-actions');
@@ -376,7 +380,7 @@
   empty.textContent = current.topics === 1 ? 'No matching questions. Try a shorter search.' : 'No matching questions. Try a shorter search or choose All topics.';
   window.addEventListener('storage', event => {
     if (event.key !== storageKey) return;
-    try { const value = JSON.parse(event.newValue || '{}'); if (value && typeof value === 'object' && !Array.isArray(value)) { reviewed = value; syncReviewControls(); } } catch { /* Keep the current session state for malformed storage. */ }
+    try { const value = JSON.parse(event.newValue || '{}'); if (value && typeof value === 'object' && !Array.isArray(value)) { reviewed = window.RecallQuestionProgress?.(value, indexedQuestions) ?? value; syncReviewControls(); } } catch { /* Keep the current session state for malformed storage. */ }
   });
   if (typeof ResizeObserver !== 'undefined') {
     const resize = new ResizeObserver(entries => {
@@ -436,7 +440,29 @@
       filterGroup.append(b);
       return b;
     });
-    readerTools.append(filterGroup, controls.querySelector('#toggle-all-sections'));
+    let toggleAll = controls.querySelector('#toggle-all-sections');
+    if (!toggleAll) {
+      toggleAll = create('button', '', 'Expand all');
+      toggleAll.id = 'toggle-all-sections';
+      toggleAll.type = 'button';
+      toggleAll.setAttribute('aria-controls', reader.id);
+      const visibleQuestions = () => [...catalogue.querySelectorAll('details')].filter(detail => !detail.hidden);
+      const syncToggle = () => {
+        const visible = visibleQuestions();
+        toggleAll.textContent = visible.length && visible.every(detail => detail.open) ? 'Collapse all' : 'Expand all';
+        toggleAll.disabled = !visible.length;
+      };
+      toggleAll.addEventListener('click', () => {
+        const visible = visibleQuestions();
+        const open = !visible.every(detail => detail.open);
+        for (const detail of visible) detail.open = open;
+        syncToggle();
+      });
+      catalogue.addEventListener('toggle', syncToggle, true);
+      new MutationObserver(syncToggle).observe(catalogue, {subtree: true, attributes: true, attributeFilter: ['hidden']});
+      controls.querySelector('.actions')?.remove();
+    }
+    readerTools.append(filterGroup, toggleAll);
     reader.prepend(readerTools);
     const viewNav = create('nav', 'view-switcher');
     viewNav.setAttribute('aria-label', 'Chapter views');
@@ -530,12 +556,17 @@
     main.append(viewNav, indexView, reader, focusView);
 
     let mode = 'reading';
-    let index = Math.max(0, records.findIndex(item => lastPosition && lastPosition.chapterId === current.id && item.detail.id === lastPosition.questionId));
+    const saved = lastPosition?.chapterId === current.id ? lastPosition : null;
+    const savedQuestion = saved && ((saved.questionKey && records.find(item => item.key === saved.questionKey || chapterQuestions.get(item.detail.id)?.previousKey === saved.questionKey))
+      || records.find(item => item.detail.id === saved.questionId && (!saved.question || [item.question, `${item.question} Review Later`].includes(saved.question)))
+      || records.find(item => [item.question, `${item.question} Review Later`].includes(saved.question)));
+    let index = Math.max(0, records.indexOf(savedQuestion));
     let borrowed = null;
+    let readingTarget = null;
     // Start with answers hidden. Explicit question links open only their target.
     for (const item of records) item.detail.open = false;
     const savePosition = item => {
-      lastPosition = {chapterId: current.id, questionId: item.detail.id, question: item.question, topic: item.topic.querySelector('h2').textContent.replace(/^\d+\s*/, '').trim()};
+      lastPosition = {chapterId: current.id, questionId: item.detail.id, questionKey: item.key, question: item.question, topic: item.topic.querySelector('h2').textContent.replace(/^\d+\s*/, '').trim()};
       try {
         localStorage.setItem('recall.last-chapter', current.id);
         localStorage.setItem('recall.position.v1', JSON.stringify(lastPosition));
@@ -586,6 +617,7 @@
     }
     function show(view, at = null, focus = false) {
       restoreAnswer();
+      readingTarget = null;
       mode = view;
       if (at !== null) index = at;
       document.body.dataset.view = view;
@@ -612,10 +644,12 @@
           if (at !== null) {
             const item = records[index];
             item.detail.open = true;
+            readingTarget = item;
             requestAnimationFrame(() => {
-              if (mode !== 'reading') return;
-              item.detail.scrollIntoView({block: 'start'});
+              if (readingTarget !== item) return;
+              item.detail.scrollIntoView({block: 'start', behavior: 'instant'});
               if (focus) item.detail.querySelector('summary').focus({preventScroll: true});
+              readingTarget = null;
             });
           } else if (focus) { window.scrollTo(0, 0); main.focus({preventScroll: true}); }
         } else {
@@ -659,31 +693,33 @@
         review.click();
       }
     });
+    function rememberQuestion(at) {
+      index = at;
+      savePosition(records[at]);
+      for (const name of ['focus', 'reading']) viewLinks.get(name).href = urlFor(name, at).href;
+    }
     for (const [at, item] of records.entries()) {
       item.detail.querySelector('.review-actions').prepend(link('Focus on this question', '?view=focus#' + item.detail.id, 'secondary-link'));
       item.detail.querySelector('summary').addEventListener('click', () => {
-        if (mode === 'reading') { index = at; savePosition(item); }
+        if (mode === 'reading') rememberQuestion(at);
       });
-      item.button.addEventListener('click', () => { index = at; savePosition(item); });
+      item.button.addEventListener('click', () => rememberQuestion(at));
     }
     // Save the question actually reached while scrolling a long-form reader.
     let scrollPending = false;
     function rememberVisibleQuestion() {
       scrollPending = false;
-      if (mode !== 'reading') return;
-      let visible = null;
-      for (const item of records) {
+      if (mode !== 'reading' || readingTarget) return;
+      const viewportTop = 110;
+      const list = catalogue.getBoundingClientRect();
+      if (list.top >= viewportTop || list.bottom <= viewportTop) return;
+      const isVisible = item => {
         const rect = item.detail.getBoundingClientRect();
-        if (rect.bottom > 110 && rect.top < innerHeight) {
-          visible = item;
-          break;
-        }
-      }
-      if (visible && (!lastPosition || lastPosition.chapterId !== current.id || lastPosition.questionId !== visible.detail.id)) {
-        index = records.indexOf(visible);
-        savePosition(visible);
-        viewLinks.get('focus').href = urlFor('focus', index).href;
-      }
+        return !item.detail.hidden && rect.bottom > viewportTop && rect.top < innerHeight;
+      };
+      if (isVisible(records[index])) return;
+      const visible = records.findIndex(isVisible);
+      if (visible >= 0) rememberQuestion(visible);
     }
     window.addEventListener('scroll', () => {
       if (!scrollPending && mode === 'reading') { scrollPending = true; requestAnimationFrame(rememberVisibleQuestion); }
