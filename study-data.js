@@ -291,19 +291,19 @@ window.STUDY_CHAPTERS = [
   {
     "id": "8.1",
     "phase": 8,
-    "title": "Why RAG Exists",
+    "title": "RAG Fundamentals",
     "href": "PHASE%208%20-%20RAG%20%26%20Vector%20Databases/8.1%20Why%20RAG%20Exists/index.html",
-    "count": 5,
-    "topics": 5,
+    "count": 2,
+    "topics": 1,
     "description": "Connect changing private knowledge to generation without treating retrieval as a guarantee of truth."
   },
   {
     "id": "8.2",
     "phase": 8,
-    "title": "Embeddings Deep Dive",
+    "title": "Embeddings",
     "href": "PHASE%208%20-%20RAG%20%26%20Vector%20Databases/8.2%20Embeddings%20Deep%20Dive/index.html",
-    "count": 7,
-    "topics": 7,
+    "count": 5,
+    "topics": 1,
     "description": "Compare embedding spaces, model configuration, batching, dimensions, and similarity metrics."
   },
   {
@@ -311,8 +311,8 @@ window.STUDY_CHAPTERS = [
     "phase": 8,
     "title": "Chunking Strategies",
     "href": "PHASE%208%20-%20RAG%20%26%20Vector%20Databases/8.3%20Chunking%20Strategies/index.html",
-    "count": 7,
-    "topics": 7,
+    "count": 4,
+    "topics": 1,
     "description": "Create meaningful retrieval units with useful boundaries, overlap, and provenance."
   },
   {
@@ -320,53 +320,53 @@ window.STUDY_CHAPTERS = [
     "phase": 8,
     "title": "Vector Databases",
     "href": "PHASE%208%20-%20RAG%20%26%20Vector%20Databases/8.4%20Vector%20Databases/index.html",
-    "count": 15,
-    "topics": 15,
+    "count": 7,
+    "topics": 1,
     "description": "Compare vector search tools and learn indexing, filters, hybrid retrieval, isolation, and HNSW."
   },
   {
     "id": "8.5",
     "phase": 8,
-    "title": "RAG Pipeline Implementation",
+    "title": "RAG Pipeline & Evaluation",
     "href": "PHASE%208%20-%20RAG%20%26%20Vector%20Databases/8.5%20RAG%20Pipeline%20Implementation/index.html",
-    "count": 14,
-    "topics": 14,
+    "count": 10,
+    "topics": 2,
     "description": "Build and evaluate basic and advanced retrieval-augmented generation workflows."
   },
   {
     "id": "8.6",
     "phase": 8,
-    "title": "Production RAG Considerations",
+    "title": "Production RAG",
     "href": "PHASE%208%20-%20RAG%20%26%20Vector%20Databases/8.6%20Production%20RAG%20Considerations/index.html",
-    "count": 6,
-    "topics": 6,
+    "count": 5,
+    "topics": 1,
     "description": "Operate retrieval with safe updates, tenant isolation, caching, monitoring, and abstention."
   },
   {
     "id": "9.1",
     "phase": 9,
-    "title": "What Are AI Agents",
+    "title": "AI Agent Fundamentals",
     "href": "PHASE%209%20-%20AI%20Agents%20%26%20Agentic%20Systems/9.1%20What%20Are%20AI%20Agents/index.html",
-    "count": 5,
-    "topics": 5,
+    "count": 4,
+    "topics": 1,
     "description": "Distinguish agents from chains and design bounded decision-making loops."
   },
   {
     "id": "9.2",
     "phase": 9,
-    "title": "Agent Components",
+    "title": "Tools, Memory & Planning",
     "href": "PHASE%209%20-%20AI%20Agents%20%26%20Agentic%20Systems/9.2%20Agent%20Components/index.html",
-    "count": 17,
-    "topics": 17,
+    "count": 8,
+    "topics": 2,
     "description": "Combine tools, memory, and planning with clear execution and trust boundaries."
   },
   {
     "id": "9.3",
     "phase": 9,
-    "title": "Function Calling / Tool Use",
+    "title": "Function Calling & Tool Execution",
     "href": "PHASE%209%20-%20AI%20Agents%20%26%20Agentic%20Systems/9.3%20Function%20Calling%20-%20Tool%20Use/index.html",
-    "count": 14,
-    "topics": 14,
+    "count": 5,
+    "topics": 1,
     "description": "Understand provider tool-call contracts, validation, authorization, errors, and timeouts."
   },
   {
@@ -374,18 +374,72 @@ window.STUDY_CHAPTERS = [
     "phase": 9,
     "title": "Multi-Agent Systems",
     "href": "PHASE%209%20-%20AI%20Agents%20%26%20Agentic%20Systems/9.4%20Multi-Agent%20Systems/index.html",
-    "count": 13,
-    "topics": 13,
+    "count": 6,
+    "topics": 1,
     "description": "Coordinate specialist agents using explicit state, handoffs, verification, and limits."
   },
   {
     "id": "9.5",
     "phase": 9,
-    "title": "Agentic AI (AskAI Framework)",
+    "title": "Production Agentic Systems",
     "href": "PHASE%209%20-%20AI%20Agents%20%26%20Agentic%20Systems/9.5%20Agentic%20AI%20(AskAI%20Framework)/index.html",
-    "count": 14,
-    "topics": 14,
+    "count": 6,
+    "topics": 1,
     "description": "Build goal-directed systems with persistence, recovery, escalation, and auditable actions."
+  },
+  {
+    "id": "10.1",
+    "phase": 10,
+    "title": "Fine-Tuning Fundamentals",
+    "href": "PHASE%2010%20-%20Fine-Tuning%20%26%20Model%20Customization/10.1%20When%20to%20Fine-Tune/index.html",
+    "count": 3,
+    "topics": 1,
+    "description": "Understand when to fine-tune versus RAG or prompting, and compare full fine-tuning with PEFT."
+  },
+  {
+    "id": "10.2",
+    "phase": 10,
+    "title": "Full Fine-Tuning",
+    "href": "PHASE%2010%20-%20Fine-Tuning%20%26%20Model%20Customization/10.2%20Full%20Fine-Tuning/index.html",
+    "count": 4,
+    "topics": 1,
+    "description": "Walk through the end-to-end training pipeline, hyperparameters, failure modes, and APIs."
+  },
+  {
+    "id": "10.3",
+    "phase": 10,
+    "title": "Parameter-Efficient Fine-Tuning (PEFT)",
+    "href": "PHASE%2010%20-%20Fine-Tuning%20%26%20Model%20Customization/10.3%20Parameter-Efficient%20Fine-Tuning%20(PEFT)/index.html",
+    "count": 8,
+    "topics": 1,
+    "description": "Master LoRA, QLoRA, NF4 quantization, Prefix/Prompt Tuning, IA3, and VRAM estimation."
+  },
+  {
+    "id": "10.4",
+    "phase": 10,
+    "title": "Fine-Tuning Tools & Frameworks",
+    "href": "PHASE%2010%20-%20Fine-Tuning%20%26%20Model%20Customization/10.4%20Fine-Tuning%20Tools/index.html",
+    "count": 3,
+    "topics": 1,
+    "description": "Compare Transformers, PEFT, TRL, Unsloth, Axolotl, LLaMA-Factory, W&B, and MLflow."
+  },
+  {
+    "id": "10.5",
+    "phase": 10,
+    "title": "Dataset Preparation",
+    "href": "PHASE%2010%20-%20Fine-Tuning%20%26%20Model%20Customization/10.5%20Dataset%20Preparation/index.html",
+    "count": 5,
+    "topics": 1,
+    "description": "Prepare Alpaca, ShareGPT, and DPO datasets with cleaning, splitting, chat templates, and loss masking."
+  },
+  {
+    "id": "10.6",
+    "phase": 10,
+    "title": "Fine-Tuning Evaluation",
+    "href": "PHASE%2010%20-%20Fine-Tuning%20%26%20Model%20Customization/10.6%20Evaluation%20After%20Fine-Tuning/index.html",
+    "count": 5,
+    "topics": 1,
+    "description": "Evaluate fine-tuned models with BLEU, ROUGE, MMLU, HumanEval, MT-Bench, regression tests, and ROI."
   },
   {
     "id": "11.1",
@@ -393,7 +447,7 @@ window.STUDY_CHAPTERS = [
     "title": "Variational Autoencoders (VAEs)",
     "href": "PHASE%2011%20-%20Generative%20AI%20(Beyond%20Text)/11.1%20Variational%20Autoencoders%20(VAEs)/index.html",
     "count": 4,
-    "topics": 4,
+    "topics": 1,
     "description": "Learn probabilistic latent representations, VAE objectives, sampling, and their limitations."
   },
   {
@@ -401,8 +455,8 @@ window.STUDY_CHAPTERS = [
     "phase": 11,
     "title": "Generative Adversarial Networks (GANs)",
     "href": "PHASE%2011%20-%20Generative%20AI%20(Beyond%20Text)/11.2%20Generative%20Adversarial%20Networks%20(GANs)/index.html",
-    "count": 6,
-    "topics": 6,
+    "count": 3,
+    "topics": 1,
     "description": "Understand adversarial training, diversity failures, conditioning, and image-generation architectures."
   },
   {
@@ -410,17 +464,17 @@ window.STUDY_CHAPTERS = [
     "phase": 11,
     "title": "Diffusion Models",
     "href": "PHASE%2011%20-%20Generative%20AI%20(Beyond%20Text)/11.3%20Diffusion%20Models/index.html",
-    "count": 8,
-    "topics": 8,
+    "count": 7,
+    "topics": 1,
     "description": "Connect noise schedules, denoising, sampling, guidance, latent diffusion, and spatial control."
   },
   {
     "id": "11.4",
     "phase": 11,
-    "title": "Text-to-Image APIs",
+    "title": "Text-to-Image Generation",
     "href": "PHASE%2011%20-%20Generative%20AI%20(Beyond%20Text)/11.4%20Text-to-Image%20APIs/index.html",
-    "count": 6,
-    "topics": 6,
+    "count": 5,
+    "topics": 1,
     "description": "Design reproducible image-generation integrations and interpret historical model names correctly."
   },
   {
@@ -428,8 +482,8 @@ window.STUDY_CHAPTERS = [
     "phase": 11,
     "title": "Multimodal AI",
     "href": "PHASE%2011%20-%20Generative%20AI%20(Beyond%20Text)/11.5%20Multimodal%20AI/index.html",
-    "count": 7,
-    "topics": 7,
+    "count": 5,
+    "topics": 1,
     "description": "Compare vision-language representations, multimodal tasks, and evidence checks."
   },
   {
@@ -437,8 +491,8 @@ window.STUDY_CHAPTERS = [
     "phase": 11,
     "title": "Audio AI",
     "href": "PHASE%2011%20-%20Generative%20AI%20(Beyond%20Text)/11.6%20Audio%20AI/index.html",
-    "count": 5,
-    "topics": 5,
+    "count": 7,
+    "topics": 1,
     "description": "Build speech, synthesis, and music workflows with clear latency and voice-use boundaries."
   },
   {
@@ -447,7 +501,7 @@ window.STUDY_CHAPTERS = [
     "title": "Video AI",
     "href": "PHASE%2011%20-%20Generative%20AI%20(Beyond%20Text)/11.7%20Video%20AI/index.html",
     "count": 4,
-    "topics": 4,
+    "topics": 1,
     "description": "Distinguish video generation from understanding and evaluate temporal evidence."
   }
 ];

@@ -1,25 +1,25 @@
 const topics = [
   {
-    "title": "8.6 Production RAG Considerations",
+    "title": "8.7 — Production RAG",
     "questions": [
       [
-        "How do incremental indexing, document versioning, and deletion keep a RAG knowledge base synchronized?",
+        "How do incremental indexing and document versioning handle document additions, updates, and deletions?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do you implement secure multi-tenant RAG while enforcing document-level access permissions?",
+        "How do you implement multi-tenant data isolation and access control in a production RAG system?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do embedding caching, retrieval caching, and response caching reduce latency and cost?",
+        "How do embedding caching and query-result caching reduce latency and operational costs?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do you monitor retrieval quality, latency, token consumption, cache hit rates, and failures in production?",
+        "How do you monitor retrieval quality, latency, cache hit rates, and system performance in production?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How should a RAG system handle insufficient context, conflicting information, hallucinations, and retrieval failures?",
+        "How do you handle insufficient context, irrelevant retrieval, and hallucinations using confidence thresholds and fallback mechanisms?",
         "<p><em>Answer coming soon.</em></p>"
       ]
     ]

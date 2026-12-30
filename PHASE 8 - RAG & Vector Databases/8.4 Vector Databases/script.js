@@ -1,25 +1,33 @@
 const topics = [
   {
-    "title": "8.4 Vector Databases",
+    "title": "8.4 — Vector Databases",
     "questions": [
       [
-        "What is a vector database, and how does it index, store, and retrieve embeddings?",
+        "What is a vector database, and how does it store, index, and retrieve embeddings?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do exact nearest neighbor search, approximate nearest neighbor (ANN) search, and HNSW indexing work?",
+        "How do FAISS, Chroma, Pinecone, Weaviate, Qdrant, LanceDB, pgvector, MongoDB Atlas, and Supabase differ, and how do you choose the right one?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "What is the difference between semantic search, keyword search (BM25), hybrid search, and metadata-filtered search?",
+        "How does nearest-neighbor search work, and what is the difference between exact and approximate nearest-neighbor search (ANN)?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do namespaces, collections, and metadata filters support multi-tenant isolation?",
+        "What is HNSW indexing, and how does it enable efficient similarity search?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do you choose between FAISS, Chroma, Pinecone, Weaviate, Qdrant, LanceDB, pgvector, and other vector storage solutions?",
+        "What is metadata-filtered vector search, and how does it work?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "What is hybrid search, and how does it combine BM25 keyword search with semantic vector search?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "How do namespaces and collections work in vector databases?",
         "<p><em>Answer coming soon.</em></p>"
       ]
     ]

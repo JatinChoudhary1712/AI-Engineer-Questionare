@@ -1,17 +1,13 @@
 const topics = [
   {
-    "title": "8.1 Why RAG Exists",
+    "title": "8.1 — RAG Fundamentals",
     "questions": [
       [
-        "What is RAG, and how does it address LLM knowledge cutoffs, private data access, and hallucinations?",
+        "What is RAG, why do we need it, and how does it overcome knowledge cutoffs, hallucinations, and limitations in accessing private data?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How does RAG combine embedding-based retrieval with prompt-based generation?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is the difference between RAG and fine-tuning, and when should you use either or both?",
+        "How does RAG differ from fine-tuning, and when should you choose one over the other?",
         "<p><em>Answer coming soon.</em></p>"
       ]
     ]

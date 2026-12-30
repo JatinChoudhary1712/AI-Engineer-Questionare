@@ -1821,7 +1821,7 @@ window.RECALL_ROADMAP = {
         },
         {
           "id": "2.4",
-          "title": "2.4 Optimization (Important)",
+          "title": "2.4 Optimization",
           "topics": [
             {
               "id": "2.4-topic-0",
@@ -3795,7 +3795,27 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 14,
-          "sheetId": "6.1"
+          "sheetId": "6.1",
+          "supplements": [
+            {
+              "id": "6.1-supplement-14",
+              "title": "SFT vs RLHF vs Constitutional AI vs DPO (Quick Note)",
+              "lines": [],
+              "points": []
+            },
+            {
+              "id": "6.1-supplement-15",
+              "title": "SFT vs RLHF vs Constitutional AI vs DPO (Quick Note)",
+              "lines": [],
+              "points": []
+            },
+            {
+              "id": "6.1-supplement-16",
+              "title": "Scaling laws - model size, data, compute",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "6.2",
@@ -5771,7 +5791,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 15,
-          "sheetId": "8.4"
+          "sheetId": "8.4",
+          "supplements": [
+            {
+              "id": "8.4-supplement-0",
+              "title": "8.4 — Vector Databases",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "8.5",
@@ -5919,7 +5947,15 @@ window.RECALL_ROADMAP = {
             ""
           ],
           "pointSerial": 13,
-          "sheetId": "8.5"
+          "sheetId": "8.5",
+          "supplements": [
+            {
+              "id": "8.5-supplement-0",
+              "title": "8.5 — RAG Pipeline & Advanced Retrieval",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "8.6",
@@ -6832,7 +6868,16 @@ window.RECALL_ROADMAP = {
           "lines": [
             ""
           ],
-          "pointSerial": 8
+          "pointSerial": 8,
+          "sheetId": "10.1",
+          "supplements": [
+            {
+              "id": "10.1-supplement-0",
+              "title": "10.1 — Fine-Tuning Fundamentals",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "10.2",
@@ -6899,7 +6944,16 @@ window.RECALL_ROADMAP = {
             "- Hyperparameters: learning rate, epochs, batch size",
             ""
           ],
-          "pointSerial": 7
+          "pointSerial": 7,
+          "sheetId": "10.2",
+          "supplements": [
+            {
+              "id": "10.2-supplement-0",
+              "title": "10.2 — Full Fine-Tuning",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "10.3",
@@ -7032,7 +7086,16 @@ window.RECALL_ROADMAP = {
           "lines": [
             ""
           ],
-          "pointSerial": 12
+          "pointSerial": 12,
+          "sheetId": "10.3",
+          "supplements": [
+            {
+              "id": "10.3-supplement-0",
+              "title": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "10.4",
@@ -7099,7 +7162,16 @@ window.RECALL_ROADMAP = {
             "- **MLflow** - model versioning",
             ""
           ],
-          "pointSerial": 7
+          "pointSerial": 7,
+          "sheetId": "10.4",
+          "supplements": [
+            {
+              "id": "10.4-supplement-0",
+              "title": "10.4 — Fine-Tuning Tools & Frameworks",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "10.5",
@@ -7166,7 +7238,16 @@ window.RECALL_ROADMAP = {
             "- Data mixing strategies",
             ""
           ],
-          "pointSerial": 7
+          "pointSerial": 7,
+          "sheetId": "10.5",
+          "supplements": [
+            {
+              "id": "10.5-supplement-0",
+              "title": "10.5 — Dataset Preparation",
+              "lines": [],
+              "points": []
+            }
+          ]
         },
         {
           "id": "10.6",
@@ -7218,7 +7299,16 @@ window.RECALL_ROADMAP = {
             "",
             ""
           ],
-          "pointSerial": 5
+          "pointSerial": 5,
+          "sheetId": "10.6",
+          "supplements": [
+            {
+              "id": "10.6-supplement-0",
+              "title": "10.6 — Fine-Tuning Evaluation",
+              "lines": [],
+              "points": []
+            }
+          ]
         }
       ],
       "projects": [
@@ -11612,7 +11702,7 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.3",
       "phase": 3,
       "id": "question-17",
-      "key": "3.3:adab01",
+      "key": "3.3:17izf5p",
       "text": "What is AdaBoost, and how does it differ from Gradient Boosting?",
       "sourceTopic": "Gradient boosting - XGBoost and LightGBM",
       "topicId": "3.3-point-2"
@@ -11765,6 +11855,24 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-03",
+      "key": "3.4:1ehsow9",
+      "text": "What are the different K-Means centroid update modes (Batch, Online, Mini-Batch)?",
+      "sourceTopic": "K-Means clustering",
+      "topicId": "3.4-point-0"
+    },
+    {
+      "chapterId": "3.4",
+      "phase": 3,
+      "id": "question-04",
+      "key": "3.4:1rfy34a",
+      "text": "How is the distance between a data point and a centroid calculated in K-Means?",
+      "sourceTopic": "K-Means clustering",
+      "topicId": "3.4-point-0"
+    },
+    {
+      "chapterId": "3.4",
+      "phase": 3,
+      "id": "question-05",
       "key": "3.4:zyredy",
       "text": "Can you calculate one K-Means update?",
       "sourceTopic": "K-Means clustering",
@@ -11773,7 +11881,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "3.4",
       "phase": 3,
-      "id": "question-04",
+      "id": "question-06",
       "key": "3.4:1x8vzi0",
       "text": "How do I choose K?",
       "sourceTopic": "K-Means clustering",
@@ -11782,7 +11890,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "3.4",
       "phase": 3,
-      "id": "question-05",
+      "id": "question-07",
       "key": "3.4:1howqoj",
       "text": "Why do feature scale and distance matter for K-Means?",
       "sourceTopic": "K-Means clustering",
@@ -11791,7 +11899,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "3.4",
       "phase": 3,
-      "id": "question-06",
+      "id": "question-08",
       "key": "3.4:1r9sv7g",
       "text": "When does K-Means struggle?",
       "sourceTopic": "K-Means clustering",
@@ -11800,7 +11908,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "3.4",
       "phase": 3,
-      "id": "question-07",
+      "id": "question-09",
       "key": "3.4:yh8oq6",
       "text": "How do I fit K-Means and inspect its centroids in Python?",
       "sourceTopic": "K-Means clustering",
@@ -11809,7 +11917,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "3.4",
       "phase": 3,
-      "id": "question-08",
+      "id": "question-10",
       "key": "3.4:c2p62w",
       "text": "What is DBSCAN, and how does it discover clusters?",
       "sourceTopic": "DBSCAN",
@@ -11818,7 +11926,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "3.4",
       "phase": 3,
-      "id": "question-09",
+      "id": "question-11",
       "key": "3.4:1ixpoq1",
       "text": "What do eps and min_samples mean?",
       "sourceTopic": "DBSCAN",
@@ -11827,7 +11935,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "3.4",
       "phase": 3,
-      "id": "question-10",
+      "id": "question-12",
       "key": "3.4:24r9cd",
       "text": "What is the difference between core, border, and noise points?",
       "sourceTopic": "DBSCAN",
@@ -11836,7 +11944,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "3.4",
       "phase": 3,
-      "id": "question-11",
+      "id": "question-13",
       "key": "3.4:2khqiv",
       "text": "Can you work through a DBSCAN neighborhood example?",
       "sourceTopic": "DBSCAN",
@@ -11845,7 +11953,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "3.4",
       "phase": 3,
-      "id": "question-12",
+      "id": "question-14",
       "key": "3.4:1k8cnmh",
       "text": "What happens if eps is too small or too large?",
       "sourceTopic": "DBSCAN",
@@ -11854,45 +11962,27 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "3.4",
       "phase": 3,
-      "id": "question-13",
-      "key": "3.4:bg269x",
-      "text": "How do scaling and high-dimensional embeddings affect DBSCAN?",
-      "sourceTopic": "DBSCAN",
-      "topicId": "3.4-point-1"
-    },
-    {
-      "chapterId": "3.4",
-      "phase": 3,
-      "id": "question-14",
-      "key": "3.4:15dyjve",
-      "text": "How do I identify DBSCAN clusters and noise in Python?",
-      "sourceTopic": "DBSCAN",
-      "topicId": "3.4-point-1"
-    },
-    {
-      "chapterId": "3.4",
-      "phase": 3,
       "id": "question-15",
-      "key": "3.4:1xnhm4u",
-      "text": "What is PCA, and how does it reduce dimensions?",
-      "sourceTopic": "PCA - dimensionality reduction and embeddings",
-      "topicId": "3.4-point-2"
+      "key": "3.4:7tf2qj",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do scaling and high-dimensional embeddings affect DBSCAN?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "sourceTopic": "DBSCAN",
+      "topicId": "3.4-point-1"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-16",
-      "key": "3.4:7bcdw9",
-      "text": "How is a point projected onto principal components?",
-      "sourceTopic": "PCA - dimensionality reduction and embeddings",
-      "topicId": "3.4-point-2"
+      "key": "3.4:1jujl76",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I identify DBSCAN clusters and noise in Python?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "sourceTopic": "DBSCAN",
+      "topicId": "3.4-point-1"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-17",
-      "key": "3.4:1szbang",
-      "text": "Can you show a simple PCA projection?",
+      "key": "3.4:8t3ksu",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">What is PCA, and how does it reduce dimensions?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
       "topicId": "3.4-point-2"
     },
@@ -11900,8 +11990,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-18",
-      "key": "3.4:guvlwm",
-      "text": "How do I choose the number of PCA components?",
+      "key": "3.4:1m2xb03",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How is a point projected onto principal components?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
       "topicId": "3.4-point-2"
     },
@@ -11909,8 +11999,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-19",
-      "key": "3.4:1tys8cv",
-      "text": "Should I standardize features before PCA?",
+      "key": "3.4:1rzfpu4",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Can you show a simple PCA projection?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
       "topicId": "3.4-point-2"
     },
@@ -11918,8 +12008,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-20",
-      "key": "3.4:grd9nz",
-      "text": "How does PCA compress embeddings, and what can be lost?",
+      "key": "3.4:q6yutq",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I choose the number of PCA components?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
       "topicId": "3.4-point-2"
     },
@@ -11927,8 +12017,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-21",
-      "key": "3.4:g5shsv",
-      "text": "How do I fit PCA and reuse the projection for new embeddings?",
+      "key": "3.4:d8hv9l",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Should I standardize features before PCA?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "PCA - dimensionality reduction and embeddings",
       "topicId": "3.4-point-2"
     },
@@ -11936,26 +12026,26 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-22",
-      "key": "3.4:19g72kp",
-      "text": "Why use t-SNE or UMAP to visualize high-dimensional embeddings?",
-      "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
-      "topicId": "3.4-point-3"
+      "key": "3.4:1odja5",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How does PCA compress embeddings, and what can be lost?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "sourceTopic": "PCA - dimensionality reduction and embeddings",
+      "topicId": "3.4-point-2"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-23",
-      "key": "3.4:1s1q0g7",
-      "text": "What does UMAP do differently from PCA?",
-      "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
-      "topicId": "3.4-point-3"
+      "key": "3.4:u2lgxh",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I fit PCA and reuse the projection for new embeddings?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "sourceTopic": "PCA - dimensionality reduction and embeddings",
+      "topicId": "3.4-point-2"
     },
     {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-24",
-      "key": "3.4:18di2q1",
-      "text": "What does t-SNE perplexity control?",
+      "key": "3.4:y7vlcz",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Why use t-SNE or UMAP to visualize high-dimensional embeddings?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
       "topicId": "3.4-point-3"
     },
@@ -11963,8 +12053,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-25",
-      "key": "3.4:njwf6b",
-      "text": "What do UMAP n_neighbors, min_dist, and metric control?",
+      "key": "3.4:a52gh",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">What does UMAP do differently from PCA?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
       "topicId": "3.4-point-3"
     },
@@ -11972,8 +12062,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-26",
-      "key": "3.4:aaxx7",
-      "text": "Should I use PCA, t-SNE, or UMAP for new incoming embeddings?",
+      "key": "3.4:1021wuz",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">What does t-SNE perplexity control?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
       "topicId": "3.4-point-3"
     },
@@ -11981,8 +12071,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-27",
-      "key": "3.4:10bpj94",
-      "text": "Can I treat separated islands in a 2D plot as proven clusters?",
+      "key": "3.4:1bkrhxd",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">What do UMAP n_neighbors, min_dist, and metric control?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
       "topicId": "3.4-point-3"
     },
@@ -11990,8 +12080,26 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.4",
       "phase": 3,
       "id": "question-28",
-      "key": "3.4:t7q7xv",
-      "text": "How do I plot the same high-dimensional vectors with t-SNE and UMAP?",
+      "key": "3.4:1dbhuth",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Should I use PCA, t-SNE, or UMAP for new incoming embeddings?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
+      "topicId": "3.4-point-3"
+    },
+    {
+      "chapterId": "3.4",
+      "phase": 3,
+      "id": "question-29",
+      "key": "3.4:1hl0ly4",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Can I treat separated islands in a 2D plot as proven clusters?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
+      "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
+      "topicId": "3.4-point-3"
+    },
+    {
+      "chapterId": "3.4",
+      "phase": 3,
+      "id": "question-30",
+      "key": "3.4:koppsl",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I plot the same high-dimensional vectors with t-SNE and UMAP?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "t-SNE / UMAP - high-dimensional embedding visualization",
       "topicId": "3.4-point-3"
     },
@@ -12026,8 +12134,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-04",
-      "key": "3.5:e5ed4p",
-      "text": "How many model fits does a grid search require?",
+      "key": "3.5:1szsybn",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How many model fits does a grid search require?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Grid search and random search",
       "topicId": "3.5-point-0"
     },
@@ -12044,8 +12152,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-06",
-      "key": "3.5:4yy0w2",
-      "text": "Which data should tuning use, and how do I avoid leakage?",
+      "key": "3.5:htss7q",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Which data should tuning use, and how do I avoid leakage?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Grid search and random search",
       "topicId": "3.5-point-0"
     },
@@ -12053,8 +12161,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-07",
-      "key": "3.5:2g9oh6",
-      "text": "How do I run grid search and random search in scikit-learn?",
+      "key": "3.5:1chi78q",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I run grid search and random search in scikit-learn?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Grid search and random search",
       "topicId": "3.5-point-0"
     },
@@ -12152,8 +12260,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-18",
-      "key": "3.5:1wgkwv0",
-      "text": "How many updates occur for 1,000 examples, batch size 128, and 10 epochs?",
+      "key": "3.5:1w56a4g",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How many updates occur for 1,000 examples, batch size 128, and 10 epochs?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Learning rate, batch size, epochs, and layers",
       "topicId": "3.5-point-2"
     },
@@ -12161,8 +12269,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-19",
-      "key": "3.5:yabtg4",
-      "text": "Why search learning rates on a logarithmic scale?",
+      "key": "3.5:1w3vvn8",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Why search learning rates on a logarithmic scale?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Learning rate, batch size, epochs, and layers",
       "topicId": "3.5-point-2"
     },
@@ -12170,8 +12278,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-20",
-      "key": "3.5:t2s92k",
-      "text": "Why should batch size and learning rate be tuned together?",
+      "key": "3.5:nvifbs",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Why should batch size and learning rate be tuned together?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Learning rate, batch size, epochs, and layers",
       "topicId": "3.5-point-2"
     },
@@ -12179,8 +12287,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-21",
-      "key": "3.5:gpuxtd",
-      "text": "How should maximum epochs interact with hyperparameter tuning?",
+      "key": "3.5:1gbtfuf",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How should maximum epochs interact with hyperparameter tuning?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Learning rate, batch size, epochs, and layers",
       "topicId": "3.5-point-2"
     },
@@ -12197,8 +12305,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-23",
-      "key": "3.5:822mo0",
-      "text": "Why monitor validation loss rather than only training loss?",
+      "key": "3.5:16cy1qc",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Why monitor validation loss rather than only training loss?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Early stopping",
       "topicId": "3.5-point-3"
     },
@@ -12206,8 +12314,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-24",
-      "key": "3.5:novuii",
-      "text": "What do patience, min_delta, and mode mean?",
+      "key": "3.5:lmz9h6",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">What do patience, min_delta, and mode mean?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Early stopping",
       "topicId": "3.5-point-3"
     },
@@ -12215,8 +12323,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-25",
-      "key": "3.5:176kp1d",
-      "text": "When would patience = 2 stop this validation-loss sequence?",
+      "key": "3.5:1ww8b1v",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">When would patience = 2 stop this validation-loss sequence?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Early stopping",
       "topicId": "3.5-point-3"
     },
@@ -12224,8 +12332,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-26",
-      "key": "3.5:1pgbwds",
-      "text": "Why restore the best weights instead of keeping the final weights?",
+      "key": "3.5:1shvgto",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">Why restore the best weights instead of keeping the final weights?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Early stopping",
       "topicId": "3.5-point-3"
     },
@@ -12233,8 +12341,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-27",
-      "key": "3.5:19airns",
-      "text": "How is early stopping different from reducing the learning rate?",
+      "key": "3.5:1o6e58s",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How is early stopping different from reducing the learning rate?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Early stopping",
       "topicId": "3.5-point-3"
     },
@@ -12242,8 +12350,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "3.5",
       "phase": 3,
       "id": "question-28",
-      "key": "3.5:140kknw",
-      "text": "How do I apply early stopping to a small Keras network?",
+      "key": "3.5:s1hid8",
+      "text": "<span style=\"color: #ff4d4f; font-weight: 600;\">How do I apply early stopping to a small Keras network?</span> <span style=\"display: inline-block; margin-left: 8px; padding: 2px 8px; font-size: 0.75em; font-weight: 600; color: #ff4d4f; background: rgba(255, 77, 79, 0.14); border: 1px solid rgba(255, 77, 79, 0.45); border-radius: 999px;\">Review Later</span>",
       "sourceTopic": "Early stopping",
       "topicId": "3.5-point-3"
     },
@@ -12269,6 +12377,15 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-03",
+      "key": "4.1:eaqh5o",
+      "text": "What is the difference between a perceptron and an artificial neuron?",
+      "sourceTopic": "Neuron, Perceptron, MLP",
+      "topicId": "4.1-point-0"
+    },
+    {
+      "chapterId": "4.1",
+      "phase": 4,
+      "id": "question-04",
       "key": "4.1:10rwe5x",
       "text": "What is a multilayer perceptron (MLP)?",
       "sourceTopic": "Neuron, Perceptron, MLP",
@@ -12277,7 +12394,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-04",
+      "id": "question-05",
       "key": "4.1:1iay3ms",
       "text": "What is the difference between an artificial neuron, a perceptron, and an MLP?",
       "sourceTopic": "Neuron, Perceptron, MLP",
@@ -12286,7 +12403,28 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-05",
+      "id": "question-06",
+      "key": "4.1:ztntfp",
+      "text": {
+        "text": "Why can a single perceptron not solve the XOR problem, and how does an MLP solve it?",
+        "reviewLater": true
+      },
+      "sourceTopic": "Neuron, Perceptron, MLP",
+      "topicId": "4.1-point-0"
+    },
+    {
+      "chapterId": "4.1",
+      "phase": 4,
+      "id": "question-07",
+      "key": "4.1:bkcr8q",
+      "text": "What are the 3 important things (core components) in Deep Learning?",
+      "sourceTopic": "Neuron, Perceptron, MLP",
+      "topicId": "4.1-point-0"
+    },
+    {
+      "chapterId": "4.1",
+      "phase": 4,
+      "id": "question-08",
       "key": "4.1:zhjz72",
       "text": "What are activation functions, and why are they needed in neural networks?",
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
@@ -12295,16 +12433,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-06",
-      "key": "4.1:wnlstu",
-      "text": "What is the mathematical intuition behind an activation function, and how does it introduce non-linearity?",
-      "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
-      "topicId": "4.1-point-1"
-    },
-    {
-      "chapterId": "4.1",
-      "phase": 4,
-      "id": "question-07",
+      "id": "question-09",
       "key": "4.1:1p3mnb3",
       "text": "What is the Sigmoid activation function, and what are its mathematical properties and limitations?",
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
@@ -12313,7 +12442,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-08",
+      "id": "question-10",
       "key": "4.1:pubsqp",
       "text": "What is the Tanh activation function, and how does it differ from Sigmoid?",
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
@@ -12322,7 +12451,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-09",
+      "id": "question-11",
       "key": "4.1:jwrnto",
       "text": "What is the ReLU activation function, how does it work, and what is the Dying ReLU problem?",
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
@@ -12331,7 +12460,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-10",
+      "id": "question-12",
       "key": "4.1:a4rkp5",
       "text": "What is Leaky ReLU, and how does it help with the Dying ReLU problem?",
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
@@ -12340,27 +12469,12 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-11",
-      "key": "4.1:16hulym",
-      "text": "What is GELU, and how does its behaviour differ from ReLU?",
-      "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
-      "topicId": "4.1-point-1"
-    },
-    {
-      "chapterId": "4.1",
-      "phase": 4,
-      "id": "question-12",
-      "key": "4.1:2962s2",
-      "text": "What is SwiGLU, and how does its gated mechanism work?",
-      "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
-      "topicId": "4.1-point-1"
-    },
-    {
-      "chapterId": "4.1",
-      "phase": 4,
       "id": "question-13",
-      "key": "4.1:158y8p6",
-      "text": "What is the vanishing gradient problem, and how do different activation functions contribute to it?",
+      "key": "4.1:ztntfp",
+      "text": {
+        "text": "What is GELU, and how does its behaviour differ from ReLU?",
+        "reviewLater": true
+      },
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
       "topicId": "4.1-point-1"
     },
@@ -12368,8 +12482,11 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-14",
-      "key": "4.1:hfz0ys",
-      "text": "How do Sigmoid, Tanh, ReLU, GELU, and SwiGLU compare?",
+      "key": "4.1:ztntfp-14",
+      "text": {
+        "text": "What is SwiGLU, and how does its gated mechanism work?",
+        "reviewLater": true
+      },
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
       "topicId": "4.1-point-1"
     },
@@ -12377,8 +12494,11 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-15",
-      "key": "4.1:lgjrn2",
-      "text": "Why are GELU and SwiGLU commonly used in modern Transformer architectures instead of traditional activation functions?",
+      "key": "4.1:ztntfp-15",
+      "text": {
+        "text": "How do Sigmoid, Tanh, ReLU, GELU, and SwiGLU compare?",
+        "reviewLater": true
+      },
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
       "topicId": "4.1-point-1"
     },
@@ -12404,6 +12524,18 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.1",
       "phase": 4,
       "id": "question-18",
+      "key": "4.1:ztntfp",
+      "text": {
+        "text": "Why are intermediate activations saved during the forward pass in training, and how does inference mode differ?",
+        "reviewLater": true
+      },
+      "sourceTopic": "Forward pass - how information flows",
+      "topicId": "4.1-point-2"
+    },
+    {
+      "chapterId": "4.1",
+      "phase": 4,
+      "id": "question-19",
       "key": "4.1:kvuau",
       "text": "What is backpropagation, and how do gradients flow backward through a neural network?",
       "sourceTopic": "Backpropagation - how gradients flow backward",
@@ -12412,7 +12544,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-19",
+      "id": "question-20",
       "key": "4.1:qhasfm",
       "text": "What is the difference between backpropagation and an optimizer?",
       "sourceTopic": "Backpropagation - how gradients flow backward",
@@ -12421,7 +12553,19 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-20",
+      "id": "question-21",
+      "key": "4.1:ztntfp",
+      "text": {
+        "text": "Why do we call zero_grad() before backward() in a training loop?",
+        "reviewLater": true
+      },
+      "sourceTopic": "Backpropagation - how gradients flow backward",
+      "topicId": "4.1-point-3"
+    },
+    {
+      "chapterId": "4.1",
+      "phase": 4,
+      "id": "question-22",
       "key": "4.1:lu55s0",
       "text": "What is weight initialization, and what are Xavier and He initialization?",
       "sourceTopic": "Weight initialization strategies",
@@ -12430,25 +12574,25 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-21",
-      "key": "4.1:1i84dab",
-      "text": "What is Xavier initialization?",
-      "sourceTopic": "Weight initialization strategies",
-      "topicId": "4.1-point-4"
-    },
-    {
-      "chapterId": "4.1",
-      "phase": 4,
-      "id": "question-22",
-      "key": "4.1:cj669",
-      "text": "What is He initialization?",
-      "sourceTopic": "Weight initialization strategies",
-      "topicId": "4.1-point-4"
-    },
-    {
-      "chapterId": "4.1",
-      "phase": 4,
       "id": "question-23",
+      "key": "4.1:vdr43z",
+      "text": "Why can't we initialize all weights in a neural network to zero (Symmetry Breaking)?",
+      "sourceTopic": "Weight initialization strategies",
+      "topicId": "4.1-point-4"
+    },
+    {
+      "chapterId": "4.1",
+      "phase": 4,
+      "id": "question-24",
+      "key": "4.1:9h71gb",
+      "text": "How do you choose between Xavier/Glorot and He/Kaiming initialization?",
+      "sourceTopic": "Weight initialization strategies",
+      "topicId": "4.1-point-4"
+    },
+    {
+      "chapterId": "4.1",
+      "phase": 4,
+      "id": "question-25",
       "key": "4.1:v36ao2",
       "text": "What are vanishing and exploding gradients, and how do they affect learning?",
       "sourceTopic": "Vanishing / exploding gradient problem",
@@ -12457,18 +12601,33 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-24",
-      "key": "4.1:1odgjha",
-      "text": "What is a vanishing gradient?",
+      "id": "question-26",
+      "key": "4.1:hsrbph",
+      "text": "What is the vanishing gradient problem, and what is its mathematical intuition?",
       "sourceTopic": "Vanishing / exploding gradient problem",
       "topicId": "4.1-point-5"
     },
     {
       "chapterId": "4.1",
       "phase": 4,
-      "id": "question-25",
-      "key": "4.1:p9co87",
-      "text": "What is an exploding gradient?",
+      "id": "question-27",
+      "key": "4.1:ztntfp",
+      "text": {
+        "text": "Why do vanishing and exploding gradients happen in deep networks?",
+        "reviewLater": true
+      },
+      "sourceTopic": "Vanishing / exploding gradient problem",
+      "topicId": "4.1-point-5"
+    },
+    {
+      "chapterId": "4.1",
+      "phase": 4,
+      "id": "question-28",
+      "key": "4.1:ztntfp-28",
+      "text": {
+        "text": "How do you fix vanishing and exploding gradients in practice?",
+        "reviewLater": true
+      },
       "sourceTopic": "Vanishing / exploding gradient problem",
       "topicId": "4.1-point-5"
     },
@@ -12620,6 +12779,15 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.3",
       "phase": 4,
       "id": "question-07",
+      "key": "4.3:1x3oys4",
+      "text": "What is a CNN architecture, and how do its layers work together?",
+      "sourceTopic": "CNN architectures: LeNet, AlexNet, VGG, ResNet",
+      "topicId": "4.3-point-2"
+    },
+    {
+      "chapterId": "4.3",
+      "phase": 4,
+      "id": "question-08",
       "key": "4.3:156xtbz",
       "text": "What are LeNet, AlexNet, VGG, and ResNet, and what is the main idea of each?",
       "sourceTopic": "CNN architectures: LeNet, AlexNet, VGG, ResNet",
@@ -12628,7 +12796,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.3",
       "phase": 4,
-      "id": "question-08",
+      "id": "question-09",
       "key": "4.3:1w2eoiw",
       "text": "What is LeNet?",
       "sourceTopic": "CNN architectures: LeNet, AlexNet, VGG, ResNet",
@@ -12637,7 +12805,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.3",
       "phase": 4,
-      "id": "question-09",
+      "id": "question-10",
       "key": "4.3:1qbnfon",
       "text": "What is AlexNet known for?",
       "sourceTopic": "CNN architectures: LeNet, AlexNet, VGG, ResNet",
@@ -12646,7 +12814,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.3",
       "phase": 4,
-      "id": "question-10",
+      "id": "question-11",
       "key": "4.3:6g6jjm",
       "text": "What is VGG's main design idea?",
       "sourceTopic": "CNN architectures: LeNet, AlexNet, VGG, ResNet",
@@ -12655,7 +12823,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.3",
       "phase": 4,
-      "id": "question-11",
+      "id": "question-12",
       "key": "4.3:1ipt5bh",
       "text": "What is ResNet's main design idea?",
       "sourceTopic": "CNN architectures: LeNet, AlexNet, VGG, ResNet",
@@ -12664,7 +12832,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.3",
       "phase": 4,
-      "id": "question-12",
+      "id": "question-13",
       "key": "4.3:1jub1qb",
       "text": "What is transfer learning with a pretrained CNN?",
       "sourceTopic": "Transfer learning with CNNs",
@@ -12673,7 +12841,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.3",
       "phase": 4,
-      "id": "question-13",
+      "id": "question-14",
       "key": "4.3:1o6cjex",
       "text": "What do you replace when adapting a pretrained CNN to new classes?",
       "sourceTopic": "Transfer learning with CNNs",
@@ -12682,7 +12850,16 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.3",
       "phase": 4,
-      "id": "question-14",
+      "id": "question-15",
+      "key": "4.3:12viask",
+      "text": "What are the major applications of CNNs?",
+      "sourceTopic": "Applications: image classification, object detection",
+      "topicId": "4.3-point-4"
+    },
+    {
+      "chapterId": "4.3",
+      "phase": 4,
+      "id": "question-16",
       "key": "4.3:1jwviuw",
       "text": "What are image classification and object detection, and how do their outputs differ?",
       "sourceTopic": "Applications: image classification, object detection",
@@ -12691,7 +12868,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.3",
       "phase": 4,
-      "id": "question-15",
+      "id": "question-17",
       "key": "4.3:108cddt",
       "text": "What is image classification?",
       "sourceTopic": "Applications: image classification, object detection",
@@ -12700,7 +12877,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.3",
       "phase": 4,
-      "id": "question-16",
+      "id": "question-18",
       "key": "4.3:179p9yw",
       "text": "What is object detection?",
       "sourceTopic": "Applications: image classification, object detection",
@@ -12746,6 +12923,15 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.4",
       "phase": 4,
       "id": "question-05",
+      "key": "4.4:eeljth",
+      "text": "What is a long-term dependency in sequence models?",
+      "sourceTopic": "Vanishing gradient in RNNs",
+      "topicId": "4.4-point-2"
+    },
+    {
+      "chapterId": "4.4",
+      "phase": 4,
+      "id": "question-06",
       "key": "4.4:1me3kte",
       "text": "Why do basic RNNs struggle with vanishing gradients and long-term dependencies?",
       "sourceTopic": "Vanishing gradient in RNNs",
@@ -12754,7 +12940,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-06",
+      "id": "question-07",
       "key": "4.4:qjnrv5",
       "text": "How do LSTMs and GRUs help with long-term dependencies?",
       "sourceTopic": "Vanishing gradient in RNNs",
@@ -12763,7 +12949,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-07",
+      "id": "question-08",
       "key": "4.4:jmijt5",
       "text": "What is an LSTM, and what do its cell state, forget gate, input gate, and output gate do?",
       "sourceTopic": "LSTM - cell state, forget/input/output gates",
@@ -12772,7 +12958,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-08",
+      "id": "question-09",
       "key": "4.4:tjv4y",
       "text": "What is the cell state in an LSTM?",
       "sourceTopic": "LSTM - cell state, forget/input/output gates",
@@ -12781,7 +12967,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-09",
+      "id": "question-10",
       "key": "4.4:eoiv41",
       "text": "What does the forget gate do in an LSTM?",
       "sourceTopic": "LSTM - cell state, forget/input/output gates",
@@ -12790,7 +12976,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-10",
+      "id": "question-11",
       "key": "4.4:f9r9ly",
       "text": "What does the input gate do in an LSTM?",
       "sourceTopic": "LSTM - cell state, forget/input/output gates",
@@ -12799,7 +12985,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-11",
+      "id": "question-12",
       "key": "4.4:1le6bmh",
       "text": "What does the output gate do in an LSTM?",
       "sourceTopic": "LSTM - cell state, forget/input/output gates",
@@ -12808,7 +12994,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-12",
+      "id": "question-13",
       "key": "4.4:18x2syf",
       "text": "What is a GRU, and how is it a simpler alternative to an LSTM?",
       "sourceTopic": "GRU - simpler LSTM alternative",
@@ -12817,7 +13003,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-13",
+      "id": "question-14",
       "key": "4.4:1d1a72l",
       "text": "What does the update gate do in a GRU?",
       "sourceTopic": "GRU - simpler LSTM alternative",
@@ -12826,7 +13012,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-14",
+      "id": "question-15",
       "key": "4.4:1sljtip",
       "text": "What does the reset gate do in a GRU?",
       "sourceTopic": "GRU - simpler LSTM alternative",
@@ -12835,7 +13021,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-15",
+      "id": "question-16",
       "key": "4.4:14hyc0e",
       "text": "What is a bidirectional RNN, and when is it useful?",
       "sourceTopic": "Bidirectional RNNs",
@@ -12844,7 +13030,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-16",
+      "id": "question-17",
       "key": "4.4:1s81988",
       "text": "Why does a bidirectional RNN need the full input context?",
       "sourceTopic": "Bidirectional RNNs",
@@ -12853,7 +13039,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-17",
+      "id": "question-18",
       "key": "4.4:14v4dks",
       "text": "What is a Seq2Seq model, and what do its encoder and decoder do?",
       "sourceTopic": "Seq2Seq: encoder + decoder",
@@ -12862,7 +13048,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-18",
+      "id": "question-19",
       "key": "4.4:10rbgzz",
       "text": "What does a Seq2Seq encoder do?",
       "sourceTopic": "Seq2Seq: encoder + decoder",
@@ -12871,7 +13057,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-19",
+      "id": "question-20",
       "key": "4.4:k3503n",
       "text": "What does a Seq2Seq decoder do?",
       "sourceTopic": "Seq2Seq: encoder + decoder",
@@ -12880,7 +13066,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-20",
+      "id": "question-21",
       "key": "4.4:j1053v",
       "text": "What is beam search, and how does it differ from choosing one word greedily at each step?",
       "sourceTopic": "Beam search decoding",
@@ -12889,7 +13075,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.4",
       "phase": 4,
-      "id": "question-21",
+      "id": "question-22",
       "key": "4.4:5afkpd",
       "text": "What is greedy decoding?",
       "sourceTopic": "Beam search decoding",
@@ -13286,6 +13472,24 @@ window.RECALL_ROADMAP = {
       "chapterId": "4.7",
       "phase": 4,
       "id": "question-10",
+      "key": "4.7:b7vy8v",
+      "text": "ELMo, ULMFiT, GPT-1, aur BERT kya hain?",
+      "sourceTopic": "ImageNet moment for NLP",
+      "topicId": "4.7-point-3"
+    },
+    {
+      "chapterId": "4.7",
+      "phase": 4,
+      "id": "question-11",
+      "key": "4.7:1a2pczy",
+      "text": "Ye saare models real-world mein kahan use hote hain?",
+      "sourceTopic": "ImageNet moment for NLP",
+      "topicId": "4.7-point-3"
+    },
+    {
+      "chapterId": "4.7",
+      "phase": 4,
+      "id": "question-12",
       "key": "4.7:t0gnzi",
       "text": "How do you use a pretrained HuggingFace model and tokenizer for a downstream task?",
       "sourceTopic": "Using HuggingFace pretrained models",
@@ -13294,7 +13498,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "4.7",
       "phase": 4,
-      "id": "question-11",
+      "id": "question-13",
       "key": "4.7:1pht4yo",
       "text": "Why must a tokenizer match the pretrained model?",
       "sourceTopic": "Using HuggingFace pretrained models",
@@ -13538,8 +13742,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "5.3",
       "phase": 5,
       "id": "question-03",
-      "key": "5.3:3f77ev",
-      "text": "What is Word2Vec, and how do CBOW and Skip-gram differ?",
+      "key": "5.3:ux26sw",
+      "text": "What is Word2Vec?",
       "sourceTopic": "Word2Vec - CBOW vs Skip-gram",
       "topicId": "5.3-point-1"
     },
@@ -13547,6 +13751,15 @@ window.RECALL_ROADMAP = {
       "chapterId": "5.3",
       "phase": 5,
       "id": "question-04",
+      "key": "5.3:14w8shp",
+      "text": "What is CBOW and Skip-gram?",
+      "sourceTopic": "Word2Vec - CBOW vs Skip-gram",
+      "topicId": "5.3-point-1"
+    },
+    {
+      "chapterId": "5.3",
+      "phase": 5,
+      "id": "question-05",
       "key": "5.3:i2irhh",
       "text": "Are Word2Vec vectors contextual embeddings?",
       "sourceTopic": "Word2Vec - CBOW vs Skip-gram",
@@ -13555,7 +13768,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.3",
       "phase": 5,
-      "id": "question-05",
+      "id": "question-06",
       "key": "5.3:17rip7x",
       "text": "What is GloVe?",
       "sourceTopic": "GloVe - global co-occurrence statistics",
@@ -13564,7 +13777,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.3",
       "phase": 5,
-      "id": "question-06",
+      "id": "question-07",
       "key": "5.3:acyeii",
       "text": "How does GloVe differ from Word2Vec at a basic level?",
       "sourceTopic": "GloVe - global co-occurrence statistics",
@@ -13573,7 +13786,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.3",
       "phase": 5,
-      "id": "question-07",
+      "id": "question-08",
       "key": "5.3:138n086",
       "text": "What is FastText's main idea for word embeddings?",
       "sourceTopic": "FastText - subword embeddings, handles OOV",
@@ -13582,7 +13795,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.3",
       "phase": 5,
-      "id": "question-08",
+      "id": "question-09",
       "key": "5.3:153yrfb",
       "text": "How can FastText represent an out-of-vocabulary word?",
       "sourceTopic": "FastText - subword embeddings, handles OOV",
@@ -13591,7 +13804,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.3",
       "phase": 5,
-      "id": "question-09",
+      "id": "question-10",
       "key": "5.3:19x2jmb",
       "text": "What does cosine similarity measure?",
       "sourceTopic": "Cosine similarity on embeddings",
@@ -13600,7 +13813,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.3",
       "phase": 5,
-      "id": "question-10",
+      "id": "question-11",
       "key": "5.3:sficxx",
       "text": "Does a high cosine similarity guarantee that two texts mean the same thing?",
       "sourceTopic": "Cosine similarity on embeddings",
@@ -13609,7 +13822,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.3",
       "phase": 5,
-      "id": "question-11",
+      "id": "question-12",
       "key": "5.3:1p6iiy7",
       "text": "What is a word-embedding analogy task?",
       "sourceTopic": "Analogy tasks: king - man + woman = queen",
@@ -13618,7 +13831,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.3",
       "phase": 5,
-      "id": "question-12",
+      "id": "question-13",
       "key": "5.3:1ejj5cb",
       "text": "Why should we treat embedding analogy results cautiously?",
       "sourceTopic": "Analogy tasks: king - man + woman = queen",
@@ -13627,7 +13840,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.3",
       "phase": 5,
-      "id": "question-13",
+      "id": "question-14",
       "key": "5.3:14tygf",
       "text": "How do static and contextual embeddings differ?",
       "sourceTopic": "Static vs contextual embeddings",
@@ -13636,7 +13849,16 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.3",
       "phase": 5,
-      "id": "question-14",
+      "id": "question-15",
+      "key": "5.3:co1qed",
+      "text": "How are static and contextual embeddings generated?",
+      "sourceTopic": "Static vs contextual embeddings",
+      "topicId": "5.3-point-6"
+    },
+    {
+      "chapterId": "5.3",
+      "phase": 5,
+      "id": "question-16",
       "key": "5.3:1i4f9dg",
       "text": "Why does context matter when representing an ambiguous word?",
       "sourceTopic": "Static vs contextual embeddings",
@@ -13943,6 +14165,15 @@ window.RECALL_ROADMAP = {
       "chapterId": "5.5",
       "phase": 5,
       "id": "question-22",
+      "key": "5.5:zj9xr7",
+      "text": "What is cross-attention?",
+      "sourceTopic": "Encoder-Decoder (T5-style) - seq2seq tasks",
+      "topicId": "5.5-point-10"
+    },
+    {
+      "chapterId": "5.5",
+      "phase": 5,
+      "id": "question-23",
       "key": "5.5:flnwsz",
       "text": "Why is an encoder-decoder model useful for translation or summarization?",
       "sourceTopic": "Encoder-Decoder (T5-style) - seq2seq tasks",
@@ -13951,7 +14182,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.5",
       "phase": 5,
-      "id": "question-23",
+      "id": "question-24",
       "key": "5.5:15px940",
       "text": "What is a causal attention mask?",
       "sourceTopic": "Causal masking in decoders",
@@ -13960,7 +14191,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.5",
       "phase": 5,
-      "id": "question-24",
+      "id": "question-25",
       "key": "5.5:frwur7",
       "text": "Why is causal masking needed when training positions are computed in parallel?",
       "sourceTopic": "Causal masking in decoders",
@@ -13979,6 +14210,15 @@ window.RECALL_ROADMAP = {
       "chapterId": "5.6",
       "phase": 5,
       "id": "question-02",
+      "key": "5.6:1tyw05u",
+      "text": "How do Greedy Decoding and Sampling differ?",
+      "sourceTopic": "P(next token | previous tokens)",
+      "topicId": "5.6-point-0"
+    },
+    {
+      "chapterId": "5.6",
+      "phase": 5,
+      "id": "question-03",
       "key": "5.6:1k0cm62",
       "text": "Is the next token always a complete word?",
       "sourceTopic": "P(next token | previous tokens)",
@@ -13987,7 +14227,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.6",
       "phase": 5,
-      "id": "question-03",
+      "id": "question-04",
       "key": "5.6:vueafx",
       "text": "What is autoregressive language modeling?",
       "sourceTopic": "Autoregressive language modeling",
@@ -13996,7 +14236,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.6",
       "phase": 5,
-      "id": "question-04",
+      "id": "question-05",
       "key": "5.6:rjefzu",
       "text": "How does an autoregressive model generate a sentence?",
       "sourceTopic": "Autoregressive language modeling",
@@ -14005,7 +14245,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.6",
       "phase": 5,
-      "id": "question-05",
+      "id": "question-06",
       "key": "5.6:ovaj2g",
       "text": "What is masked language modeling?",
       "sourceTopic": "Masked language modeling (MLM)",
@@ -14014,7 +14254,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.6",
       "phase": 5,
-      "id": "question-06",
+      "id": "question-07",
       "key": "5.6:91oc92",
       "text": "How is MLM different from autoregressive next-token training?",
       "sourceTopic": "Masked language modeling (MLM)",
@@ -14023,7 +14263,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.6",
       "phase": 5,
-      "id": "question-07",
+      "id": "question-08",
       "key": "5.6:1a0p7ni",
       "text": "What is language-model perplexity?",
       "sourceTopic": "Perplexity - evaluating language models",
@@ -14032,7 +14272,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.6",
       "phase": 5,
-      "id": "question-08",
+      "id": "question-09",
       "key": "5.6:s3wp1y",
       "text": "Does lower perplexity guarantee better factual or helpful answers?",
       "sourceTopic": "Perplexity - evaluating language models",
@@ -14041,7 +14281,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.6",
       "phase": 5,
-      "id": "question-09",
+      "id": "question-10",
       "key": "5.6:1xuauo9",
       "text": "What do temperature, top-k, and top-p control during generation?",
       "sourceTopic": "Temperature, Top-k, Top-p (nucleus) sampling",
@@ -14050,7 +14290,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.6",
       "phase": 5,
-      "id": "question-10",
+      "id": "question-11",
       "key": "5.6:1sy785m",
       "text": "How do top-k and top-p sampling differ?",
       "sourceTopic": "Temperature, Top-k, Top-p (nucleus) sampling",
@@ -14059,7 +14299,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.6",
       "phase": 5,
-      "id": "question-11",
+      "id": "question-12",
       "key": "5.6:1mrabgf",
       "text": "How do greedy decoding, sampling, and beam search differ?",
       "sourceTopic": "Greedy vs sampling vs beam search",
@@ -14068,7 +14308,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.6",
       "phase": 5,
-      "id": "question-12",
+      "id": "question-13",
       "key": "5.6:14b4w1d",
       "text": "Is beam search or a lower temperature always better?",
       "sourceTopic": "Greedy vs sampling vs beam search",
@@ -14285,6 +14525,15 @@ window.RECALL_ROADMAP = {
       "chapterId": "5.8",
       "phase": 5,
       "id": "question-07",
+      "key": "5.8:10m0pl1",
+      "text": "What is the difference between BLEU and ROUGE?",
+      "sourceTopic": "BLEU vs ROUGE (Quick Note)",
+      "topicId": "5.8-point-3"
+    },
+    {
+      "chapterId": "5.8",
+      "phase": 5,
+      "id": "question-08",
       "key": "5.8:1kc2s51",
       "text": "How should perplexity be used when evaluating language models?",
       "sourceTopic": "Perplexity - language models",
@@ -14293,7 +14542,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.8",
       "phase": 5,
-      "id": "question-08",
+      "id": "question-09",
       "key": "5.8:1wyuzie",
       "text": "Can we directly compare perplexities from models with different tokenizers?",
       "sourceTopic": "Perplexity - language models",
@@ -14302,7 +14551,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.8",
       "phase": 5,
-      "id": "question-09",
+      "id": "question-10",
       "key": "5.8:ipwil3",
       "text": "What is BERTScore?",
       "sourceTopic": "BERTScore - semantic similarity",
@@ -14311,7 +14560,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.8",
       "phase": 5,
-      "id": "question-10",
+      "id": "question-11",
       "key": "5.8:xq79x6",
       "text": "Does BERTScore verify factual correctness?",
       "sourceTopic": "BERTScore - semantic similarity",
@@ -14320,7 +14569,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.8",
       "phase": 5,
-      "id": "question-11",
+      "id": "question-12",
       "key": "5.8:1b7spwu",
       "text": "Why is human evaluation useful for NLP systems?",
       "sourceTopic": "Human evaluation",
@@ -14329,7 +14578,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.8",
       "phase": 5,
-      "id": "question-12",
+      "id": "question-13",
       "key": "5.8:zvw2gu",
       "text": "How can we make human evaluation more consistent?",
       "sourceTopic": "Human evaluation",
@@ -14338,7 +14587,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.8",
       "phase": 5,
-      "id": "question-13",
+      "id": "question-14",
       "key": "5.8:b94r61",
       "text": "What is Exact Match in question answering?",
       "sourceTopic": "Exact Match (EM) - QA tasks",
@@ -14347,7 +14596,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "5.8",
       "phase": 5,
-      "id": "question-14",
+      "id": "question-15",
       "key": "5.8:1c9oo2d",
       "text": "Why can Exact Match be harsh on a valid answer?",
       "sourceTopic": "Exact Match (EM) - QA tasks",
@@ -14492,8 +14741,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "6.1",
       "phase": 6,
       "id": "question-02",
-      "key": "6.1:179jb93",
-      "text": "What is a context window, and why does a larger one not guarantee perfect recall?",
+      "key": "6.1:1kkd5o",
+      "text": "What is a context window?",
       "sourceTopic": "Context window - how it works and limitations",
       "topicId": "6.1-point-1"
     },
@@ -14501,6 +14750,24 @@ window.RECALL_ROADMAP = {
       "chapterId": "6.1",
       "phase": 6,
       "id": "question-03",
+      "key": "6.1:w3k53b",
+      "text": "Why does a larger context not guarantee perfect recall?",
+      "sourceTopic": "Context window - how it works and limitations",
+      "topicId": "6.1-point-1"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-04",
+      "key": "6.1:u80yqw",
+      "text": "What is a KV cache in transformer models?",
+      "sourceTopic": "KV Cache - how it speeds up inference",
+      "topicId": "6.1-point-2"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-05",
       "key": "6.1:5etz9p",
       "text": "How does the KV cache speed up autoregressive generation?",
       "sourceTopic": "KV Cache - how it speeds up inference",
@@ -14509,7 +14776,16 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-04",
+      "id": "question-06",
+      "key": "6.1:1ddyw45",
+      "text": "How does KV Cache memory scale, and how can it be optimized?",
+      "sourceTopic": "KV Cache - how it speeds up inference",
+      "topicId": "6.1-point-2"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-07",
       "key": "6.1:d9p2g5",
       "text": "Why does tokenization matter for multilingual LLMs and production costs?",
       "sourceTopic": "Tokenization at scale",
@@ -14518,16 +14794,43 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-05",
-      "key": "6.1:1m8olyi",
-      "text": "How do Absolute, Relative, RoPE, and ALiBi positional methods differ?",
+      "id": "question-08",
+      "key": "6.1:16gi6tr",
+      "text": "What is positional encoding?",
       "sourceTopic": "Positional encodings: Absolute, Relative, RoPE, ALiBi",
       "topicId": "6.1-point-4"
     },
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-06",
+      "id": "question-09",
+      "key": "6.1:ukjqhr",
+      "text": "How do Absolute and Relative positional encodings differ?",
+      "sourceTopic": "Positional encodings: Absolute, Relative, RoPE, ALiBi",
+      "topicId": "6.1-point-4"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-10",
+      "key": "6.1:kfwhe5",
+      "text": "What is RoPE (Rotary Positional Embedding)? (Do later)",
+      "sourceTopic": "Positional encodings: Absolute, Relative, RoPE, ALiBi",
+      "topicId": "6.1-point-4"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-11",
+      "key": "6.1:6ankjm",
+      "text": "What is ALiBi (Attention with Linear Biases)? (Do later)",
+      "sourceTopic": "Positional encodings: Absolute, Relative, RoPE, ALiBi",
+      "topicId": "6.1-point-4"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-12",
       "key": "6.1:cjijnm",
       "text": "Why is FlashAttention more memory-efficient than naive attention?",
       "sourceTopic": "Flash Attention - memory-efficient attention",
@@ -14536,7 +14839,43 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-07",
+      "id": "question-13",
+      "key": "6.1:d2p6y9",
+      "text": "What is Single-Head Attention (SHA), and how does it work using Query, Key, and Value?",
+      "sourceTopic": "Attention Head Architectures in Transformers",
+      "topicId": "6.1-point-12"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-14",
+      "key": "6.1:1oc1ax5",
+      "text": "What is Multi-Head Attention (MHA), how does it work, and why is it more expressive than Single-Head Attention?",
+      "sourceTopic": "Attention Head Architectures in Transformers",
+      "topicId": "6.1-point-12"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-15",
+      "key": "6.1:1924btg",
+      "text": "What is Multi-Query Attention (MQA), how does it work, and how does it reduce memory consumption compared to MHA?",
+      "sourceTopic": "Attention Head Architectures in Transformers",
+      "topicId": "6.1-point-12"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-16",
+      "key": "6.1:1jjdvig",
+      "text": "MHA vs MQA — Quick Note",
+      "sourceTopic": "Attention Head Architectures in Transformers",
+      "topicId": "6.1-point-12"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-17",
       "key": "6.1:g5hn9",
       "text": "How does GQA reduce KV-cache memory?",
       "sourceTopic": "Grouped Query Attention (GQA) - used in LLaMA 3",
@@ -14545,7 +14884,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-08",
+      "id": "question-18",
       "key": "6.1:13t6pe5",
       "text": "What does sliding window attention change?",
       "sourceTopic": "Sliding window attention - used in Mistral",
@@ -14554,7 +14893,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-09",
+      "id": "question-19",
       "key": "6.1:23c8rt",
       "text": "What does pretraining teach a language model?",
       "sourceTopic": "Pretraining - learning from internet-scale text",
@@ -14563,7 +14902,16 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-10",
+      "id": "question-20",
+      "key": "6.1:etxdyn",
+      "text": "What is instruction tuning?",
+      "sourceTopic": "Instruction tuning - following user instructions",
+      "topicId": "6.1-point-9"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-21",
       "key": "6.1:120snq9",
       "text": "How does instruction tuning differ from pretraining?",
       "sourceTopic": "Instruction tuning - following user instructions",
@@ -14572,7 +14920,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-11",
+      "id": "question-22",
       "key": "6.1:1yi719q",
       "text": "What are the main stages of RLHF?",
       "sourceTopic": "RLHF (Reinforcement Learning from Human Feedback)",
@@ -14581,7 +14929,16 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-12",
+      "id": "question-23",
+      "key": "6.1:yllb2r",
+      "text": "What is Proximal Policy Optimization (PPO)?",
+      "sourceTopic": "RLHF (Reinforcement Learning from Human Feedback)",
+      "topicId": "6.1-point-10"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-24",
       "key": "6.1:1qctaze",
       "text": "What is Constitutional AI?",
       "sourceTopic": "Constitutional AI (Anthropic's approach)",
@@ -14590,7 +14947,7 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-13",
+      "id": "question-25",
       "key": "6.1:w8oert",
       "text": "How does DPO differ from reward-model-based RLHF?",
       "sourceTopic": "DPO (Direct Preference Optimization)",
@@ -14599,11 +14956,29 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "6.1",
       "phase": 6,
-      "id": "question-14",
-      "key": "6.1:1l4qplt",
-      "text": "What do LLM scaling laws tell us about allocating training compute?",
+      "id": "question-26",
+      "key": "6.1:1r8xcbf",
+      "text": "Quick Note: SFT vs RLHF vs Constitutional AI vs DPO",
+      "sourceTopic": "SFT vs RLHF vs Constitutional AI vs DPO (Quick Note)",
+      "topicId": "6.1-supplement-14"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-27",
+      "key": "6.1:1r8xcbf",
+      "text": "Quick Note: SFT vs RLHF vs Constitutional AI vs DPO",
+      "sourceTopic": "SFT vs RLHF vs Constitutional AI vs DPO (Quick Note)",
+      "topicId": "6.1-supplement-15"
+    },
+    {
+      "chapterId": "6.1",
+      "phase": 6,
+      "id": "question-28",
+      "key": "6.1:1fwlo6h",
+      "text": "What do LLM scaling laws tell us about allocating training compute? (Do later)",
       "sourceTopic": "Scaling laws - model size, data, compute",
-      "topicId": "6.1-point-13"
+      "topicId": "6.1-supplement-16"
     },
     {
       "chapterId": "6.2",
@@ -14825,289 +15200,289 @@ window.RECALL_ROADMAP = {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-01",
-      "key": "6.3:8da1g8",
-      "text": "How is a Chat Completions request structured?",
-      "sourceTopic": "OpenAI: Chat Completions - messages array",
-      "topicId": "6.3-point-0"
+      "key": "6.3:oqa027",
+      "text": "Chat Completions API — How is a Chat Completions request structured?",
+      "sourceTopic": "OpenAI API",
+      "topicId": "6.3-topic-0"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-02",
-      "key": "6.3:19869gh",
-      "text": "What happens during an API tool-calling round trip?",
-      "sourceTopic": "OpenAI: Function calling / Tool use",
-      "topicId": "6.3-point-1"
+      "key": "6.3:w7iyab",
+      "text": "Function calling / Tool use — What happens during an API tool-calling round trip?",
+      "sourceTopic": "OpenAI API",
+      "topicId": "6.3-topic-0"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-03",
-      "key": "6.3:18otdcm",
-      "text": "How do JSON mode and Structured Outputs differ?",
-      "sourceTopic": "OpenAI: JSON mode / Structured outputs",
-      "topicId": "6.3-point-2"
+      "key": "6.3:1ws8sg9",
+      "text": "JSON mode / Structured outputs — How do JSON mode and Structured Outputs differ?",
+      "sourceTopic": "OpenAI API",
+      "topicId": "6.3-topic-0"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-04",
-      "key": "6.3:1wwsvb1",
-      "text": "How do you consume a streamed API response?",
-      "sourceTopic": "OpenAI: Streaming responses (SSE)",
-      "topicId": "6.3-point-3"
+      "key": "6.3:1ltvpx5",
+      "text": "Streaming responses (SSE) — How do you consume a streamed API response?",
+      "sourceTopic": "OpenAI API",
+      "topicId": "6.3-topic-0"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-05",
-      "key": "6.3:1i4tqn2",
-      "text": "What is an embedding API used for?",
-      "sourceTopic": "OpenAI: Embeddings API",
-      "topicId": "6.3-point-4"
+      "key": "6.3:1t9e0ha",
+      "text": "Embeddings API — What is an embedding API used for?",
+      "sourceTopic": "OpenAI API",
+      "topicId": "6.3-topic-0"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-06",
-      "key": "6.3:1cnfzjx",
-      "text": "How do vision-capable model inputs differ from text-only inputs?",
-      "sourceTopic": "OpenAI: Vision API (GPT-4V)",
-      "topicId": "6.3-point-5"
+      "key": "6.3:1n7yery",
+      "text": "Vision API (GPT-4V) — How do vision-capable model inputs differ from text-only inputs?",
+      "sourceTopic": "OpenAI API",
+      "topicId": "6.3-topic-0"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-07",
-      "key": "6.3:3v0yu",
-      "text": "How should file-search workflows be understood alongside the Assistants API?",
-      "sourceTopic": "OpenAI: Assistants API with file search",
-      "topicId": "6.3-point-6"
+      "key": "6.3:1e7q56h",
+      "text": "Assistants API with file search — How should file-search workflows be understood alongside the Assistants API?",
+      "sourceTopic": "OpenAI API",
+      "topicId": "6.3-topic-0"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-08",
-      "key": "6.3:13xbftv",
-      "text": "When should a workload use batch processing?",
-      "sourceTopic": "OpenAI: Batch API for bulk processing",
-      "topicId": "6.3-point-7"
+      "key": "6.3:4dzux7",
+      "text": "Batch API for bulk processing — When should a workload use batch processing?",
+      "sourceTopic": "OpenAI API",
+      "topicId": "6.3-topic-0"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-09",
-      "key": "6.3:cturdh",
-      "text": "How can tiktoken help estimate a request's size?",
-      "sourceTopic": "OpenAI: Token counting with tiktoken",
-      "topicId": "6.3-point-8"
+      "key": "6.3:jbws9e",
+      "text": "Token counting with tiktoken — How can tiktoken help estimate a request's size?",
+      "sourceTopic": "OpenAI API",
+      "topicId": "6.3-topic-0"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-10",
-      "key": "6.3:1ufrwz8",
-      "text": "What is the difference between rate limits and quotas?",
-      "sourceTopic": "OpenAI: Rate limits and quotas",
-      "topicId": "6.3-point-9"
+      "key": "6.3:mw7wxq",
+      "text": "Rate limits and quotas — What is the difference between rate limits and quotas?",
+      "sourceTopic": "OpenAI API",
+      "topicId": "6.3-topic-0"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-11",
-      "key": "6.3:1wrxz1f",
-      "text": "What is the basic structure of a Claude Messages request?",
-      "sourceTopic": "Anthropic: Messages API structure",
-      "topicId": "6.3-point-10"
+      "key": "6.3:1pbgklw",
+      "text": "Messages API structure — What is the basic structure of a Claude Messages request?",
+      "sourceTopic": "Anthropic (Claude) API",
+      "topicId": "6.3-topic-1"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-12",
-      "key": "6.3:e3ovem",
-      "text": "How are Claude system instructions supplied?",
-      "sourceTopic": "Anthropic: System prompts",
-      "topicId": "6.3-point-11"
+      "key": "6.3:ow95a",
+      "text": "System prompts — How are Claude system instructions supplied?",
+      "sourceTopic": "Anthropic (Claude) API",
+      "topicId": "6.3-topic-1"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-13",
-      "key": "6.3:1oipecl",
-      "text": "How should a long-context Claude integration be budgeted?",
-      "sourceTopic": "Anthropic: Long context (200K tokens)",
-      "topicId": "6.3-point-12"
+      "key": "6.3:u4uqz4",
+      "text": "Long context (200K tokens) — How should a long-context Claude integration be budgeted?",
+      "sourceTopic": "Anthropic (Claude) API",
+      "topicId": "6.3-topic-1"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-14",
-      "key": "6.3:1941lyv",
-      "text": "How should images be handled in a Claude request?",
-      "sourceTopic": "Anthropic: Vision support",
-      "topicId": "6.3-point-13"
+      "key": "6.3:9dboou",
+      "text": "Vision support — How should images be handled in a Claude request?",
+      "sourceTopic": "Anthropic (Claude) API",
+      "topicId": "6.3-topic-1"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-15",
-      "key": "6.3:1ys303b",
-      "text": "How does Claude tool use return results to the model?",
-      "sourceTopic": "Anthropic: Tool use",
-      "topicId": "6.3-point-14"
+      "key": "6.3:1ihf3ss",
+      "text": "Tool use — How does Claude tool use return results to the model?",
+      "sourceTopic": "Anthropic (Claude) API",
+      "topicId": "6.3-topic-1"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-16",
-      "key": "6.3:cva4qj",
-      "text": "What makes streamed Claude responses more than plain text chunks?",
-      "sourceTopic": "Anthropic: Streaming",
-      "topicId": "6.3-point-15"
+      "key": "6.3:tmm8yb",
+      "text": "Streaming — What makes streamed Claude responses more than plain text chunks?",
+      "sourceTopic": "Anthropic (Claude) API",
+      "topicId": "6.3-topic-1"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-17",
-      "key": "6.3:1u3rgko",
-      "text": "How should Gemini Pro and Ultra names from the roadmap be interpreted?",
-      "sourceTopic": "Gemini: Pro / Ultra model names",
-      "topicId": "6.3-point-16"
+      "key": "6.3:1basq0v",
+      "text": "Gemini Pro / Ultra — How should Gemini Pro and Ultra names from the roadmap be interpreted?",
+      "sourceTopic": "Google AI (Gemini) API",
+      "topicId": "6.3-topic-2"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-18",
-      "key": "6.3:14r4xb4",
-      "text": "What should a multimodal Gemini adapter account for?",
-      "sourceTopic": "Gemini: Multimodal text, image, video, audio",
-      "topicId": "6.3-point-17"
+      "key": "6.3:1q786tr",
+      "text": "Multimodal inputs (text, image, video, audio) — What should a multimodal Gemini adapter account for?",
+      "sourceTopic": "Google AI (Gemini) API",
+      "topicId": "6.3-topic-2"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-19",
-      "key": "6.3:ou6khl",
-      "text": "What does search grounding add to an answer?",
-      "sourceTopic": "Gemini: Real-time search grounding",
-      "topicId": "6.3-point-18"
+      "key": "6.3:4t9dai",
+      "text": "Real-time search grounding — What does search grounding add to an answer?",
+      "sourceTopic": "Google AI (Gemini) API",
+      "topicId": "6.3-topic-2"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-20",
-      "key": "6.3:av9gaw",
-      "text": "How can context caching reduce repeated input costs?",
-      "sourceTopic": "Gemini: Context caching",
-      "topicId": "6.3-point-19"
+      "key": "6.3:tz9ci1",
+      "text": "Context caching (cost reduction) — How can context caching reduce repeated input costs?",
+      "sourceTopic": "Google AI (Gemini) API",
+      "topicId": "6.3-topic-2"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-21",
-      "key": "6.3:1iznm0p",
-      "text": "How do dense and mixture-of-experts Mistral models differ?",
-      "sourceTopic": "Mistral: 7B, Mixtral 8x7B (MoE), Large",
-      "topicId": "6.3-point-20"
+      "key": "6.3:1nilhda",
+      "text": "Mistral 7B, 8x7B (MoE), Large — How do dense and mixture-of-experts Mistral models differ?",
+      "sourceTopic": "Mistral AI API",
+      "topicId": "6.3-topic-3"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-22",
-      "key": "6.3:u9neuq",
-      "text": "How should Mistral function calling fit into a shared API abstraction?",
-      "sourceTopic": "Mistral: Function calling",
-      "topicId": "6.3-point-21"
+      "key": "6.3:1c8bvrk",
+      "text": "Function calling — How should Mistral function calling fit into a shared API abstraction?",
+      "sourceTopic": "Mistral AI API",
+      "topicId": "6.3-topic-3"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-23",
-      "key": "6.3:1ddz5r7",
-      "text": "What should an application check when using Mistral JSON output?",
-      "sourceTopic": "Mistral: JSON mode",
-      "topicId": "6.3-point-22"
+      "key": "6.3:1ybq1p0",
+      "text": "JSON mode — What should an application check when using Mistral JSON output?",
+      "sourceTopic": "Mistral AI API",
+      "topicId": "6.3-topic-3"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-24",
-      "key": "6.3:1fo0sxg",
-      "text": "What changes when a Mistral model runs through Ollama?",
-      "sourceTopic": "Mistral: Open-weight models via Ollama",
-      "topicId": "6.3-point-23"
+      "key": "6.3:hfjc9m",
+      "text": "Open-source models via Ollama — What changes when a Mistral model runs through Ollama?",
+      "sourceTopic": "Mistral AI API",
+      "topicId": "6.3-topic-3"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-25",
-      "key": "6.3:1u2kpgo",
-      "text": "What should you compare when choosing a LLaMA 3 artifact?",
-      "sourceTopic": "Meta: LLaMA 3 models",
-      "topicId": "6.3-point-24"
+      "key": "6.3:ytd6sc",
+      "text": "LLaMA 3 models — What should you compare when choosing a LLaMA 3 artifact?",
+      "sourceTopic": "Meta (LLaMA) via HuggingFace / Ollama",
+      "topicId": "6.3-topic-4"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-26",
-      "key": "6.3:yrgcmh",
-      "text": "How do you approach local LLaMA inference with Ollama?",
-      "sourceTopic": "Meta: Running locally with Ollama",
-      "topicId": "6.3-point-25"
+      "key": "6.3:hfu39q",
+      "text": "Running locally with Ollama — How do you approach local LLaMA inference with Ollama?",
+      "sourceTopic": "Meta (LLaMA) via HuggingFace / Ollama",
+      "topicId": "6.3-topic-4"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-27",
-      "key": "6.3:16c9pff",
-      "text": "What does PEFT change during fine-tuning?",
-      "sourceTopic": "Meta: Fine-tuning LLaMA with PEFT",
-      "topicId": "6.3-point-26"
+      "key": "6.3:6r0wc5",
+      "text": "Fine-tuning LLaMA with PEFT — What does PEFT change during fine-tuning?",
+      "sourceTopic": "Meta (LLaMA) via HuggingFace / Ollama",
+      "topicId": "6.3-topic-4"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-28",
-      "key": "6.3:d754kw",
-      "text": "Where does Cohere fit in a retrieval architecture?",
-      "sourceTopic": "Cohere - enterprise embeddings and RAG",
-      "topicId": "6.3-point-27"
+      "key": "6.3:1h5o8he",
+      "text": "Cohere (enterprise embeddings, RAG) — Where does Cohere fit in a retrieval architecture?",
+      "sourceTopic": "Other Key Providers",
+      "topicId": "6.3-topic-5"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-29",
-      "key": "6.3:s0dp59",
-      "text": "What problem does NVIDIA NIM address?",
-      "sourceTopic": "NVIDIA NIM - GPU-optimized inference",
-      "topicId": "6.3-point-28"
+      "key": "6.3:2dboio",
+      "text": "NVIDIA NIM (GPU-optimized inference) — What problem does NVIDIA NIM address?",
+      "sourceTopic": "Other Key Providers",
+      "topicId": "6.3-topic-5"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-30",
-      "key": "6.3:6foniy",
-      "text": "What should you evaluate when considering Groq inference?",
-      "sourceTopic": "Groq - LPU inference",
-      "topicId": "6.3-point-29"
+      "key": "6.3:1fc470j",
+      "text": "Groq (ultra-fast inference, LPU) — What should you evaluate when considering Groq inference?",
+      "sourceTopic": "Other Key Providers",
+      "topicId": "6.3-topic-5"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-31",
-      "key": "6.3:fhwig5",
-      "text": "Why use a hosted open-model provider such as Together AI?",
-      "sourceTopic": "Together AI - open-model hosting",
-      "topicId": "6.3-point-30"
+      "key": "6.3:7sojy2",
+      "text": "Together AI (open-source hosting) — Why use a hosted open-model provider such as Together AI?",
+      "sourceTopic": "Other Key Providers",
+      "topicId": "6.3-topic-5"
     },
     {
       "chapterId": "6.3",
       "phase": 6,
       "id": "question-32",
-      "key": "6.3:1wpprjw",
-      "text": "How does a prediction-oriented model hosting API fit into a workflow?",
-      "sourceTopic": "Replicate - model API hosting",
-      "topicId": "6.3-point-31"
+      "key": "6.3:o9sku1",
+      "text": "Replicate (model API hosting) — How does a prediction-oriented model hosting API fit into a workflow?",
+      "sourceTopic": "Other Key Providers",
+      "topicId": "6.3-topic-5"
     },
     {
       "chapterId": "6.4",
@@ -15149,8 +15524,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "6.4",
       "phase": 6,
       "id": "question-05",
-      "key": "6.4:1m3br1z",
-      "text": "How is an SSE stream different from arbitrary network chunks?",
+      "key": "6.4:88gwoz",
+      "text": "How is an SSE stream different from arbitrary network chunks? (Do later)",
       "sourceTopic": "SSE - streaming text chunks",
       "topicId": "6.4-point-4"
     },
@@ -15248,8 +15623,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "6.4",
       "phase": 6,
       "id": "question-16",
-      "key": "6.4:cx6487",
-      "text": "What should be included in a response-cache key?",
+      "key": "6.4:19w87x5",
+      "text": "What should be included in a response-cache key? (Jab hum LLM ka generated response Redis mein cache karte hain, toh us response ki unique identity banane ke liye kaunsi information use karni chahiye?)",
       "sourceTopic": "Caching with SHA-256 fingerprinting",
       "topicId": "6.4-point-15"
     },
@@ -15266,8 +15641,8 @@ window.RECALL_ROADMAP = {
       "chapterId": "6.4",
       "phase": 6,
       "id": "question-18",
-      "key": "6.4:bsvcye",
-      "text": "What is wrong with catching APIError before RateLimitError?",
+      "key": "6.4:1pcxdp8",
+      "text": "What is wrong with catching APIError before RateLimitError? (Do later)",
       "sourceTopic": "Error Handling & Fallback",
       "topicId": "6.4-topic-4"
     },
@@ -15554,33 +15929,6 @@ window.RECALL_ROADMAP = {
       "chapterId": "7.4",
       "phase": 7,
       "id": "question-05",
-      "key": "7.4:13ssaxg",
-      "text": "What are the steps to build an MCP server in Python?",
-      "sourceTopic": "Building an MCP server in Python",
-      "topicId": "7.4-point-4"
-    },
-    {
-      "chapterId": "7.4",
-      "phase": 7,
-      "id": "question-06",
-      "key": "7.4:tnvzmz",
-      "text": "What changes when building an MCP server in TypeScript?",
-      "sourceTopic": "Building an MCP server in TypeScript",
-      "topicId": "7.4-point-5"
-    },
-    {
-      "chapterId": "7.4",
-      "phase": 7,
-      "id": "question-07",
-      "key": "7.4:w9mkhe",
-      "text": "How should MCP connect to a database, API, or file system?",
-      "sourceTopic": "Connecting MCP to databases, APIs, file systems",
-      "topicId": "7.4-point-6"
-    },
-    {
-      "chapterId": "7.4",
-      "phase": 7,
-      "id": "question-08",
       "key": "7.4:jru7js",
       "text": "How can multiple agents share MCP-backed capabilities?",
       "sourceTopic": "MCP for multi-agent systems",
@@ -15589,271 +15937,316 @@ window.RECALL_ROADMAP = {
     {
       "chapterId": "7.4",
       "phase": 7,
-      "id": "question-09",
+      "id": "question-06",
       "key": "7.4:alsfxb",
       "text": "What security boundaries matter for MCP integrations?",
       "sourceTopic": "Security considerations in MCP",
       "topicId": "7.4-point-8"
     },
     {
+      "chapterId": "7.4",
+      "phase": 7,
+      "id": "question-07",
+      "key": "7.4:1pupt0u",
+      "text": "What are the steps to build an MCP server in Python? (Do later)",
+      "sourceTopic": "Building an MCP server in Python",
+      "topicId": "7.4-point-4"
+    },
+    {
+      "chapterId": "7.4",
+      "phase": 7,
+      "id": "question-08",
+      "key": "7.4:uvyvjr",
+      "text": "What changes when building an MCP server in TypeScript? (Do later)",
+      "sourceTopic": "Building an MCP server in TypeScript",
+      "topicId": "7.4-point-5"
+    },
+    {
+      "chapterId": "7.4",
+      "phase": 7,
+      "id": "question-09",
+      "key": "7.4:w9mkhe",
+      "text": "How should MCP connect to a database, API, or file system?",
+      "sourceTopic": "Connecting MCP to databases, APIs, file systems",
+      "topicId": "7.4-point-6"
+    },
+    {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-01",
-      "key": "7.5:12naff0",
-      "text": "What do chains, agents, memory, and tools mean in an orchestration framework?",
-      "sourceTopic": "Core concepts: Chains, Agents, Memory, Tools",
+      "key": "7.5:1ufz65z",
+      "text": "What is LangChain, what problem does it solve, and why use it instead of directly calling an LLM API?",
+      "sourceTopic": "7.5.1 LangChain (8 Questions)",
       "topicId": "7.5-point-0"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-02",
-      "key": "7.5:kf3opn",
-      "text": "What does the roadmap's LLMChain pattern do?",
-      "sourceTopic": "LLMChain - basic prompt + LLM",
-      "topicId": "7.5-point-1"
+      "key": "7.5:9wlphs",
+      "text": "What are chains, agents, tools, and memory in LangChain, and how do they work together?",
+      "sourceTopic": "7.5.1 LangChain (8 Questions)",
+      "topicId": "7.5-point-0"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-03",
-      "key": "7.5:9uohe0",
-      "text": "How does sequential composition connect multiple model calls?",
-      "sourceTopic": "SequentialChain - chaining multiple LLMs",
-      "topicId": "7.5-point-2"
+      "key": "7.5:1mltuwf",
+      "text": "How do LLM chains, sequential chains, conversational chains, and retrieval chains work?",
+      "sourceTopic": "7.5.1 LangChain (8 Questions)",
+      "topicId": "7.5-point-0"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-04",
-      "key": "7.5:okv6v",
-      "text": "How should a conversational workflow manage memory?",
-      "sourceTopic": "ConversationalChain - with memory",
-      "topicId": "7.5-point-3"
+      "key": "7.5:1oeiuz9",
+      "text": "How does LangChain manage conversation history, short-term memory, and long-term memory?",
+      "sourceTopic": "7.5.1 LangChain (8 Questions)",
+      "topicId": "7.5-point-0"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-05",
-      "key": "7.5:1dknq0t",
-      "text": "What does a RetrievalQA-style chain add before generation?",
-      "sourceTopic": "RetrievalQA - RAG chain",
-      "topicId": "7.5-point-4"
+      "key": "7.5:1yrbp1b",
+      "text": "What happens when conversation history becomes too large?",
+      "sourceTopic": "7.5.1 LangChain (8 Questions)",
+      "topicId": "7.5-point-0"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-06",
-      "key": "7.5:b0x3ma",
-      "text": "How do tool-calling agents differ from a fixed chain?",
-      "sourceTopic": "Tool calling with LangChain agents",
-      "topicId": "7.5-point-5"
+      "key": "7.5:1xcvj8d",
+      "text": "How do LangChain agents select, execute, and handle failures in tools?",
+      "sourceTopic": "7.5.1 LangChain (8 Questions)",
+      "topicId": "7.5-point-0"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-07",
-      "key": "7.5:1kxk471",
-      "text": "What does LCEL express?",
-      "sourceTopic": "LCEL (LangChain Expression Language) - new composition syntax",
-      "topicId": "7.5-point-6"
+      "key": "7.5:6cit2w",
+      "text": "What is LCEL, and how do Runnables support sequential execution, parallel execution, batching, and streaming?",
+      "sourceTopic": "7.5.1 LangChain (8 Questions)",
+      "topicId": "7.5-point-0"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-08",
-      "key": "7.5:1o74hx0",
-      "text": "How does tracing help debug a multi-model workflow?",
-      "sourceTopic": "LangSmith - observability and tracing",
-      "topicId": "7.5-point-7"
+      "key": "7.5:1lu33f2",
+      "text": "How does LangSmith help with tracing, debugging, evaluation, latency, and token consumption monitoring?",
+      "sourceTopic": "7.5.1 LangChain (8 Questions)",
+      "topicId": "7.5-point-0"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-09",
-      "key": "7.5:177kfwa",
-      "text": "When does a graph workflow help more than a simple chain?",
-      "sourceTopic": "What LangGraph adds over LangChain - stateful, cyclical workflows",
+      "key": "7.5:tf3o0v",
+      "text": "What is LangGraph, what does it add over LangChain, and when should you use it?",
+      "sourceTopic": "7.5.2 LangGraph (9 Questions)",
       "topicId": "7.5-point-8"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-10",
-      "key": "7.5:s5z0cz",
-      "text": "What should a workflow node represent?",
-      "sourceTopic": "Nodes - units of work (LLM calls, tools, conditions)",
-      "topicId": "7.5-point-9"
+      "key": "7.5:17hzulr",
+      "text": "How do nodes, edges, shared state, and state reducers work in LangGraph?",
+      "sourceTopic": "7.5.2 LangGraph (9 Questions)",
+      "topicId": "7.5-point-8"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-11",
-      "key": "7.5:1t2aqc0",
-      "text": "How do normal, conditional, and parallel edges differ?",
-      "sourceTopic": "Edges - connections between nodes (conditional, parallel)",
-      "topicId": "7.5-point-10"
+      "key": "7.5:vrnndd",
+      "text": "What is a State Reducer in LangGraph? (Quick Note)",
+      "sourceTopic": "7.5.2 LangGraph (9 Questions)",
+      "topicId": "7.5-point-8"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-12",
-      "key": "7.5:4e8pew",
-      "text": "What should be stored in shared graph state?",
-      "sourceTopic": "State - shared state passed between nodes",
-      "topicId": "7.5-point-11"
+      "key": "7.5:46tq31",
+      "text": "How does LangGraph support conditional branching, parallel execution, cyclic workflows, and retries?",
+      "sourceTopic": "7.5.2 LangGraph (9 Questions)",
+      "topicId": "7.5-point-8"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-13",
-      "key": "7.5:1q6b81c",
-      "text": "How should a multi-agent graph divide responsibilities?",
-      "sourceTopic": "Building multi-agent workflows with LangGraph",
-      "topicId": "7.5-point-12"
+      "key": "7.5:sgttyc",
+      "text": "How do you build multi-agent workflows using supervisor patterns, agent handoffs, and subgraphs?",
+      "sourceTopic": "7.5.2 LangGraph (9 Questions)",
+      "topicId": "7.5-point-8"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-14",
-      "key": "7.5:1onr6lr",
-      "text": "Where should human-in-the-loop pauses be placed?",
-      "sourceTopic": "Human-in-the-loop patterns",
-      "topicId": "7.5-point-13"
+      "key": "7.5:1y7u2ck",
+      "text": "How does human-in-the-loop work using interrupts, approvals, and workflow resumption?",
+      "sourceTopic": "7.5.2 LangGraph (9 Questions)",
+      "topicId": "7.5-point-8"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-15",
-      "key": "7.5:41p73h",
-      "text": "What should a graph's streaming interface expose?",
-      "sourceTopic": "Streaming from LangGraph",
-      "topicId": "7.5-point-14"
+      "key": "7.5:fprecn",
+      "text": "How do persistence, checkpointing, thread IDs, and durable execution work?",
+      "sourceTopic": "7.5.2 LangGraph (9 Questions)",
+      "topicId": "7.5-point-8"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-16",
-      "key": "7.5:rlyatm",
-      "text": "How do checkpointers and stores support persistence?",
-      "sourceTopic": "Persistence and checkpointing",
-      "topicId": "7.5-point-15"
+      "key": "7.5:1gz7852",
+      "text": "How does LangGraph manage memory across executions and conversations?",
+      "sourceTopic": "7.5.2 LangGraph (9 Questions)",
+      "topicId": "7.5-point-8"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-17",
-      "key": "7.5:mj4zrf",
-      "text": "What should a document connector preserve during ingestion?",
-      "sourceTopic": "Data connectors - loading documents",
-      "topicId": "7.5-point-16"
+      "key": "7.5:1js1rwf",
+      "text": "How does streaming work in LangGraph?",
+      "sourceTopic": "7.5.2 LangGraph (9 Questions)",
+      "topicId": "7.5-point-8"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-18",
-      "key": "7.5:92s9k",
-      "text": "How do vector, summary, and knowledge-graph indexes differ?",
-      "sourceTopic": "Index types: VectorStore, Summary, Knowledge Graph",
+      "key": "7.5:69r9gi",
+      "text": "What is LlamaIndex, and how does it simplify building RAG applications?",
+      "sourceTopic": "7.5.3 LlamaIndex (4 Questions)",
       "topicId": "7.5-point-17"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-19",
-      "key": "7.5:o98er7",
-      "text": "What responsibilities belong to a query engine?",
-      "sourceTopic": "Query engines",
-      "topicId": "7.5-point-18"
+      "key": "7.5:gpb9zw",
+      "text": "How do data connectors, documents, nodes, chunking, and ingestion pipelines work?",
+      "sourceTopic": "7.5.3 LlamaIndex (4 Questions)",
+      "topicId": "7.5-point-17"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-20",
-      "key": "7.5:1ux097g",
-      "text": "When does sub-question decomposition help retrieval?",
-      "sourceTopic": "Sub-question decomposition",
-      "topicId": "7.5-point-19"
+      "key": "7.5:apz8gp",
+      "text": "How do vector, summary, and knowledge graph indexes differ, and how do retrievers and query engines use them?",
+      "sourceTopic": "7.5.3 LlamaIndex (4 Questions)",
+      "topicId": "7.5-point-17"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-21",
-      "key": "7.5:1kh4x9o",
-      "text": "How should you choose between LlamaIndex and LangChain?",
-      "sourceTopic": "LlamaIndex vs LangChain - when to use which",
-      "topicId": "7.5-point-20"
+      "key": "7.5:1xg22r5",
+      "text": "How does LlamaIndex handle complex queries through sub-question decomposition, and when should you choose it over LangChain?",
+      "sourceTopic": "7.5.3 LlamaIndex (4 Questions)",
+      "topicId": "7.5-point-17"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-22",
-      "key": "7.5:1v28rxz",
-      "text": "How should work be decomposed into agent tasks?",
-      "sourceTopic": "Multi-agent task decomposition",
+      "key": "7.5:1y8uzec",
+      "text": "What is CrewAI, and how do agents, roles, goals, backstories, tasks, and crews work together?",
+      "sourceTopic": "7.5.4 CrewAI (4 Questions)",
       "topicId": "7.5-point-21"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-23",
-      "key": "7.5:nszdft",
-      "text": "What do agent roles, backstories, and goals contribute?",
-      "sourceTopic": "Agents with roles, backstories, goals",
-      "topicId": "7.5-point-22"
+      "key": "7.5:1h4om4v",
+      "text": "How does CrewAI handle task decomposition, delegation, tool integration, and sequential versus hierarchical execution?",
+      "sourceTopic": "7.5.4 CrewAI (4 Questions)",
+      "topicId": "7.5-point-21"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-24",
-      "key": "7.5:1or6q1b",
-      "text": "What should a multi-agent process flow define?",
-      "sourceTopic": "Tasks and process flows",
-      "topicId": "7.5-point-23"
+      "key": "7.5:1h6ctss",
+      "text": "What is the difference between CrewAI Crews and Flows, and when should you choose CrewAI over LangGraph?",
+      "sourceTopic": "7.5.4 CrewAI (4 Questions)",
+      "topicId": "7.5-point-21"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-25",
-      "key": "7.5:ehc4z",
-      "text": "How should tools be integrated into a CrewAI-style workflow?",
-      "sourceTopic": "Tool integration",
-      "topicId": "7.5-point-24"
+      "key": "7.5:14d011g",
+      "text": "CrewAI vs LangGraph — What are the differences, and when should you choose each?",
+      "sourceTopic": "7.5.4 CrewAI (4 Questions)",
+      "topicId": "7.5-point-21"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-26",
-      "key": "7.5:1d1y4v5",
-      "text": "What is a multi-agent conversation pattern?",
-      "sourceTopic": "Multi-agent conversation patterns",
+      "key": "7.5:15y1vej",
+      "text": "What is AutoGen, and how do AssistantAgent, UserProxyAgent, and conversation-driven multi-agent systems work?",
+      "sourceTopic": "7.5.5 AutoGen (3 Questions)",
       "topicId": "7.5-point-25"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-27",
-      "key": "7.5:1mds3pb",
-      "text": "How do AssistantAgent and UserProxy-style roles differ?",
-      "sourceTopic": "AssistantAgent vs UserProxy",
-      "topicId": "7.5-point-26"
+      "key": "7.5:5n3k3d",
+      "text": "How do group chats, agent selection, code execution, and human intervention work in AutoGen?",
+      "sourceTopic": "7.5.5 AutoGen (3 Questions)",
+      "topicId": "7.5-point-25"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-28",
-      "key": "7.5:2atef1",
-      "text": "How should code-execution agents be isolated?",
-      "sourceTopic": "Code execution agents",
-      "topicId": "7.5-point-27"
+      "key": "7.5:2mvzv5",
+      "text": "How does AutoGen differ from LangGraph and CrewAI, and when should you use it?",
+      "sourceTopic": "7.5.5 AutoGen (3 Questions)",
+      "topicId": "7.5-point-25"
     },
     {
       "chapterId": "7.5",
       "phase": 7,
       "id": "question-29",
-      "key": "7.5:8be8xa",
-      "text": "What prevents a group chat from running indefinitely?",
-      "sourceTopic": "Group chat patterns",
+      "key": "7.5:16ieig0",
+      "text": "How do you choose between direct LLM APIs, LangChain, LangGraph, LlamaIndex, CrewAI, and AutoGen for a production application? (Do later)",
+      "sourceTopic": "7.5.6 Production Architecture (3 Questions)",
+      "topicId": "7.5-point-28"
+    },
+    {
+      "chapterId": "7.5",
+      "phase": 7,
+      "id": "question-30",
+      "key": "7.5:w8tqav",
+      "text": "How do you make an LLM orchestration workflow reliable through retries, timeouts, checkpointing, error handling, and human approval? (Do later)",
+      "sourceTopic": "7.5.6 Production Architecture (3 Questions)",
+      "topicId": "7.5-point-28"
+    },
+    {
+      "chapterId": "7.5",
+      "phase": 7,
+      "id": "question-31",
+      "key": "7.5:ry7j97",
+      "text": "How do you test, evaluate, monitor, and optimize a production multi-agent system? (Do later)",
+      "sourceTopic": "7.5.6 Production Architecture (3 Questions)",
       "topicId": "7.5-point-28"
     },
     {
@@ -15941,1414 +16334,1126 @@ window.RECALL_ROADMAP = {
       "chapterId": "8.1",
       "phase": 8,
       "id": "question-01",
-      "key": "8.1:1e5bad",
-      "text": "How does retrieval help with an LLM's knowledge cutoff?",
-      "sourceTopic": "LLMs have knowledge cutoffs",
+      "key": "8.1:7ujbgn",
+      "text": "What is RAG, why do we need it, and how does it overcome knowledge cutoffs, hallucinations, and limitations in accessing private data?",
+      "sourceTopic": "8.1 — RAG Fundamentals",
       "topicId": "8.1-point-0"
     },
     {
       "chapterId": "8.1",
       "phase": 8,
       "id": "question-02",
-      "key": "8.1:13w8nu4",
-      "text": "How can an LLM answer questions about private company documents?",
-      "sourceTopic": "LLMs can't access private/proprietary data",
-      "topicId": "8.1-point-1"
-    },
-    {
-      "chapterId": "8.1",
-      "phase": 8,
-      "id": "question-03",
-      "key": "8.1:1p1z0l9",
-      "text": "Does RAG eliminate hallucinations?",
-      "sourceTopic": "LLMs hallucinate when they don't know",
-      "topicId": "8.1-point-2"
-    },
-    {
-      "chapterId": "8.1",
-      "phase": 8,
-      "id": "question-04",
-      "key": "8.1:6wwmne",
-      "text": "What are the retrieval and generation stages of RAG?",
-      "sourceTopic": "RAG = Embedding-based search + Prompt-based generation",
-      "topicId": "8.1-point-3"
-    },
-    {
-      "chapterId": "8.1",
-      "phase": 8,
-      "id": "question-05",
-      "key": "8.1:h01iv5",
-      "text": "When should you use RAG, fine-tuning, or both?",
-      "sourceTopic": "RAG vs Fine-tuning - when to use which",
-      "topicId": "8.1-point-4"
+      "key": "8.1:1aj9zoo",
+      "text": "How does RAG differ from fine-tuning, and when should you choose one over the other?",
+      "sourceTopic": "8.1 — RAG Fundamentals",
+      "topicId": "8.1-point-0"
     },
     {
       "chapterId": "8.2",
       "phase": 8,
       "id": "question-01",
-      "key": "8.2:lcc7j4",
-      "text": "What does a text embedding represent?",
-      "sourceTopic": "What are embeddings - dense, semantic vector representations",
+      "key": "8.2:1jdd2r2",
+      "text": "What are embeddings, and how do they represent semantic meaning in numerical vectors?",
+      "sourceTopic": "8.2 — Embeddings",
       "topicId": "8.2-point-0"
     },
     {
       "chapterId": "8.2",
       "phase": 8,
       "id": "question-02",
-      "key": "8.2:vbibyu",
-      "text": "How should you compare OpenAI's text-embedding-3-small and text-embedding-3-large?",
-      "sourceTopic": "Embedding models: text-embedding-3-small, text-embedding-3-large (OpenAI)",
-      "topicId": "8.2-point-1"
+      "key": "8.2:gr0pdu",
+      "text": "How do embedding models such as OpenAI, MiniLM, BGE, and Cohere differ, and how do you select the right embedding model?",
+      "sourceTopic": "8.2 — Embeddings",
+      "topicId": "8.2-point-0"
     },
     {
       "chapterId": "8.2",
       "phase": 8,
       "id": "question-03",
-      "key": "8.2:riapyn",
-      "text": "How do all-MiniLM-L6-v2 and BGE fit into a retrieval system?",
-      "sourceTopic": "all-MiniLM-L6-v2, bge-large (open source, HuggingFace)",
-      "topicId": "8.2-point-2"
+      "key": "8.2:1rn9d19",
+      "text": "What are embedding dimensions, and how do they affect retrieval quality, storage, and computational cost?",
+      "sourceTopic": "8.2 — Embeddings",
+      "topicId": "8.2-point-0"
     },
     {
       "chapterId": "8.2",
       "phase": 8,
       "id": "question-04",
-      "key": "8.2:2cr1fp",
-      "text": "What should you know about Cohere's Embed v3 naming and retrieval modes?",
-      "sourceTopic": "embed-english-v3 (Cohere) - tuned for RAG",
-      "topicId": "8.2-point-3"
+      "key": "8.2:1yuu37v",
+      "text": "How do cosine similarity, dot product, and Euclidean distance work, and when should you use each?",
+      "sourceTopic": "8.2 — Embeddings",
+      "topicId": "8.2-point-0"
     },
     {
       "chapterId": "8.2",
       "phase": 8,
       "id": "question-05",
-      "key": "8.2:18gc4x1",
-      "text": "How do embedding dimensions affect storage and quality?",
-      "sourceTopic": "Embedding dimensions - tradeoff between quality and storage",
-      "topicId": "8.2-point-4"
-    },
-    {
-      "chapterId": "8.2",
-      "phase": 8,
-      "id": "question-06",
-      "key": "8.2:lgkaj7",
-      "text": "How do you batch document embeddings safely?",
-      "sourceTopic": "Batch embedding for efficiency",
-      "topicId": "8.2-point-5"
-    },
-    {
-      "chapterId": "8.2",
-      "phase": 8,
-      "id": "question-07",
-      "key": "8.2:bym1cp",
-      "text": "How do cosine similarity, dot product, and Euclidean distance differ?",
-      "sourceTopic": "Embedding similarity: cosine, dot product, Euclidean",
-      "topicId": "8.2-point-6"
+      "key": "8.2:6urbjx",
+      "text": "What is batch embedding, and how does it improve indexing efficiency?",
+      "sourceTopic": "8.2 — Embeddings",
+      "topicId": "8.2-point-0"
     },
     {
       "chapterId": "8.3",
       "phase": 8,
       "id": "question-01",
-      "key": "8.3:1lmkgeq",
-      "text": "What are the advantages and risks of fixed-size chunking?",
-      "sourceTopic": "Fixed-size chunking - simple but naive",
+      "key": "8.3:14sb8tn",
+      "text": "What is chunking in RAG, and why is it necessary?",
+      "sourceTopic": "8.3 — Chunking Strategies",
       "topicId": "8.3-point-0"
     },
     {
       "chapterId": "8.3",
       "phase": 8,
       "id": "question-02",
-      "key": "8.3:23s7au",
-      "text": "When is sentence-based chunking useful?",
-      "sourceTopic": "Sentence-based chunking - respects natural boundaries",
-      "topicId": "8.3-point-1"
+      "key": "8.3:84z7g8",
+      "text": "How do fixed-size, sentence-based, recursive, semantic, and document-based chunking strategies work, and when should you use each?",
+      "sourceTopic": "8.3 — Chunking Strategies",
+      "topicId": "8.3-point-0"
     },
     {
       "chapterId": "8.3",
       "phase": 8,
       "id": "question-03",
-      "key": "8.3:ttyjer",
-      "text": "How does recursive character splitting work?",
-      "sourceTopic": "Recursive character text splitting - LangChain default",
-      "topicId": "8.3-point-2"
+      "key": "8.3:10sr7an",
+      "text": "How do chunk size and overlap affect retrieval accuracy, context preservation, and token consumption?",
+      "sourceTopic": "8.3 — Chunking Strategies",
+      "topicId": "8.3-point-0"
     },
     {
       "chapterId": "8.3",
       "phase": 8,
       "id": "question-04",
-      "key": "8.3:1m5s2nm",
-      "text": "How does semantic chunking identify topic changes?",
-      "sourceTopic": "Semantic chunking - split on topic change",
-      "topicId": "8.3-point-3"
-    },
-    {
-      "chapterId": "8.3",
-      "phase": 8,
-      "id": "question-05",
-      "key": "8.3:1dihfs1",
-      "text": "How should document structure influence chunk boundaries?",
-      "sourceTopic": "Document-based chunking - by headers, sections",
-      "topicId": "8.3-point-4"
-    },
-    {
-      "chapterId": "8.3",
-      "phase": 8,
-      "id": "question-06",
-      "key": "8.3:10w32xk",
-      "text": "How do chunk size and overlap affect retrieval?",
-      "sourceTopic": "Chunk size vs overlap tradeoff",
-      "topicId": "8.3-point-5"
-    },
-    {
-      "chapterId": "8.3",
-      "phase": 8,
-      "id": "question-07",
-      "key": "8.3:11nbztw",
-      "text": "Which metadata should accompany a chunk?",
-      "sourceTopic": "Chunk metadata - source, page, section",
-      "topicId": "8.3-point-6"
+      "key": "8.3:9ozpk0",
+      "text": "What is chunk metadata, and how does it improve retrieval, filtering, and source attribution?",
+      "sourceTopic": "8.3 — Chunking Strategies",
+      "topicId": "8.3-point-0"
     },
     {
       "chapterId": "8.4",
       "phase": 8,
       "id": "question-01",
-      "key": "8.4:326fa",
-      "text": "What does FAISS provide, and what must an application add around it?",
-      "sourceTopic": "FAISS",
-      "topicId": "8.4-point-0"
+      "key": "8.4:qq8om2",
+      "text": "What is a vector database, and how does it store, index, and retrieve embeddings?",
+      "sourceTopic": "8.4 — Vector Databases",
+      "topicId": "8.4-supplement-0"
     },
     {
       "chapterId": "8.4",
       "phase": 8,
       "id": "question-02",
-      "key": "8.4:qpfp64",
-      "text": "What should you evaluate when using Chroma for RAG?",
-      "sourceTopic": "Chroma",
-      "topicId": "8.4-point-1"
+      "key": "8.4:fpyljs",
+      "text": "How do FAISS, Chroma, Pinecone, Weaviate, Qdrant, LanceDB, pgvector, MongoDB Atlas, and Supabase differ, and how do you choose the right one?",
+      "sourceTopic": "8.4 — Vector Databases",
+      "topicId": "8.4-supplement-0"
     },
     {
       "chapterId": "8.4",
       "phase": 8,
       "id": "question-03",
-      "key": "8.4:137vcw6",
-      "text": "What changes when vector search is handled by a managed service such as Pinecone?",
-      "sourceTopic": "Pinecone",
-      "topicId": "8.4-point-2"
+      "key": "8.4:1hij4i5",
+      "text": "How does nearest-neighbor search work, and what is the difference between exact and approximate nearest-neighbor search (ANN)?",
+      "sourceTopic": "8.4 — Vector Databases",
+      "topicId": "8.4-supplement-0"
     },
     {
       "chapterId": "8.4",
       "phase": 8,
       "id": "question-04",
-      "key": "8.4:1kuvmvy",
-      "text": "How should you assess Weaviate for a retrieval application?",
-      "sourceTopic": "Weaviate",
-      "topicId": "8.4-point-3"
+      "key": "8.4:2uxvh8",
+      "text": "What is HNSW indexing, and how does it enable efficient similarity search?",
+      "sourceTopic": "8.4 — Vector Databases",
+      "topicId": "8.4-supplement-0"
     },
     {
       "chapterId": "8.4",
       "phase": 8,
       "id": "question-05",
-      "key": "8.4:1ajdupv",
-      "text": "What matters when choosing Qdrant for filtered vector search?",
-      "sourceTopic": "Qdrant",
-      "topicId": "8.4-point-4"
+      "key": "8.4:hsm1a6",
+      "text": "What is metadata-filtered vector search, and how does it work?",
+      "sourceTopic": "8.4 — Vector Databases",
+      "topicId": "8.4-supplement-0"
     },
     {
       "chapterId": "8.4",
       "phase": 8,
       "id": "question-06",
-      "key": "8.4:1bwv1t3",
-      "text": "Where can LanceDB fit into a retrieval system?",
-      "sourceTopic": "LanceDB",
-      "topicId": "8.4-point-5"
+      "key": "8.4:72nvbe",
+      "text": "What is hybrid search, and how does it combine BM25 keyword search with semantic vector search?",
+      "sourceTopic": "8.4 — Vector Databases",
+      "topicId": "8.4-supplement-0"
     },
     {
       "chapterId": "8.4",
       "phase": 8,
       "id": "question-07",
-      "key": "8.4:3bhtqg",
-      "text": "When is pgvector a useful choice for vector search?",
-      "sourceTopic": "pgvector",
-      "topicId": "8.4-point-6"
+      "key": "8.4:joq4w8",
+      "text": "How do namespaces and collections work in vector databases?",
+      "sourceTopic": "8.4 — Vector Databases",
+      "topicId": "8.4-supplement-0"
     },
     {
-      "chapterId": "8.4",
+      "chapterId": "8.5",
+      "phase": 8,
+      "id": "question-01",
+      "key": "8.5:sebn07",
+      "text": "How does an end-to-end RAG pipeline work, from document ingestion and embedding to retrieval and answer generation?",
+      "sourceTopic": "8.5 — RAG Pipeline & Advanced Retrieval",
+      "topicId": "8.5-supplement-0"
+    },
+    {
+      "chapterId": "8.5",
+      "phase": 8,
+      "id": "question-02",
+      "key": "8.5:1v8bixl",
+      "text": "What is Top-K retrieval, and how do you determine the optimal number of chunks to retrieve?",
+      "sourceTopic": "8.5 — RAG Pipeline & Advanced Retrieval",
+      "topicId": "8.5-supplement-0"
+    },
+    {
+      "chapterId": "8.5",
+      "phase": 8,
+      "id": "question-03",
+      "key": "8.5:ugsp5p",
+      "text": "What is HyDE (Hypothetical Document Embeddings), and how does it improve retrieval?",
+      "sourceTopic": "8.5 — RAG Pipeline & Advanced Retrieval",
+      "topicId": "8.5-supplement-0"
+    },
+    {
+      "chapterId": "8.5",
+      "phase": 8,
+      "id": "question-04",
+      "key": "8.5:qyo5tj",
+      "text": "How do query expansion, multi-query retrieval, and query decomposition improve retrieval for ambiguous or complex questions?",
+      "sourceTopic": "8.5 — RAG Pipeline & Advanced Retrieval",
+      "topicId": "8.5-supplement-0"
+    },
+    {
+      "chapterId": "8.5",
+      "phase": 8,
+      "id": "question-05",
+      "key": "8.5:1ectayq",
+      "text": "What is reranking, and how do cross-encoder models such as Cohere Rerank and BGE Reranker improve retrieval accuracy?",
+      "sourceTopic": "8.5 — RAG Pipeline & Advanced Retrieval",
+      "topicId": "8.5-supplement-0"
+    },
+    {
+      "chapterId": "8.5",
+      "phase": 8,
+      "id": "question-06",
+      "key": "8.5:v1ezgv",
+      "text": "What is self-query retrieval, and how does an LLM generate metadata filters from natural language?",
+      "sourceTopic": "8.5 — RAG Pipeline & Advanced Retrieval",
+      "topicId": "8.5-supplement-0"
+    },
+    {
+      "chapterId": "8.5",
+      "phase": 8,
+      "id": "question-07",
+      "key": "8.5:163oe74",
+      "text": "What is contextual compression, and how does it reduce irrelevant context before generation?",
+      "sourceTopic": "8.5 — RAG Pipeline & Advanced Retrieval",
+      "topicId": "8.5-supplement-0"
+    },
+    {
+      "chapterId": "8.5",
       "phase": 8,
       "id": "question-08",
-      "key": "8.4:q4nfy9",
-      "text": "How does MongoDB Vector Search relate to document data?",
-      "sourceTopic": "MongoDB Atlas",
-      "topicId": "8.4-point-7"
+      "key": "8.5:17rzsvk",
+      "text": "How do parent document retrievers and multi-vector retrievers improve retrieval and context preservation?",
+      "sourceTopic": "8.5 — RAG Pipeline & Advanced Retrieval",
+      "topicId": "8.5-supplement-0"
     },
     {
-      "chapterId": "8.4",
+      "chapterId": "8.5",
       "phase": 8,
       "id": "question-09",
-      "key": "8.4:v712tn",
-      "text": "How does Supabase support Postgres-backed vector retrieval?",
-      "sourceTopic": "Supabase",
-      "topicId": "8.4-point-8"
-    },
-    {
-      "chapterId": "8.4",
-      "phase": 8,
-      "id": "question-10",
-      "key": "8.4:14rr69b",
-      "text": "What should an indexing operation store besides a vector?",
-      "sourceTopic": "Indexing - storing embeddings with metadata",
-      "topicId": "8.4-point-9"
-    },
-    {
-      "chapterId": "8.4",
-      "phase": 8,
-      "id": "question-11",
-      "key": "8.4:1d183vm",
-      "text": "What does a top-K nearest-neighbor search return?",
-      "sourceTopic": "Similarity search - finding nearest neighbors",
-      "topicId": "8.4-point-10"
-    },
-    {
-      "chapterId": "8.4",
-      "phase": 8,
-      "id": "question-12",
-      "key": "8.4:116zfzn",
-      "text": "Why must metadata filtering be part of retrieval design?",
-      "sourceTopic": "Filtered search - metadata + vector similarity",
-      "topicId": "8.4-point-11"
-    },
-    {
-      "chapterId": "8.4",
-      "phase": 8,
-      "id": "question-13",
-      "key": "8.4:btmwlm",
-      "text": "How does hybrid search combine BM25 and vector retrieval?",
-      "sourceTopic": "Hybrid search - keyword + vector (BM25 + embeddings)",
-      "topicId": "8.4-point-12"
-    },
-    {
-      "chapterId": "8.4",
-      "phase": 8,
-      "id": "question-14",
-      "key": "8.4:axktqy",
-      "text": "Do namespaces or collections automatically guarantee tenant isolation?",
-      "sourceTopic": "Namespace/collection isolation - multi-tenant",
-      "topicId": "8.4-point-13"
-    },
-    {
-      "chapterId": "8.4",
-      "phase": 8,
-      "id": "question-15",
-      "key": "8.4:1sio3yb",
-      "text": "How does HNSW accelerate vector retrieval?",
-      "sourceTopic": "HNSW index - Hierarchical Navigable Small World (algorithm behind most vector DBs)",
-      "topicId": "8.4-point-14"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-01",
-      "key": "8.5:1br7cej",
-      "text": "What are the indexing and query-time stages of a basic RAG pipeline?",
-      "sourceTopic": "Basic RAG",
-      "topicId": "8.5-topic-0"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-02",
-      "key": "8.5:1437hkn",
-      "text": "How does HyDE use a hypothetical document for retrieval?",
-      "sourceTopic": "Hypothetical Document Embeddings (HyDE) - generate hypothetical answer, embed it for retrieval",
+      "key": "8.5:yvqlue",
+      "text": "How do you evaluate a RAG system using faithfulness, answer relevance, context precision, and context recall?",
+      "sourceTopic": "8.6 — RAG Evaluation",
       "topicId": "8.5-point-0"
     },
     {
       "chapterId": "8.5",
       "phase": 8,
-      "id": "question-03",
-      "key": "8.5:6w235o",
-      "text": "What does query expansion add to retrieval?",
-      "sourceTopic": "Query expansion - generate multiple query variants",
-      "topicId": "8.5-point-1"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-04",
-      "key": "8.5:7tusre",
-      "text": "Why rerank candidates after first-stage retrieval?",
-      "sourceTopic": "Reranking - use a cross-encoder to rerank retrieved chunks (Cohere Rerank, BGE Reranker)",
-      "topicId": "8.5-point-2"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-05",
-      "key": "8.5:fpwsam",
-      "text": "How does multi-query retrieval differ from decomposing a complex question?",
-      "sourceTopic": "Multi-query retrieval - decompose complex question into sub-queries",
-      "topicId": "8.5-point-3"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-06",
-      "key": "8.5:1f4z1n6",
-      "text": "How can self-querying produce safe structured filters?",
-      "sourceTopic": "Self-querying - LLM generates structured filter from natural language",
-      "topicId": "8.5-point-4"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-07",
-      "key": "8.5:1uz8dw6",
-      "text": "What is contextual compression in a RAG workflow?",
-      "sourceTopic": "Contextual compression - compress retrieved context before sending to LLM",
-      "topicId": "8.5-point-5"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-08",
-      "key": "8.5:mw7qpq",
-      "text": "Why retrieve small chunks but return a parent section?",
-      "sourceTopic": "Parent document retriever - retrieve small chunks, return parent document",
-      "topicId": "8.5-point-6"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-09",
-      "key": "8.5:18p9rn8",
-      "text": "How does a multi-vector retriever represent one document?",
-      "sourceTopic": "Multi-vector retriever - multiple embeddings per document (summary + full text)",
-      "topicId": "8.5-point-7"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
       "id": "question-10",
-      "key": "8.5:ot8yju",
-      "text": "What does faithfulness measure in a generated answer?",
-      "sourceTopic": "Faithfulness - is the answer grounded in retrieved context?",
-      "topicId": "8.5-point-8"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-11",
-      "key": "8.5:1r3mala",
-      "text": "How is answer relevance different from faithfulness?",
-      "sourceTopic": "Answer relevance - does the answer address the question?",
-      "topicId": "8.5-point-9"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-12",
-      "key": "8.5:1y7z7v9",
-      "text": "What does context precision tell you about retrieval?",
-      "sourceTopic": "Context precision - are the retrieved chunks relevant?",
-      "topicId": "8.5-point-10"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-13",
-      "key": "8.5:x7b6xm",
-      "text": "What does context recall tell you about retrieval?",
-      "sourceTopic": "Context recall - did we retrieve all necessary information?",
-      "topicId": "8.5-point-11"
-    },
-    {
-      "chapterId": "8.5",
-      "phase": 8,
-      "id": "question-14",
-      "key": "8.5:zu8irp",
-      "text": "How should Ragas, LangSmith, or TruLens fit into RAG evaluation?",
-      "sourceTopic": "Tools: RAGAs framework, LangSmith, TRULENS",
-      "topicId": "8.5-point-12"
+      "key": "8.5:je4g3h",
+      "text": "How do RAGAS, LangSmith, and TruLens help evaluate and debug RAG pipelines?",
+      "sourceTopic": "8.6 — RAG Evaluation",
+      "topicId": "8.5-point-0"
     },
     {
       "chapterId": "8.6",
       "phase": 8,
       "id": "question-01",
-      "key": "8.6:10ykntg",
-      "text": "How can documents be added without rebuilding the entire index?",
-      "sourceTopic": "Incremental indexing - adding new documents without reindexing",
+      "key": "8.6:q44hr",
+      "text": "How do incremental indexing and document versioning handle document additions, updates, and deletions?",
+      "sourceTopic": "8.7 — Production RAG",
       "topicId": "8.6-point-0"
     },
     {
       "chapterId": "8.6",
       "phase": 8,
       "id": "question-02",
-      "key": "8.6:1jh5nv7",
-      "text": "How should a RAG index handle document updates and deletions?",
-      "sourceTopic": "Document versioning - handling document updates",
-      "topicId": "8.6-point-1"
+      "key": "8.6:1syez13",
+      "text": "How do you implement multi-tenant data isolation and access control in a production RAG system?",
+      "sourceTopic": "8.7 — Production RAG",
+      "topicId": "8.6-point-0"
     },
     {
       "chapterId": "8.6",
       "phase": 8,
       "id": "question-03",
-      "key": "8.6:9uaejz",
-      "text": "Where must multi-tenant isolation be enforced in production RAG?",
-      "sourceTopic": "Multi-tenant isolation - per-user, per-org vector spaces",
-      "topicId": "8.6-point-2"
+      "key": "8.6:4egy9m",
+      "text": "How do embedding caching and query-result caching reduce latency and operational costs?",
+      "sourceTopic": "8.7 — Production RAG",
+      "topicId": "8.6-point-0"
     },
     {
       "chapterId": "8.6",
       "phase": 8,
       "id": "question-04",
-      "key": "8.6:1cceykg",
-      "text": "Which parts of a RAG pipeline are suitable for caching?",
-      "sourceTopic": "Caching - cache embeddings, cache query results",
-      "topicId": "8.6-point-3"
+      "key": "8.6:1qgjq0z",
+      "text": "How do you monitor retrieval quality, latency, cache hit rates, and system performance in production?",
+      "sourceTopic": "8.7 — Production RAG",
+      "topicId": "8.6-point-0"
     },
     {
       "chapterId": "8.6",
       "phase": 8,
       "id": "question-05",
-      "key": "8.6:w0ev2p",
-      "text": "What should production RAG monitoring track?",
-      "sourceTopic": "Monitoring - retrieval quality, latency, hit rates",
-      "topicId": "8.6-point-4"
-    },
-    {
-      "chapterId": "8.6",
-      "phase": 8,
-      "id": "question-06",
-      "key": "8.6:s6iger",
-      "text": "When should a RAG system say it does not have enough information?",
-      "sourceTopic": "Fallback - \"I don't know\" when context is insufficient",
-      "topicId": "8.6-point-5"
+      "key": "8.6:1jvqfae",
+      "text": "How do you handle insufficient context, irrelevant retrieval, and hallucinations using confidence thresholds and fallback mechanisms?",
+      "sourceTopic": "8.7 — Production RAG",
+      "topicId": "8.6-point-0"
     },
     {
       "chapterId": "9.1",
       "phase": 9,
       "id": "question-01",
-      "key": "9.1:2gy16d",
-      "text": "What makes an LLM application an agent?",
-      "sourceTopic": "Agent = LLM + Tools + Memory + Planning",
+      "key": "9.1:18iy7yt",
+      "text": "What is an AI agent, and how do LLMs, tools, memory, and planning work together?",
+      "sourceTopic": "9.1 — AI Agent Fundamentals",
       "topicId": "9.1-point-0"
     },
     {
       "chapterId": "9.1",
       "phase": 9,
       "id": "question-02",
-      "key": "9.1:11me6cl",
-      "text": "How does an agent differ from a fixed chain?",
-      "sourceTopic": "Difference between chain and agent - agents decide dynamically",
-      "topicId": "9.1-point-1"
+      "key": "9.1:kpxa24",
+      "text": "What is the difference between a chain and an agent, and when should you use each?",
+      "sourceTopic": "9.1 — AI Agent Fundamentals",
+      "topicId": "9.1-point-0"
     },
     {
       "chapterId": "9.1",
       "phase": 9,
       "id": "question-03",
-      "key": "9.1:1ke2lti",
-      "text": "How do ReAct, plan-and-execute, and multi-agent designs differ?",
-      "sourceTopic": "Types: ReAct, Plan-and-Execute, Multi-agent",
-      "topicId": "9.1-point-2"
+      "key": "9.1:hlybzb",
+      "text": "What are the different types of AI agents, and what are their advantages and limitations?",
+      "sourceTopic": "9.1 — AI Agent Fundamentals",
+      "topicId": "9.1-point-0"
     },
     {
       "chapterId": "9.1",
       "phase": 9,
       "id": "question-04",
-      "key": "9.1:s50nzg",
-      "text": "When should you choose an agent instead of a chain?",
-      "sourceTopic": "When to use agents vs chains",
-      "topicId": "9.1-point-3"
-    },
-    {
-      "chapterId": "9.1",
-      "phase": 9,
-      "id": "question-05",
-      "key": "9.1:1ffihi9",
-      "text": "What are the main failure risks in an agent loop?",
-      "sourceTopic": "Risks: cost, hallucination, infinite loops",
-      "topicId": "9.1-point-4"
+      "key": "9.1:1hwf4nu",
+      "text": "What are the key principles of Agentic AI: autonomy, goal-directedness, persistence, and adaptability?",
+      "sourceTopic": "9.1 — AI Agent Fundamentals",
+      "topicId": "9.1-point-0"
     },
     {
       "chapterId": "9.2",
       "phase": 9,
       "id": "question-01",
-      "key": "9.2:15tgxy8",
-      "text": "What should an agent's web-search tool return?",
-      "sourceTopic": "Web search tools (Tavily, SerpAPI, Bing)",
+      "key": "9.2:lgkyt",
+      "text": "What are agent tools, and how do AI agents select and execute the appropriate tool dynamically?",
+      "sourceTopic": "9.2 — Agent Tools & Memory",
       "topicId": "9.2-point-0"
     },
     {
       "chapterId": "9.2",
       "phase": 9,
       "id": "question-02",
-      "key": "9.2:1ksssop",
-      "text": "What responsibilities belong to a code-execution tool?",
-      "sourceTopic": "Code interpreter / execution",
-      "topicId": "9.2-point-1"
+      "key": "9.2:1x3eq21",
+      "text": "How do agents integrate web search, code execution, databases, file systems, external APIs, and MCP tools?",
+      "sourceTopic": "9.2 — Agent Tools & Memory",
+      "topicId": "9.2-point-0"
     },
     {
       "chapterId": "9.2",
       "phase": 9,
       "id": "question-03",
-      "key": "9.2:zbesdb",
-      "text": "Why give an agent a calculator instead of relying on generated arithmetic?",
-      "sourceTopic": "Calculator",
-      "topicId": "9.2-point-2"
+      "key": "9.2:1hd810o",
+      "text": "How do in-context, external, entity, summary, and episodic memory work, and when should you use each?",
+      "sourceTopic": "9.2 — Agent Tools & Memory",
+      "topicId": "9.2-point-0"
     },
     {
       "chapterId": "9.2",
       "phase": 9,
       "id": "question-04",
-      "key": "9.2:1trdbfp",
-      "text": "How should a database-query tool restrict agent access?",
-      "sourceTopic": "Database query tool",
-      "topicId": "9.2-point-3"
+      "key": "9.2:12g0bki",
+      "text": "How do you implement persistent memory for agents across multiple sessions?",
+      "sourceTopic": "9.2 — Agent Tools & Memory",
+      "topicId": "9.2-point-0"
     },
     {
       "chapterId": "9.2",
       "phase": 9,
       "id": "question-05",
-      "key": "9.2:170jvye",
-      "text": "How should a file read/write tool handle paths and changes?",
-      "sourceTopic": "File read/write tool",
+      "key": "9.2:1u0aqwg",
+      "text": "What is the ReAct framework, and how does its reasoning, action, and observation loop work?",
+      "sourceTopic": "9.3 — Agent Planning & Reasoning",
       "topicId": "9.2-point-4"
     },
     {
       "chapterId": "9.2",
       "phase": 9,
       "id": "question-06",
-      "key": "9.2:3vk3a4",
-      "text": "What should a general API-call tool allow?",
-      "sourceTopic": "API call tools",
-      "topicId": "9.2-point-5"
+      "key": "9.2:1jjpew5",
+      "text": "What is the Plan-and-Execute architecture, and how does it differ from ReAct?",
+      "sourceTopic": "9.3 — Agent Planning & Reasoning",
+      "topicId": "9.2-point-4"
     },
     {
       "chapterId": "9.2",
       "phase": 9,
       "id": "question-07",
-      "key": "9.2:lp6vcc",
-      "text": "How should a web-scraping tool handle retrieved pages?",
-      "sourceTopic": "Web scraping tools",
-      "topicId": "9.2-point-6"
+      "key": "9.2:9sp2f1",
+      "text": "What is Tree of Thoughts, and how does it explore multiple reasoning paths?",
+      "sourceTopic": "9.3 — Agent Planning & Reasoning",
+      "topicId": "9.2-point-4"
     },
     {
       "chapterId": "9.2",
       "phase": 9,
       "id": "question-08",
-      "key": "9.2:1hslhhd",
-      "text": "How should calendar and email actions work through MCP?",
-      "sourceTopic": "Calendar, email, calendar tools (via MCP)",
-      "topicId": "9.2-point-7"
-    },
-    {
-      "chapterId": "9.2",
-      "phase": 9,
-      "id": "question-09",
-      "key": "9.2:nex2ve",
-      "text": "What does in-context memory retain?",
-      "sourceTopic": "In-context memory - conversation history in prompt",
-      "topicId": "9.2-point-8"
-    },
-    {
-      "chapterId": "9.2",
-      "phase": 9,
-      "id": "question-10",
-      "key": "9.2:y147sk",
-      "text": "How does external memory differ from conversation history?",
-      "sourceTopic": "External memory - vector store of past interactions",
-      "topicId": "9.2-point-9"
-    },
-    {
-      "chapterId": "9.2",
-      "phase": 9,
-      "id": "question-11",
-      "key": "9.2:1p0e3xu",
-      "text": "What should entity memory store about a mentioned person or object?",
-      "sourceTopic": "Entity memory - tracking mentioned entities",
-      "topicId": "9.2-point-10"
-    },
-    {
-      "chapterId": "9.2",
-      "phase": 9,
-      "id": "question-12",
-      "key": "9.2:1tf492v",
-      "text": "What are the risks of summary memory?",
-      "sourceTopic": "Summary memory - compress old conversation",
-      "topicId": "9.2-point-11"
-    },
-    {
-      "chapterId": "9.2",
-      "phase": 9,
-      "id": "question-13",
-      "key": "9.2:rsdni9",
-      "text": "What is episodic memory in an agent system?",
-      "sourceTopic": "Episodic memory - remember specific past events",
-      "topicId": "9.2-point-12"
-    },
-    {
-      "chapterId": "9.2",
-      "phase": 9,
-      "id": "question-14",
-      "key": "9.2:31zkp",
-      "text": "How does a ReAct-style execution loop use observations?",
-      "sourceTopic": "ReAct (Reason + Act) - interleave thinking and action",
-      "topicId": "9.2-point-13"
-    },
-    {
-      "chapterId": "9.2",
-      "phase": 9,
-      "id": "question-15",
-      "key": "9.2:1mjjb7r",
-      "text": "When is plan-and-execute helpful?",
-      "sourceTopic": "Plan-and-execute - generate full plan first, then execute",
-      "topicId": "9.2-point-14"
-    },
-    {
-      "chapterId": "9.2",
-      "phase": 9,
-      "id": "question-16",
-      "key": "9.2:plu6dp",
-      "text": "What does Tree of Thoughts add to simple sequential generation?",
-      "sourceTopic": "Tree of Thoughts - explore multiple reasoning paths",
-      "topicId": "9.2-point-15"
-    },
-    {
-      "chapterId": "9.2",
-      "phase": 9,
-      "id": "question-17",
-      "key": "9.2:hhu3j0",
-      "text": "What is the idea behind MRKL systems?",
-      "sourceTopic": "MRKL (Modular Reasoning, Knowledge, Language)",
-      "topicId": "9.2-point-16"
+      "key": "9.2:1cng2hq",
+      "text": "What is MRKL architecture, and how does it combine LLM reasoning with external knowledge and specialized tools?",
+      "sourceTopic": "9.3 — Agent Planning & Reasoning",
+      "topicId": "9.2-point-4"
     },
     {
       "chapterId": "9.3",
       "phase": 9,
       "id": "question-01",
-      "key": "9.3:1m6ltkf",
-      "text": "What should an OpenAI function-tool schema define?",
-      "sourceTopic": "Define tools as JSON schemas",
+      "key": "9.3:rb0rmd",
+      "text": "What is function calling, and how does the complete tool execution lifecycle work between an LLM and an application?",
+      "sourceTopic": "9.4 — Function Calling & Tool Execution",
       "topicId": "9.3-point-0"
     },
     {
       "chapterId": "9.3",
       "phase": 9,
       "id": "question-02",
-      "key": "9.3:1v06v90",
-      "text": "How are tools made available to an OpenAI model call?",
-      "sourceTopic": "Attach to API call",
-      "topicId": "9.3-point-1"
+      "key": "9.3:e9ksoj",
+      "text": "How do OpenAI and Anthropic implement tool calling, and how do their tool definitions and response formats differ?",
+      "sourceTopic": "9.4 — Function Calling & Tool Execution",
+      "topicId": "9.3-point-0"
     },
     {
       "chapterId": "9.3",
       "phase": 9,
       "id": "question-03",
-      "key": "9.3:17dlotn",
-      "text": "How should an application parse OpenAI tool-call output?",
-      "sourceTopic": "Parse tool call responses",
-      "topicId": "9.3-point-2"
+      "key": "9.3:48t8b9",
+      "text": "What is parallel tool calling, and when should tools execute sequentially versus in parallel?",
+      "sourceTopic": "9.4 — Function Calling & Tool Execution",
+      "topicId": "9.3-point-0"
     },
     {
       "chapterId": "9.3",
       "phase": 9,
       "id": "question-04",
-      "key": "9.3:4pzkd9",
-      "text": "What must happen before executing a proposed tool call?",
-      "sourceTopic": "Execute tool, return result",
-      "topicId": "9.3-point-3"
+      "key": "9.3:14fo733",
+      "text": "How do you build robust tool systems using schema validation, error handling, timeouts, and retries?",
+      "sourceTopic": "9.4 — Function Calling & Tool Execution",
+      "topicId": "9.3-point-0"
     },
     {
       "chapterId": "9.3",
       "phase": 9,
       "id": "question-05",
-      "key": "9.3:19ubbol",
-      "text": "How does an OpenAI tool result continue the model conversation?",
-      "sourceTopic": "Continue conversation with tool result",
-      "topicId": "9.3-point-4"
-    },
-    {
-      "chapterId": "9.3",
-      "phase": 9,
-      "id": "question-06",
-      "key": "9.3:j0xp8o",
-      "text": "When can multiple tool calls run in parallel?",
-      "sourceTopic": "Parallel tool calls",
-      "topicId": "9.3-point-5"
-    },
-    {
-      "chapterId": "9.3",
-      "phase": 9,
-      "id": "question-07",
-      "key": "9.3:18qtj5b",
-      "text": "What does an Anthropic Messages tool definition contain?",
-      "sourceTopic": "Tool definition format",
-      "topicId": "9.3-point-6"
-    },
-    {
-      "chapterId": "9.3",
-      "phase": 9,
-      "id": "question-08",
-      "key": "9.3:1d0zel8",
-      "text": "How is a tool result returned to Claude's Messages API?",
-      "sourceTopic": "Tool result format",
-      "topicId": "9.3-point-7"
-    },
-    {
-      "chapterId": "9.3",
-      "phase": 9,
-      "id": "question-09",
-      "key": "9.3:15j1mzx",
-      "text": "How should a Claude workflow handle multiple tool-use blocks?",
-      "sourceTopic": "Multi-tool usage",
-      "topicId": "9.3-point-8"
-    },
-    {
-      "chapterId": "9.3",
-      "phase": 9,
-      "id": "question-10",
-      "key": "9.3:2gr7f3",
-      "text": "What should input validation check beyond JSON parsing?",
-      "sourceTopic": "Tool validation - input schema validation",
-      "topicId": "9.3-point-9"
-    },
-    {
-      "chapterId": "9.3",
-      "phase": 9,
-      "id": "question-11",
-      "key": "9.3:1o8lnf5",
-      "text": "How should tool failures be communicated to an agent?",
-      "sourceTopic": "Tool error handling - graceful failure",
-      "topicId": "9.3-point-10"
-    },
-    {
-      "chapterId": "9.3",
-      "phase": 9,
-      "id": "question-12",
-      "key": "9.3:tlh6xb",
-      "text": "How should tool timeouts fit into the overall agent deadline?",
-      "sourceTopic": "Tool timeouts",
-      "topicId": "9.3-point-11"
-    },
-    {
-      "chapterId": "9.3",
-      "phase": 9,
-      "id": "question-13",
-      "key": "9.3:1g5cvxo",
-      "text": "Where should tool authorization be enforced?",
-      "sourceTopic": "Tool authorization - what can the agent do?",
-      "topicId": "9.3-point-12"
-    },
-    {
-      "chapterId": "9.3",
-      "phase": 9,
-      "id": "question-14",
-      "key": "9.3:obvle9",
-      "text": "What should a sandboxed execution environment restrict?",
-      "sourceTopic": "Sandboxed code execution",
-      "topicId": "9.3-point-13"
+      "key": "9.3:qrdm9i",
+      "text": "How do tool authorization, permission boundaries, and sandboxed execution prevent unauthorized or unsafe actions?",
+      "sourceTopic": "9.4 — Function Calling & Tool Execution",
+      "topicId": "9.3-point-0"
     },
     {
       "chapterId": "9.4",
       "phase": 9,
       "id": "question-01",
-      "key": "9.4:l60web",
-      "text": "How does a supervisor-worker agent pattern coordinate work?",
-      "sourceTopic": "Supervisor → Worker agents (hierarchical)",
+      "key": "9.4:16z2af0",
+      "text": "What is a multi-agent system, and when should you choose it over a single-agent architecture?",
+      "sourceTopic": "9.5 — Multi-Agent Systems",
       "topicId": "9.4-point-0"
     },
     {
       "chapterId": "9.4",
       "phase": 9,
       "id": "question-02",
-      "key": "9.4:lywxr0",
-      "text": "When is peer-to-peer agent collaboration appropriate?",
-      "sourceTopic": "Peer-to-peer agents (collaborative)",
-      "topicId": "9.4-point-1"
+      "key": "9.4:1fmnpl3",
+      "text": "How do supervisor-worker, peer-to-peer, sequential pipeline, and generator-critic architectures work, and when should you use each?",
+      "sourceTopic": "9.5 — Multi-Agent Systems",
+      "topicId": "9.4-point-0"
     },
     {
       "chapterId": "9.4",
       "phase": 9,
       "id": "question-03",
-      "key": "9.4:1fjc6ne",
-      "text": "How do sequential specialist agents form a pipeline?",
-      "sourceTopic": "Pipeline agents (sequential specialists)",
-      "topicId": "9.4-point-2"
+      "key": "9.4:jegv0h",
+      "text": "How does LangGraph implement multi-agent workflows using shared state, conditional edges, and parallel execution?",
+      "sourceTopic": "9.5 — Multi-Agent Systems",
+      "topicId": "9.4-point-0"
     },
     {
       "chapterId": "9.4",
       "phase": 9,
       "id": "question-04",
-      "key": "9.4:19yv1sh",
-      "text": "What can a critic-generator pattern improve, and what can it miss?",
-      "sourceTopic": "Adversarial agents (critic + generator)",
-      "topicId": "9.4-point-3"
+      "key": "9.4:154vxuq",
+      "text": "How do agents communicate, delegate tasks, and coordinate their results in multi-agent systems?",
+      "sourceTopic": "9.5 — Multi-Agent Systems",
+      "topicId": "9.4-point-0"
     },
     {
       "chapterId": "9.4",
       "phase": 9,
       "id": "question-05",
-      "key": "9.4:1einjam",
-      "text": "How should LangGraph shared state be designed for multiple agents?",
-      "sourceTopic": "Stateful graphs with shared state",
-      "topicId": "9.4-point-4"
+      "key": "9.4:1mz8uao",
+      "text": "How does human-in-the-loop work in agentic workflows using checkpoints, approvals, and escalations?",
+      "sourceTopic": "9.5 — Multi-Agent Systems",
+      "topicId": "9.4-point-0"
     },
     {
       "chapterId": "9.4",
       "phase": 9,
       "id": "question-06",
-      "key": "9.4:ghl2ft",
-      "text": "How do conditional edges support dynamic routing?",
-      "sourceTopic": "Conditional edges - dynamic routing",
-      "topicId": "9.4-point-5"
-    },
-    {
-      "chapterId": "9.4",
-      "phase": 9,
-      "id": "question-07",
-      "key": "9.4:5ad0i9",
-      "text": "What must be coordinated when graph agents execute in parallel?",
-      "sourceTopic": "Parallel execution of agents",
-      "topicId": "9.4-point-6"
-    },
-    {
-      "chapterId": "9.4",
-      "phase": 9,
-      "id": "question-08",
-      "key": "9.4:1nhqbf4",
-      "text": "How do human-in-the-loop checkpoints support an agent workflow?",
-      "sourceTopic": "Human-in-the-loop checkpoints",
-      "topicId": "9.4-point-7"
-    },
-    {
-      "chapterId": "9.4",
-      "phase": 9,
-      "id": "question-09",
-      "key": "9.4:1pyq3gn",
-      "text": "What should an agent-to-agent message protocol define?",
-      "sourceTopic": "Agent communication protocols",
-      "topicId": "9.4-point-8"
-    },
-    {
-      "chapterId": "9.4",
-      "phase": 9,
-      "id": "question-10",
-      "key": "9.4:anm91v",
-      "text": "How should Writer, Reviewer, and Tester agents cooperate on code?",
-      "sourceTopic": "Code review system: Writer + Reviewer + Tester agents",
-      "topicId": "9.4-point-9"
-    },
-    {
-      "chapterId": "9.4",
-      "phase": 9,
-      "id": "question-11",
-      "key": "9.4:sifbeg",
-      "text": "How should a research team of agents maintain evidence quality?",
-      "sourceTopic": "Research system: Planner + Researcher + Synthesizer agents",
-      "topicId": "9.4-point-10"
-    },
-    {
-      "chapterId": "9.4",
-      "phase": 9,
-      "id": "question-12",
-      "key": "9.4:526ht3",
-      "text": "How should a PM-Engineer-QA agent workflow handle software delivery?",
-      "sourceTopic": "Software development: PM + Engineer + QA agents (Devin-style)",
-      "topicId": "9.4-point-11"
-    },
-    {
-      "chapterId": "9.4",
-      "phase": 9,
-      "id": "question-13",
-      "key": "9.4:xlnb06",
-      "text": "How can a customer-support agent system route and escalate cases?",
-      "sourceTopic": "Customer support: Classifier + Specialist + Escalation agents",
-      "topicId": "9.4-point-12"
+      "key": "9.4:3bl27f",
+      "text": "How do you design multi-agent systems for real-world applications such as code review, research, software development, and customer support?",
+      "sourceTopic": "9.5 — Multi-Agent Systems",
+      "topicId": "9.4-point-0"
     },
     {
       "chapterId": "9.5",
       "phase": 9,
       "id": "question-01",
-      "key": "9.5:12wl0hn",
-      "text": "What does autonomy mean in a production agentic system?",
-      "sourceTopic": "Autonomy - agents make decisions without human input per step",
+      "key": "9.5:1lqjze1",
+      "text": "How do agents decompose complex tasks into subtasks, track progress, and determine task completion?",
+      "sourceTopic": "9.6 — Production Agentic Systems",
       "topicId": "9.5-point-0"
     },
     {
       "chapterId": "9.5",
       "phase": 9,
       "id": "question-02",
-      "key": "9.5:vzcsni",
-      "text": "How should an agent's goal be defined?",
-      "sourceTopic": "Goal-directedness - agents work toward specified objectives",
-      "topicId": "9.5-point-1"
+      "key": "9.5:1lciu1k",
+      "text": "How do you implement persistence, checkpointing, and error recovery in long-running agentic workflows?",
+      "sourceTopic": "9.6 — Production Agentic Systems",
+      "topicId": "9.5-point-0"
     },
     {
       "chapterId": "9.5",
       "phase": 9,
       "id": "question-03",
-      "key": "9.5:lxdlq9",
-      "text": "What state should persist across agent interactions?",
-      "sourceTopic": "Persistence - agents maintain state across interactions",
-      "topicId": "9.5-point-2"
+      "key": "9.5:ifhxqy",
+      "text": "How do you prevent infinite loops, unnecessary tool calls, and excessive token consumption using execution limits and cost controls?",
+      "sourceTopic": "9.6 — Production Agentic Systems",
+      "topicId": "9.5-point-0"
     },
     {
       "chapterId": "9.5",
       "phase": 9,
       "id": "question-04",
-      "key": "9.5:o5ooqp",
-      "text": "How should an agent adapt when feedback contradicts its plan?",
-      "sourceTopic": "Adaptability - agents adjust based on feedback",
-      "topicId": "9.5-point-3"
+      "key": "9.5:1dgxyzw",
+      "text": "How do you implement observability and audit trails for agent decisions, tool calls, latency, and costs?",
+      "sourceTopic": "9.6 — Production Agentic Systems",
+      "topicId": "9.5-point-0"
     },
     {
       "chapterId": "9.5",
       "phase": 9,
       "id": "question-05",
-      "key": "9.5:j6i8bg",
-      "text": "How should a complex agent task be decomposed?",
-      "sourceTopic": "Task decomposition - breaking complex tasks into subtasks",
-      "topicId": "9.5-point-4"
+      "key": "9.5:1yekanz",
+      "text": "How do you prevent agent hallucinations, prompt injection, and unsafe tool execution using guardrails and input/output validation?",
+      "sourceTopic": "9.6 — Production Agentic Systems",
+      "topicId": "9.5-point-0"
     },
     {
       "chapterId": "9.5",
       "phase": 9,
       "id": "question-06",
-      "key": "9.5:11nfc2r",
-      "text": "What should progress tracking show during a multi-step run?",
-      "sourceTopic": "Progress tracking - monitoring multi-step completion",
-      "topicId": "9.5-point-5"
+      "key": "9.5:1y96cjm",
+      "text": "How do you evaluate the reliability and performance of an agentic system using task success rate, tool selection accuracy, latency, and cost?",
+      "sourceTopic": "9.6 — Production Agentic Systems",
+      "topicId": "9.5-point-0"
     },
     {
-      "chapterId": "9.5",
-      "phase": 9,
+      "chapterId": "10.1",
+      "phase": 10,
+      "id": "question-01",
+      "key": "10.1:gl0yrk",
+      "text": "What is fine-tuning, and how does it differ from pretraining and instruction tuning?",
+      "sourceTopic": "10.1 — Fine-Tuning Fundamentals",
+      "topicId": "10.1-supplement-0"
+    },
+    {
+      "chapterId": "10.1",
+      "phase": 10,
+      "id": "question-02",
+      "key": "10.1:pqc7z2",
+      "text": "When should you use fine-tuning instead of RAG or prompt engineering, and what are its limitations?",
+      "sourceTopic": "10.1 — Fine-Tuning Fundamentals",
+      "topicId": "10.1-supplement-0"
+    },
+    {
+      "chapterId": "10.1",
+      "phase": 10,
+      "id": "question-03",
+      "key": "10.1:6ax5qu",
+      "text": "How does full fine-tuning differ from parameter-efficient fine-tuning (PEFT) in terms of cost, computational requirements, and performance?",
+      "sourceTopic": "10.1 — Fine-Tuning Fundamentals",
+      "topicId": "10.1-supplement-0"
+    },
+    {
+      "chapterId": "10.2",
+      "phase": 10,
+      "id": "question-01",
+      "key": "10.2:1060yc2",
+      "text": "How does the end-to-end fine-tuning pipeline work, from dataset preparation to model deployment?",
+      "sourceTopic": "10.2 — Full Fine-Tuning",
+      "topicId": "10.2-supplement-0"
+    },
+    {
+      "chapterId": "10.2",
+      "phase": 10,
+      "id": "question-02",
+      "key": "10.2:cdlzlt",
+      "text": "How do learning rate, epochs, batch size, and gradient accumulation affect fine-tuning?",
+      "sourceTopic": "10.2 — Full Fine-Tuning",
+      "topicId": "10.2-supplement-0"
+    },
+    {
+      "chapterId": "10.2",
+      "phase": 10,
+      "id": "question-03",
+      "key": "10.2:k6gzrj",
+      "text": "What are overfitting, underfitting, and catastrophic forgetting, and how do you prevent them during fine-tuning?",
+      "sourceTopic": "10.2 — Full Fine-Tuning",
+      "topicId": "10.2-supplement-0"
+    },
+    {
+      "chapterId": "10.2",
+      "phase": 10,
+      "id": "question-04",
+      "key": "10.2:1t3n0wi",
+      "text": "How do you fine-tune a model using the OpenAI Fine-Tuning API versus the Hugging Face Trainer API?",
+      "sourceTopic": "10.2 — Full Fine-Tuning",
+      "topicId": "10.2-supplement-0"
+    },
+    {
+      "chapterId": "10.3",
+      "phase": 10,
+      "id": "question-01",
+      "key": "10.3:1og3s92",
+      "text": "What is LoRA, and how does it fine-tune models using low-rank trainable matrices while keeping base model weights frozen?",
+      "sourceTopic": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "topicId": "10.3-supplement-0"
+    },
+    {
+      "chapterId": "10.3",
+      "phase": 10,
+      "id": "question-02",
+      "key": "10.3:bhh5x3",
+      "text": "How do LoRA rank, alpha, dropout, and target layer selection affect training efficiency and model performance?",
+      "sourceTopic": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "topicId": "10.3-supplement-0"
+    },
+    {
+      "chapterId": "10.3",
+      "phase": 10,
+      "id": "question-03",
+      "key": "10.3:calnt6",
+      "text": "How do LoRA adapters work during inference, and when should you merge them into the base model?",
+      "sourceTopic": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "topicId": "10.3-supplement-0"
+    },
+    {
+      "chapterId": "10.3",
+      "phase": 10,
+      "id": "question-04",
+      "key": "10.3:3xlv8b",
+      "text": "What is QLoRA, and how does it combine 4-bit quantization and LoRA to reduce GPU memory requirements?",
+      "sourceTopic": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "topicId": "10.3-supplement-0"
+    },
+    {
+      "chapterId": "10.3",
+      "phase": 10,
+      "id": "question-05",
+      "key": "10.3:15rm8od",
+      "text": "What is NF4 quantization, and how do double quantization and paged optimizers improve QLoRA efficiency?",
+      "sourceTopic": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "topicId": "10.3-supplement-0"
+    },
+    {
+      "chapterId": "10.3",
+      "phase": 10,
+      "id": "question-06",
+      "key": "10.3:36s7nk",
+      "text": "How do LoRA and QLoRA differ in terms of memory consumption, training speed, and model quality?",
+      "sourceTopic": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "topicId": "10.3-supplement-0"
+    },
+    {
+      "chapterId": "10.3",
+      "phase": 10,
       "id": "question-07",
-      "key": "9.5:fgfvsh",
-      "text": "How should an agent recover from a failed step?",
-      "sourceTopic": "Error recovery - retrying failed steps",
-      "topicId": "9.5-point-6"
+      "key": "10.3:eg8c30",
+      "text": "How do Prefix Tuning, Prompt Tuning, and IA3 work, and how do they differ from LoRA?",
+      "sourceTopic": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "topicId": "10.3-supplement-0"
     },
     {
-      "chapterId": "9.5",
-      "phase": 9,
+      "chapterId": "10.3",
+      "phase": 10,
       "id": "question-08",
-      "key": "9.5:1flh1n",
-      "text": "When should an agent pause for human input?",
-      "sourceTopic": "Human escalation - when to pause and ask for input",
-      "topicId": "9.5-point-7"
+      "key": "10.3:177h7i6",
+      "text": "How do you estimate GPU VRAM requirements for full fine-tuning, LoRA, and QLoRA?",
+      "sourceTopic": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "topicId": "10.3-supplement-0"
     },
     {
-      "chapterId": "9.5",
-      "phase": 9,
-      "id": "question-09",
-      "key": "9.5:o996i2",
-      "text": "What belongs in an audit trail for agent decisions and actions?",
-      "sourceTopic": "Audit trails - logging every agent decision",
-      "topicId": "9.5-point-8"
+      "chapterId": "10.4",
+      "phase": 10,
+      "id": "question-01",
+      "key": "10.4:x3yxlg",
+      "text": "How do Hugging Face Transformers, PEFT, and TRL work together in a fine-tuning pipeline?",
+      "sourceTopic": "10.4 — Fine-Tuning Tools & Frameworks",
+      "topicId": "10.4-supplement-0"
     },
     {
-      "chapterId": "9.5",
-      "phase": 9,
-      "id": "question-10",
-      "key": "9.5:1441yb6",
-      "text": "How should confirmation work for an irreversible operation?",
-      "sourceTopic": "Action confirmation for irreversible operations",
-      "topicId": "9.5-point-9"
+      "chapterId": "10.4",
+      "phase": 10,
+      "id": "question-02",
+      "key": "10.4:bazs3b",
+      "text": "How do Unsloth, Axolotl, and LLaMA-Factory differ, and when should you choose each?",
+      "sourceTopic": "10.4 — Fine-Tuning Tools & Frameworks",
+      "topicId": "10.4-supplement-0"
     },
     {
-      "chapterId": "9.5",
-      "phase": 9,
-      "id": "question-11",
-      "key": "9.5:15y0h8o",
-      "text": "How should an agent's scope be limited?",
-      "sourceTopic": "Scope limitation - what agents can and cannot do",
-      "topicId": "9.5-point-10"
+      "chapterId": "10.4",
+      "phase": 10,
+      "id": "question-03",
+      "key": "10.4:k1l2yf",
+      "text": "How do Weights & Biases and MLflow help with experiment tracking, checkpoint management, and model versioning?",
+      "sourceTopic": "10.4 — Fine-Tuning Tools & Frameworks",
+      "topicId": "10.4-supplement-0"
     },
     {
-      "chapterId": "9.5",
-      "phase": 9,
-      "id": "question-12",
-      "key": "9.5:1hpfpd7",
-      "text": "How can a maximum spending limit be enforced per run?",
-      "sourceTopic": "Cost controls - maximum spend per agent run",
-      "topicId": "9.5-point-11"
+      "chapterId": "10.5",
+      "phase": 10,
+      "id": "question-01",
+      "key": "10.5:1q6tvip",
+      "text": "How do Alpaca, ShareGPT, and preference-based DPO dataset formats differ, and when should you use each?",
+      "sourceTopic": "10.5 — Dataset Preparation",
+      "topicId": "10.5-supplement-0"
     },
     {
-      "chapterId": "9.5",
-      "phase": 9,
-      "id": "question-13",
-      "key": "9.5:9tzhb9",
-      "text": "Why is sandboxing still needed for an agent with good prompts?",
-      "sourceTopic": "Sandboxing code execution",
-      "topicId": "9.5-point-12"
+      "chapterId": "10.5",
+      "phase": 10,
+      "id": "question-02",
+      "key": "10.5:m724zd",
+      "text": "How do you prepare a high-quality fine-tuning dataset using data cleaning, deduplication, filtering, and augmentation?",
+      "sourceTopic": "10.5 — Dataset Preparation",
+      "topicId": "10.5-supplement-0"
     },
     {
-      "chapterId": "9.5",
-      "phase": 9,
-      "id": "question-14",
-      "key": "9.5:1w9bm0o",
-      "text": "What should be validated at an agent system's input and output boundaries?",
-      "sourceTopic": "Input/output validation",
-      "topicId": "9.5-point-13"
+      "chapterId": "10.5",
+      "phase": 10,
+      "id": "question-03",
+      "key": "10.5:n73f0s",
+      "text": "How do dataset size, quality, diversity, and data mixing affect fine-tuning performance?",
+      "sourceTopic": "10.5 — Dataset Preparation",
+      "topicId": "10.5-supplement-0"
+    },
+    {
+      "chapterId": "10.5",
+      "phase": 10,
+      "id": "question-04",
+      "key": "10.5:1bxradn",
+      "text": "How do you split datasets into training, validation, and test sets while preventing data leakage?",
+      "sourceTopic": "10.5 — Dataset Preparation",
+      "topicId": "10.5-supplement-0"
+    },
+    {
+      "chapterId": "10.5",
+      "phase": 10,
+      "id": "question-05",
+      "key": "10.5:y4z7sc",
+      "text": "What are chat templates, special tokens, and loss masking, and why are they important for fine-tuning conversational models?",
+      "sourceTopic": "10.5 — Dataset Preparation",
+      "topicId": "10.5-supplement-0"
+    },
+    {
+      "chapterId": "10.6",
+      "phase": 10,
+      "id": "question-01",
+      "key": "10.6:11t4far",
+      "text": "How do you evaluate fine-tuned models using task-specific metrics such as BLEU, ROUGE, F1, and accuracy?",
+      "sourceTopic": "10.6 — Fine-Tuning Evaluation",
+      "topicId": "10.6-supplement-0"
+    },
+    {
+      "chapterId": "10.6",
+      "phase": 10,
+      "id": "question-02",
+      "key": "10.6:1e5hjur",
+      "text": "What are MMLU, HumanEval, and MT-Bench, and what model capabilities do they evaluate?",
+      "sourceTopic": "10.6 — Fine-Tuning Evaluation",
+      "topicId": "10.6-supplement-0"
+    },
+    {
+      "chapterId": "10.6",
+      "phase": 10,
+      "id": "question-03",
+      "key": "10.6:tnqqbk",
+      "text": "How do human evaluation and LLM-as-judge evaluation work, and what are their limitations?",
+      "sourceTopic": "10.6 — Fine-Tuning Evaluation",
+      "topicId": "10.6-supplement-0"
+    },
+    {
+      "chapterId": "10.6",
+      "phase": 10,
+      "id": "question-04",
+      "key": "10.6:16zogm6",
+      "text": "How do you perform regression testing and compare a fine-tuned model against its base model?",
+      "sourceTopic": "10.6 — Fine-Tuning Evaluation",
+      "topicId": "10.6-supplement-0"
+    },
+    {
+      "chapterId": "10.6",
+      "phase": 10,
+      "id": "question-05",
+      "key": "10.6:1d7acmq",
+      "text": "How do you determine whether fine-tuning has actually improved the model enough to justify its training and deployment costs?",
+      "sourceTopic": "10.6 — Fine-Tuning Evaluation",
+      "topicId": "10.6-supplement-0"
     },
     {
       "chapterId": "11.1",
       "phase": 11,
       "id": "question-01",
-      "key": "11.1:aw8jij",
-      "text": "How does a variational autoencoder connect an encoder, latent space, and decoder?",
-      "sourceTopic": "Encoder → latent space → decoder",
+      "key": "11.1:uv1mfr",
+      "text": "What is a Variational Autoencoder (VAE), and how do its encoder, latent space, and decoder work together?",
+      "sourceTopic": "11.1 — Variational Autoencoders (VAEs)",
       "topicId": "11.1-point-0"
     },
     {
       "chapterId": "11.1",
       "phase": 11,
       "id": "question-02",
-      "key": "11.1:g9l8ab",
-      "text": "Why does a VAE combine reconstruction and KL-divergence terms?",
-      "sourceTopic": "KL divergence loss + reconstruction loss",
-      "topicId": "11.1-point-1"
+      "key": "11.1:iwwr3j",
+      "text": "How does a VAE differ from a traditional autoencoder?",
+      "sourceTopic": "11.1 — Variational Autoencoders (VAEs)",
+      "topicId": "11.1-point-0"
     },
     {
       "chapterId": "11.1",
       "phase": 11,
       "id": "question-03",
-      "key": "11.1:1gc52wc",
-      "text": "How does the reparameterization trick enable VAE training?",
-      "sourceTopic": "Reparameterization trick",
-      "topicId": "11.1-point-2"
+      "key": "11.1:1h9cdsr",
+      "text": "How do reconstruction loss, KL divergence, and the reparameterization trick enable VAE training?",
+      "sourceTopic": "11.1 — Variational Autoencoders (VAEs)",
+      "topicId": "11.1-point-0"
     },
     {
       "chapterId": "11.1",
       "phase": 11,
       "id": "question-04",
-      "key": "11.1:1i6xkd8",
-      "text": "How can a VAE support image generation and anomaly detection?",
-      "sourceTopic": "Applications: image generation, anomaly detection",
-      "topicId": "11.1-point-3"
+      "key": "11.1:rb8hhr",
+      "text": "How are VAEs used for image generation and anomaly detection, and what are their limitations?",
+      "sourceTopic": "11.1 — Variational Autoencoders (VAEs)",
+      "topicId": "11.1-point-0"
     },
     {
       "chapterId": "11.2",
       "phase": 11,
       "id": "question-01",
-      "key": "11.2:1ilsbt6",
-      "text": "What are the roles of a GAN generator and discriminator?",
-      "sourceTopic": "Generator vs Discriminator",
+      "key": "11.2:e9cj57",
+      "text": "What is a GAN, and how do the generator and discriminator learn through adversarial training and the minimax objective?",
+      "sourceTopic": "11.2 — Generative Adversarial Networks (GANs)",
       "topicId": "11.2-point-0"
     },
     {
       "chapterId": "11.2",
       "phase": 11,
       "id": "question-02",
-      "key": "11.2:1yp7am3",
-      "text": "What does the GAN minimax objective try to achieve?",
-      "sourceTopic": "Minimax game",
-      "topicId": "11.2-point-1"
+      "key": "11.2:182m81w",
+      "text": "What is mode collapse, why does GAN training become unstable, and how can these problems be addressed?",
+      "sourceTopic": "11.2 — Generative Adversarial Networks (GANs)",
+      "topicId": "11.2-point-0"
     },
     {
       "chapterId": "11.2",
       "phase": 11,
       "id": "question-03",
-      "key": "11.2:1vvketh",
-      "text": "What is mode collapse, and how can it be detected?",
-      "sourceTopic": "Mode collapse - the main challenge",
-      "topicId": "11.2-point-2"
-    },
-    {
-      "chapterId": "11.2",
-      "phase": 11,
-      "id": "question-04",
-      "key": "11.2:xe91za",
-      "text": "How does a conditional GAN differ from an unconditional GAN?",
-      "sourceTopic": "Conditional GANs (cGAN)",
-      "topicId": "11.2-point-3"
-    },
-    {
-      "chapterId": "11.2",
-      "phase": 11,
-      "id": "question-05",
-      "key": "11.2:oiyxy5",
-      "text": "What architectural ideas distinguish DCGAN and StyleGAN?",
-      "sourceTopic": "StyleGAN, DCGAN",
-      "topicId": "11.2-point-4"
-    },
-    {
-      "chapterId": "11.2",
-      "phase": 11,
-      "id": "question-06",
-      "key": "11.2:15y7duk",
-      "text": "When are GANs useful for image synthesis or style transfer?",
-      "sourceTopic": "Applications: image synthesis, style transfer",
-      "topicId": "11.2-point-5"
+      "key": "11.2:kk9b9f",
+      "text": "How do Conditional GANs, DCGAN, and StyleGAN differ in architecture and applications?",
+      "sourceTopic": "11.2 — Generative Adversarial Networks (GANs)",
+      "topicId": "11.2-point-0"
     },
     {
       "chapterId": "11.3",
       "phase": 11,
       "id": "question-01",
-      "key": "11.3:1fmv1d9",
-      "text": "What happens during the forward process of a diffusion model?",
-      "sourceTopic": "Forward process - adding noise to data",
+      "key": "11.3:xi3m0n",
+      "text": "What is a diffusion model, and how do forward noise addition and reverse denoising enable image generation?",
+      "sourceTopic": "11.3 — Diffusion Models",
       "topicId": "11.3-point-0"
     },
     {
       "chapterId": "11.3",
       "phase": 11,
       "id": "question-02",
-      "key": "11.3:1x5yi8k",
-      "text": "How does the reverse diffusion process generate a sample?",
-      "sourceTopic": "Reverse process - learning to denoise",
-      "topicId": "11.3-point-1"
+      "key": "11.3:128vgr3",
+      "text": "What are DDPM and score matching, and how do they help diffusion models learn the denoising process?",
+      "sourceTopic": "11.3 — Diffusion Models",
+      "topicId": "11.3-point-0"
     },
     {
       "chapterId": "11.3",
       "phase": 11,
       "id": "question-03",
-      "key": "11.3:a8oh55",
-      "text": "What is the central training idea in DDPM?",
-      "sourceTopic": "DDPM (Denoising Diffusion Probabilistic Models)",
-      "topicId": "11.3-point-2"
+      "key": "11.3:x9stsn",
+      "text": "How does DDIM differ from DDPM, and how does it accelerate image generation?",
+      "sourceTopic": "11.3 — Diffusion Models",
+      "topicId": "11.3-point-0"
     },
     {
       "chapterId": "11.3",
       "phase": 11,
       "id": "question-04",
-      "key": "11.3:p8hxzm",
-      "text": "What does score matching mean in diffusion modeling?",
-      "sourceTopic": "Score matching",
-      "topicId": "11.3-point-3"
+      "key": "11.3:1ixd7r0",
+      "text": "What is classifier-free guidance, and how does guidance scale affect generated images?",
+      "sourceTopic": "11.3 — Diffusion Models",
+      "topicId": "11.3-point-0"
     },
     {
       "chapterId": "11.3",
       "phase": 11,
       "id": "question-05",
-      "key": "11.3:ncpf0b",
-      "text": "How can DDIM sampling reduce diffusion generation time?",
-      "sourceTopic": "DDIM - faster sampling",
-      "topicId": "11.3-point-4"
+      "key": "11.3:r0a9yu",
+      "text": "How does Stable Diffusion work using a text encoder, denoising network, latent space, scheduler, and VAE?",
+      "sourceTopic": "11.3 — Diffusion Models",
+      "topicId": "11.3-point-0"
     },
     {
       "chapterId": "11.3",
       "phase": 11,
       "id": "question-06",
-      "key": "11.3:1j072dv",
-      "text": "How does classifier-free guidance steer a diffusion model?",
-      "sourceTopic": "Classifier-free guidance",
-      "topicId": "11.3-point-5"
+      "key": "11.3:w82lwo",
+      "text": "What is ControlNet, and how does it enable controlled image generation using poses, edges, and depth maps?",
+      "sourceTopic": "11.3 — Diffusion Models",
+      "topicId": "11.3-point-0"
     },
     {
       "chapterId": "11.3",
       "phase": 11,
       "id": "question-07",
-      "key": "11.3:1kcx7g",
-      "text": "What are the main parts of a classic Stable Diffusion pipeline?",
-      "sourceTopic": "Stable Diffusion architecture",
-      "topicId": "11.3-point-6"
-    },
-    {
-      "chapterId": "11.3",
-      "phase": 11,
-      "id": "question-08",
-      "key": "11.3:mx8m69",
-      "text": "What does ControlNet add to text-to-image diffusion?",
-      "sourceTopic": "ControlNet - conditional generation",
-      "topicId": "11.3-point-7"
+      "key": "11.3:pcco0m",
+      "text": "How do VAEs, GANs, and diffusion models compare in generation quality, diversity, training stability, and computational cost?",
+      "sourceTopic": "11.3 — Diffusion Models",
+      "topicId": "11.3-point-0"
     },
     {
       "chapterId": "11.4",
       "phase": 11,
       "id": "question-01",
-      "key": "11.4:1d6tg20",
-      "text": "How should a DALL-E 3 lesson be used in a current OpenAI image integration?",
-      "sourceTopic": "DALL-E 3 API - OpenAI",
+      "key": "11.4:eu6y9",
+      "text": "How do text-to-image models convert natural language prompts into images?",
+      "sourceTopic": "11.4 — Text-to-Image Generation",
       "topicId": "11.4-point-0"
     },
     {
       "chapterId": "11.4",
       "phase": 11,
       "id": "question-02",
-      "key": "11.4:stsqww",
-      "text": "How do you integrate Stable Diffusion through Replicate or Hugging Face?",
-      "sourceTopic": "Stable Diffusion via Replicate / HuggingFace",
-      "topicId": "11.4-point-1"
+      "key": "11.4:w7kfpd",
+      "text": "How do DALL-E, Stable Diffusion, Midjourney, Ideogram, and FLUX differ, and when should you choose each?",
+      "sourceTopic": "11.4 — Text-to-Image Generation",
+      "topicId": "11.4-point-0"
     },
     {
       "chapterId": "11.4",
       "phase": 11,
       "id": "question-03",
-      "key": "11.4:wi6h9b",
-      "text": "What should you check before treating Midjourney as an API provider?",
-      "sourceTopic": "Midjourney (no API, UI-based)",
-      "topicId": "11.4-point-2"
+      "key": "11.4:zn9gt9",
+      "text": "How do you integrate hosted and self-hosted image generation models into an application?",
+      "sourceTopic": "11.4 — Text-to-Image Generation",
+      "topicId": "11.4-point-0"
     },
     {
       "chapterId": "11.4",
       "phase": 11,
       "id": "question-04",
-      "key": "11.4:1dmuue",
-      "text": "How should Ideogram and FLUX models be compared for a product?",
-      "sourceTopic": "Ideogram, Flux - newer models",
-      "topicId": "11.4-point-3"
+      "key": "11.4:1qmlqvx",
+      "text": "How do prompts, negative prompts, seeds, inference steps, and guidance scale influence image generation?",
+      "sourceTopic": "11.4 — Text-to-Image Generation",
+      "topicId": "11.4-point-0"
     },
     {
       "chapterId": "11.4",
       "phase": 11,
       "id": "question-05",
-      "key": "11.4:6e5sh2",
-      "text": "What makes an image-generation prompt clear and testable?",
-      "sourceTopic": "Prompt engineering for image generation",
-      "topicId": "11.4-point-4"
-    },
-    {
-      "chapterId": "11.4",
-      "phase": 11,
-      "id": "question-06",
-      "key": "11.4:1x0kx3a",
-      "text": "What does a negative prompt do, and when is it supported?",
-      "sourceTopic": "Negative prompts",
-      "topicId": "11.4-point-5"
+      "key": "11.4:mg0b1c",
+      "text": "What are image-to-image generation, inpainting, and outpainting, and how do they work?",
+      "sourceTopic": "11.4 — Text-to-Image Generation",
+      "topicId": "11.4-point-0"
     },
     {
       "chapterId": "11.5",
       "phase": 11,
       "id": "question-01",
-      "key": "11.5:2sjuxj",
-      "text": "What is a vision-language model?",
-      "sourceTopic": "Vision-Language Models (VLMs)",
+      "key": "11.5:1r6hvsf",
+      "text": "What is multimodal AI, and how do Vision-Language Models (VLMs) process images and text together?",
+      "sourceTopic": "11.5 — Multimodal AI",
       "topicId": "11.5-point-0"
     },
     {
       "chapterId": "11.5",
       "phase": 11,
       "id": "question-02",
-      "key": "11.5:15o6zxh",
-      "text": "How should GPT-4V and GPT-4o image-input examples be interpreted?",
-      "sourceTopic": "GPT-4V / GPT-4o - text + image input",
-      "topicId": "11.5-point-1"
+      "key": "11.5:1hwf0sk",
+      "text": "What is CLIP, and how does contrastive learning align image and text embeddings?",
+      "sourceTopic": "11.5 — Multimodal AI",
+      "topicId": "11.5-point-0"
     },
     {
       "chapterId": "11.5",
       "phase": 11,
       "id": "question-03",
-      "key": "11.5:1b5caqd",
-      "text": "What should an application consider when using Claude vision?",
-      "sourceTopic": "Claude 3 Vision",
-      "topicId": "11.5-point-2"
+      "key": "11.5:14pkokh",
+      "text": "How do vision encoders, modality projectors, and LLMs work together in multimodal architectures?",
+      "sourceTopic": "11.5 — Multimodal AI",
+      "topicId": "11.5-point-0"
     },
     {
       "chapterId": "11.5",
       "phase": 11,
       "id": "question-04",
-      "key": "11.5:5mwnjc",
-      "text": "How does a multimodal Gemini workflow differ from a text-only workflow?",
-      "sourceTopic": "Gemini (text + image + video + audio)",
-      "topicId": "11.5-point-3"
+      "key": "11.5:s9pdir",
+      "text": "How do OpenAI, Claude, Gemini, and open-source models such as LLaVA differ in multimodal capabilities?",
+      "sourceTopic": "11.5 — Multimodal AI",
+      "topicId": "11.5-point-0"
     },
     {
       "chapterId": "11.5",
       "phase": 11,
       "id": "question-05",
-      "key": "11.5:1ouzern",
-      "text": "What is the main idea behind LLaVA-style visual instruction models?",
-      "sourceTopic": "LLaVA - open-source VLM",
-      "topicId": "11.5-point-4"
-    },
-    {
-      "chapterId": "11.5",
-      "phase": 11,
-      "id": "question-06",
-      "key": "11.5:1yn5rad",
-      "text": "How does CLIP connect images and text?",
-      "sourceTopic": "CLIP - connecting text and images",
-      "topicId": "11.5-point-5"
-    },
-    {
-      "chapterId": "11.5",
-      "phase": 11,
-      "id": "question-07",
-      "key": "11.5:10v133v",
-      "text": "How do captioning, visual question answering, and document understanding differ?",
-      "sourceTopic": "Applications: image captioning, visual QA, document understanding",
-      "topicId": "11.5-point-6"
+      "key": "11.5:fgk49h",
+      "text": "How do VLMs perform image captioning, visual question answering, OCR, and document understanding?",
+      "sourceTopic": "11.5 — Multimodal AI",
+      "topicId": "11.5-point-0"
     },
     {
       "chapterId": "11.6",
       "phase": 11,
       "id": "question-01",
-      "key": "11.6:dkx52v",
-      "text": "What does Whisper do, and what can go wrong in transcription?",
-      "sourceTopic": "OpenAI Whisper - speech-to-text",
+      "key": "11.6:9mdtlx",
+      "text": "What is Automatic Speech Recognition (ASR), and how does OpenAI Whisper convert speech into text?",
+      "sourceTopic": "11.6 — Audio AI",
       "topicId": "11.6-point-0"
     },
     {
       "chapterId": "11.6",
       "phase": 11,
       "id": "question-02",
-      "key": "11.6:j3s9me",
-      "text": "How should OpenAI TTS, ElevenLabs, and Coqui-based TTS be compared?",
-      "sourceTopic": "TTS: OpenAI TTS, ElevenLabs, Coqui",
-      "topicId": "11.6-point-1"
+      "key": "11.6:11skczk",
+      "text": "What is Text-to-Speech (TTS), and how do TTS systems convert text into natural-sounding audio?",
+      "sourceTopic": "11.6 — Audio AI",
+      "topicId": "11.6-point-0"
     },
     {
       "chapterId": "11.6",
       "phase": 11,
       "id": "question-03",
-      "key": "11.6:1afubug",
-      "text": "How is music generation different from ordinary text-to-speech?",
-      "sourceTopic": "Music generation: Suno, Udio",
-      "topicId": "11.6-point-2"
+      "key": "11.6:1b1vd0e",
+      "text": "How do TTS solutions such as OpenAI TTS, ElevenLabs, and Coqui differ, and when should you choose each?",
+      "sourceTopic": "11.6 — Audio AI",
+      "topicId": "11.6-point-0"
     },
     {
       "chapterId": "11.6",
       "phase": 11,
       "id": "question-04",
-      "key": "11.6:1tmiyez",
-      "text": "What is voice cloning, and what boundaries should a product establish?",
-      "sourceTopic": "Voice cloning",
-      "topicId": "11.6-point-3"
+      "key": "11.6:114v4me",
+      "text": "What is voice cloning, and how do speaker embeddings and reference audio enable voice reproduction?",
+      "sourceTopic": "11.6 — Audio AI",
+      "topicId": "11.6-point-0"
     },
     {
       "chapterId": "11.6",
       "phase": 11,
       "id": "question-05",
-      "key": "11.6:13sboay",
-      "text": "What makes real-time speech processing operationally different?",
-      "sourceTopic": "Real-time speech processing",
-      "topicId": "11.6-point-4"
+      "key": "11.6:1cqpu81",
+      "text": "How do Voice Activity Detection (VAD), streaming ASR, and streaming TTS enable low-latency voice agents?",
+      "sourceTopic": "11.6 — Audio AI",
+      "topicId": "11.6-point-0"
+    },
+    {
+      "chapterId": "11.6",
+      "phase": 11,
+      "id": "question-06",
+      "key": "11.6:p3zvni",
+      "text": "How do speech-to-speech models differ from traditional ASR → LLM → TTS pipelines?",
+      "sourceTopic": "11.6 — Audio AI",
+      "topicId": "11.6-point-0"
+    },
+    {
+      "chapterId": "11.6",
+      "phase": 11,
+      "id": "question-07",
+      "key": "11.6:1mzas67",
+      "text": "How do generative music models such as Suno and Udio generate audio from text prompts?",
+      "sourceTopic": "11.6 — Audio AI",
+      "topicId": "11.6-point-0"
     },
     {
       "chapterId": "11.7",
       "phase": 11,
       "id": "question-01",
-      "key": "11.7:1j6bqw0",
-      "text": "How should the roadmap's Sora text-to-video topic be studied now?",
-      "sourceTopic": "Sora (OpenAI) - text-to-video",
+      "key": "11.7:np83yb",
+      "text": "How do text-to-video and image-to-video generation models work?",
+      "sourceTopic": "11.7 — Video AI",
       "topicId": "11.7-point-0"
     },
     {
       "chapterId": "11.7",
       "phase": 11,
       "id": "question-02",
-      "key": "11.7:1d1ng5w",
-      "text": "What should you evaluate when integrating Runway or Pika video generation?",
-      "sourceTopic": "Runway ML, Pika Labs",
-      "topicId": "11.7-point-1"
+      "key": "11.7:1rg4w2w",
+      "text": "How do video generation systems such as Sora, Runway, and Pika differ?",
+      "sourceTopic": "11.7 — Video AI",
+      "topicId": "11.7-point-0"
     },
     {
       "chapterId": "11.7",
       "phase": 11,
       "id": "question-03",
-      "key": "11.7:1dfb0kt",
-      "text": "How can Gemini support video understanding?",
-      "sourceTopic": "Video understanding with Gemini",
-      "topicId": "11.7-point-2"
+      "key": "11.7:19sqr1m",
+      "text": "How do multimodal models understand videos using frame sampling, temporal information, and audio?",
+      "sourceTopic": "11.7 — Video AI",
+      "topicId": "11.7-point-0"
     },
     {
       "chapterId": "11.7",
       "phase": 11,
       "id": "question-04",
-      "key": "11.7:6ozvsu",
-      "text": "What are the strengths and limitations of frame-by-frame video analysis?",
-      "sourceTopic": "Frame-by-frame analysis",
-      "topicId": "11.7-point-3"
+      "key": "11.7:nd32q3",
+      "text": "What are the major challenges in video generation, including temporal consistency, motion coherence, and computational cost?",
+      "sourceTopic": "11.7 — Video AI",
+      "topicId": "11.7-point-0"
     }
   ]
 };

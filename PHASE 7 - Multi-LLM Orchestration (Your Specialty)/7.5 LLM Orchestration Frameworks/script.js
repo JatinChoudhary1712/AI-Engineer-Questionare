@@ -140,15 +140,15 @@ const topics = [
     "title": "7.5.6 Production Architecture (3 Questions)",
     "questions": [
       [
-        "How do you choose between direct LLM APIs, LangChain, LangGraph, LlamaIndex, CrewAI, and AutoGen for a production application?",
+        "How do you choose between direct LLM APIs, LangChain, LangGraph, LlamaIndex, CrewAI, and AutoGen for a production application? (Do later)",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do you make an LLM orchestration workflow reliable through retries, timeouts, checkpointing, error handling, and human approval?",
+        "How do you make an LLM orchestration workflow reliable through retries, timeouts, checkpointing, error handling, and human approval? (Do later)",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do you test, evaluate, monitor, and optimize a production multi-agent system?",
+        "How do you test, evaluate, monitor, and optimize a production multi-agent system? (Do later)",
         "<p><em>Answer coming soon.</em></p>"
       ]
     ]

@@ -1,0 +1,267 @@
+{
+    "phase":  "Phase 16 - Reinforcement Learning for AI Engineers",
+    "total_questions":  29,
+    "questions":  [
+                      {
+                          "id":  1,
+                          "number":  1,
+                          "section":  "16.1 — Reinforcement Learning Fundamentals",
+                          "bullet":  "16.1 — Reinforcement Learning Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What is Reinforcement Learning (RL), and how does it differ from supervised and unsupervised learning?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  2,
+                          "number":  2,
+                          "section":  "16.1 — Reinforcement Learning Fundamentals",
+                          "bullet":  "16.1 — Reinforcement Learning Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What is a Markov Decision Process (MDP), and how do agents, environments, states, actions, rewards, and state transitions work together?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  3,
+                          "number":  3,
+                          "section":  "16.1 — Reinforcement Learning Fundamentals",
+                          "bullet":  "16.1 — Reinforcement Learning Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What is a policy, and how do deterministic and stochastic policies differ?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  4,
+                          "number":  4,
+                          "section":  "16.1 — Reinforcement Learning Fundamentals",
+                          "bullet":  "16.1 — Reinforcement Learning Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What are the value function, Q-function, and advantage function, and how do they differ?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  5,
+                          "number":  5,
+                          "section":  "16.1 — Reinforcement Learning Fundamentals",
+                          "bullet":  "16.1 — Reinforcement Learning Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What are cumulative rewards, discount factors, and reward shaping, and how do they influence agent behavior?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  6,
+                          "number":  6,
+                          "section":  "16.1 — Reinforcement Learning Fundamentals",
+                          "bullet":  "16.1 — Reinforcement Learning Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What is the exploration vs exploitation trade-off, and how do epsilon-greedy and UCB address it?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  7,
+                          "number":  7,
+                          "section":  "16.1 — Reinforcement Learning Fundamentals",
+                          "bullet":  "16.1 — Reinforcement Learning Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What is the Bellman equation, and how does it help estimate the value of states and actions?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  8,
+                          "number":  8,
+                          "section":  "16.1 — Reinforcement Learning Fundamentals",
+                          "bullet":  "16.1 — Reinforcement Learning Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between on-policy and off-policy learning?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  9,
+                          "number":  9,
+                          "section":  "16.2 — Value-Based Methods",
+                          "bullet":  "16.2 — Value-Based Methods",
+                          "type":  "conceptual",
+                          "question":  "What is Q-learning, and how does an agent learn optimal actions using Q-value updates?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  10,
+                          "number":  10,
+                          "section":  "16.2 — Value-Based Methods",
+                          "bullet":  "16.2 — Value-Based Methods",
+                          "type":  "conceptual",
+                          "question":  "What is a Deep Q-Network (DQN), and how do neural networks, experience replay, and target networks overcome the limitations of traditional Q-learning?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  11,
+                          "number":  11,
+                          "section":  "16.2 — Value-Based Methods",
+                          "bullet":  "16.2 — Value-Based Methods",
+                          "type":  "conceptual",
+                          "question":  "How do Double DQN, Dueling DQN, and Prioritized Experience Replay improve standard DQN?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  12,
+                          "number":  12,
+                          "section":  "16.3 — Policy-Based Methods",
+                          "bullet":  "16.3 — Policy-Based Methods",
+                          "type":  "conceptual",
+                          "question":  "What are policy gradient methods, and how does the REINFORCE algorithm directly optimize a policy?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  13,
+                          "number":  13,
+                          "section":  "16.3 — Policy-Based Methods",
+                          "bullet":  "16.3 — Policy-Based Methods",
+                          "type":  "conceptual",
+                          "question":  "What is the Actor-Critic architecture, and how do actor and critic networks work together?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  14,
+                          "number":  14,
+                          "section":  "16.3 — Policy-Based Methods",
+                          "bullet":  "16.3 — Policy-Based Methods",
+                          "type":  "conceptual",
+                          "question":  "What is Generalized Advantage Estimation (GAE), and how does it balance bias and variance?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  15,
+                          "number":  15,
+                          "section":  "16.3 — Policy-Based Methods",
+                          "bullet":  "16.3 — Policy-Based Methods",
+                          "type":  "conceptual",
+                          "question":  "What is Proximal Policy Optimization (PPO), and how does its clipped objective ensure stable policy updates?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  16,
+                          "number":  16,
+                          "section":  "16.3 — Policy-Based Methods",
+                          "bullet":  "16.3 — Policy-Based Methods",
+                          "type":  "conceptual",
+                          "question":  "What is Group Relative Policy Optimization (GRPO), and how does it eliminate the need for a separate critic model?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  17,
+                          "number":  17,
+                          "section":  "16.3 — Policy-Based Methods",
+                          "bullet":  "16.3 — Policy-Based Methods",
+                          "type":  "conceptual",
+                          "question":  "How do Q-learning, DQN, REINFORCE, Actor-Critic, PPO, and GRPO differ, and when should you use each?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  18,
+                          "number":  18,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "How does reinforcement learning apply to LLM training, and how do states, actions, policies, and rewards map to text generation?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  19,
+                          "number":  19,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "How does the complete RLHF pipeline work, from supervised fine-tuning and human preference collection to reward modeling and PPO?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  20,
+                          "number":  20,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "How is a reward model trained using chosen and rejected responses?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  21,
+                          "number":  21,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "How does PPO use reward scores, advantage estimation, and KL divergence penalties to optimize an LLM?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  22,
+                          "number":  22,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "What is Direct Preference Optimization (DPO), and how does it optimize human preferences without a separate reward model or an explicit RL training loop?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  23,
+                          "number":  23,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "What is Reinforcement Learning from AI Feedback (RLAIF), and how does it differ from RLHF?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  24,
+                          "number":  24,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "What is Constitutional AI, and how does it use predefined principles, self-critique, and AI feedback to align models?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  25,
+                          "number":  25,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "How do Process Reward Models (PRMs) and Outcome Reward Models (ORMs) differ in evaluating reasoning?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  26,
+                          "number":  26,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "What is Reinforcement Learning with Verifiable Rewards (RLVR), and how does it improve mathematical, coding, and reasoning capabilities?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  27,
+                          "number":  27,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "How does GRPO enable reasoning-oriented model training, as demonstrated by DeepSeek-R1?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  28,
+                          "number":  28,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "What are reward hacking, reward model overoptimization, policy collapse, and reward sparsity, and how can they be mitigated?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  29,
+                          "number":  29,
+                          "section":  "16.4 — Reinforcement Learning for LLMs",
+                          "bullet":  "16.4 — Reinforcement Learning for LLMs",
+                          "type":  "conceptual",
+                          "question":  "How can reinforcement learning train AI agents to improve tool selection, planning, and multi-step task execution?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      }
+                  ]
+}

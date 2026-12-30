@@ -1,17 +1,21 @@
 const topics = [
   {
-    "title": "8.3 Chunking Strategies",
+    "title": "8.3 — Chunking Strategies",
     "questions": [
       [
-        "What is chunking, why is it necessary, and how do fixed-size, sentence-based, recursive, semantic, and document-based chunking differ?",
+        "What is chunking in RAG, and why is it necessary?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do chunk size and overlap affect retrieval accuracy, context quality, and token consumption?",
+        "How do fixed-size, sentence-based, recursive, semantic, and document-based chunking strategies work, and when should you use each?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How does chunk metadata improve retrieval, filtering, and source citations?",
+        "How do chunk size and overlap affect retrieval accuracy, context preservation, and token consumption?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "What is chunk metadata, and how does it improve retrieval, filtering, and source attribution?",
         "<p><em>Answer coming soon.</em></p>"
       ]
     ]

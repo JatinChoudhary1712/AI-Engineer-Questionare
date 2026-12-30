@@ -1,46 +1,34 @@
 const topics = [
   {
-    "title": "OpenAI Whisper - speech-to-text",
+    "title": "11.6 — Audio AI",
     "questions": [
       [
-        "What does Whisper do, and what can go wrong in transcription?",
-        "<p>Whisper is a speech-recognition model family that maps audio to text and supports related speech tasks.</p><ul><li><strong>Inputs:</strong> Use the expected audio preprocessing and distinguish local model execution from a hosted transcription API.</li><li><strong>Evaluation:</strong> Test accents, noise, language, terminology, timestamps, and silence handling on your own recordings.</li><li><strong>Reliability:</strong> Check uncertain or hallucinated transcripts against the audio before using them for important decisions.</li></ul><p><strong>Remember:</strong> Speech-to-text produces an interpretation of audio rather than a perfect verbatim record.</p><p><a href=\"https://github.com/openai/whisper\" target=\"_blank\" rel=\"noopener noreferrer\">Whisper model code and documentation</a></p>"
-      ]
-    ]
-  },
-  {
-    "title": "TTS: OpenAI TTS, ElevenLabs, Coqui",
-    "questions": [
+        "What is Automatic Speech Recognition (ASR), and how does OpenAI Whisper convert speech into text?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
       [
-        "How should OpenAI TTS, ElevenLabs, and Coqui-based TTS be compared?",
-        "<p>Compare the exact service or model for intelligibility, voice options, language, latency, and deployment needs.</p><ul><li><strong>Output:</strong> Choose supported formats and sample rates for the playback or downstream processing path.</li><li><strong>Operations:</strong> Hosted services and locally deployed software have different credential, scaling, and maintenance responsibilities.</li><li><strong>Compatibility:</strong> Check current model access, project status, voice permissions, and licensing before reusing a roadmap example.</li></ul><p><strong>Remember:</strong> Text-to-speech quality and operating constraints both matter for a usable voice product.</p><p><a href=\"https://developers.openai.com/api/docs/guides/text-to-speech\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI text-to-speech documentation</a></p><p><a href=\"https://elevenlabs.io/docs/overview/capabilities/voices\" target=\"_blank\" rel=\"noopener noreferrer\">ElevenLabs voice capabilities</a></p><p><a href=\"https://github.com/coqui-ai/TTS\" target=\"_blank\" rel=\"noopener noreferrer\">Coqui TTS project</a></p>"
-      ]
-    ]
-  },
-  {
-    "title": "Music generation: Suno, Udio",
-    "questions": [
+        "What is Text-to-Speech (TTS), and how do TTS systems convert text into natural-sounding audio?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
       [
-        "How is music generation different from ordinary text-to-speech?",
-        "<p>It models musical structure and sound rather than merely reading supplied text aloud.</p><ul><li><strong>Conditioning:</strong> A request may specify instrumentation, mood, tempo, structure, or lyrics depending on the product.</li><li><strong>Evaluation:</strong> Listen for coherence, timing, audio quality, and whether the output matches the creative brief.</li><li><strong>Integration:</strong> Suno and Udio are product examples; verify supported access, export behavior, and usage terms instead of assuming a public API.</li></ul><p><strong>Remember:</strong> A generated track is an audio artifact that needs listening and workflow checks, not just a text response.</p>"
-      ]
-    ]
-  },
-  {
-    "title": "Voice cloning",
-    "questions": [
+        "How do TTS solutions such as OpenAI TTS, ElevenLabs, and Coqui differ, and when should you choose each?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
       [
-        "What is voice cloning, and what boundaries should a product establish?",
-        "<p>Voice cloning conditions synthesis on recordings or a representation of a particular speaker's vocal characteristics.</p><ul><li><strong>Permission:</strong> Use authorized recordings and obtain the required speaker consent for the intended use.</li><li><strong>Protection:</strong> Restrict enrollment, voice access, and retained recordings, and distinguish synthetic output where appropriate.</li><li><strong>Limits:</strong> A similar-sounding voice is not proof of identity or authority and should not be used as an authentication guarantee.</li></ul><p><strong>Remember:</strong> Voice similarity is a generation feature, not permission to impersonate a person.</p>"
-      ]
-    ]
-  },
-  {
-    "title": "Real-time speech processing",
-    "questions": [
+        "What is voice cloning, and how do speaker embeddings and reference audio enable voice reproduction?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
       [
-        "What makes real-time speech processing operationally different?",
-        "<p>The system must process changing audio incrementally while meeting interactive timing and turn-taking needs.</p><ul><li><strong>Pipeline:</strong> Coordinate capture, voice activity detection, transcription or speech-model processing, and playback.</li><li><strong>State:</strong> Distinguish partial and final transcripts and handle interruption or barge-in without replaying stale output.</li><li><strong>Latency:</strong> Measure buffering, networking, model processing, and output audio rather than only generation speed.</li></ul><p><strong>Remember:</strong> A responsive conversation needs correct streaming state as well as a fast model.</p>"
+        "How do Voice Activity Detection (VAD), streaming ASR, and streaming TTS enable low-latency voice agents?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "How do speech-to-speech models differ from traditional ASR → LLM → TTS pipelines?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "How do generative music models such as Suno and Udio generate audio from text prompts?",
+        "<p><em>Answer coming soon.</em></p>"
       ]
     ]
   }
@@ -68,7 +56,12 @@ for (const [index, topic] of topics.entries()) {
   for (const [question, answer] of topic.questions) {
     const detail = document.createElement('details');
     number++;
-    detail.innerHTML = `<summary><span class="q-number">${String(number).padStart(2, '0')}</span><span>${escapeText(question)}</span></summary><div class="answer">${answer}</div>`;
+    const isDoLater = /\(do later\)/i.test(question);
+    if (isDoLater) {
+      detail.style.borderColor = '#dc2626';
+      detail.style.background = '#fef2f2';
+    }
+    detail.innerHTML = `<summary${isDoLater ? ' style="color:#b91c1c;"' : ''}><span class="q-number"${isDoLater ? ' style="background:#fee2e2;color:#b91c1c;"' : ''}>${String(number).padStart(2, '0')}</span><span>${escapeText(question)}</span></summary><div class="answer">${answer}</div>`;
     section.append(detail);
     entries.push({ detail, section, topic: topic.title, text: `${topic.title} ${detail.textContent}`.toLowerCase() });
   }

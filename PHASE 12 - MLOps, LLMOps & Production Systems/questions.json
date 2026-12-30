@@ -1,0 +1,564 @@
+{
+    "phase":  "Phase 12 - MLOps, LLMOps \u0026 Production Systems",
+    "total_questions":  62,
+    "questions":  [
+                      {
+                          "id":  1,
+                          "number":  1,
+                          "section":  "12.1 — MLOps \u0026 LLMOps Fundamentals",
+                          "bullet":  "12.1 — MLOps \u0026 LLMOps Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What are MLOps and LLMOps, how do they differ from traditional DevOps, and why are they necessary?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  2,
+                          "number":  2,
+                          "section":  "12.1 — MLOps \u0026 LLMOps Fundamentals",
+                          "bullet":  "12.1 — MLOps \u0026 LLMOps Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What does the end-to-end production AI lifecycle look like, from data collection and training to deployment, monitoring, and continuous improvement?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  3,
+                          "number":  3,
+                          "section":  "12.2 — Data Management \u0026 Versioning",
+                          "bullet":  "12.2 — Data Management \u0026 Versioning",
+                          "type":  "conceptual",
+                          "question":  "How does DVC version datasets, models, and ML pipelines alongside Git?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  4,
+                          "number":  4,
+                          "section":  "12.2 — Data Management \u0026 Versioning",
+                          "bullet":  "12.2 — Data Management \u0026 Versioning",
+                          "type":  "conceptual",
+                          "question":  "What are data validation and data lineage, and how do tools like Great Expectations and Pandera maintain data quality?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  5,
+                          "number":  5,
+                          "section":  "12.2 — Data Management \u0026 Versioning",
+                          "bullet":  "12.2 — Data Management \u0026 Versioning",
+                          "type":  "conceptual",
+                          "question":  "What is a feature store, and how do Feast and Tecton maintain consistency between training and inference?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  6,
+                          "number":  6,
+                          "section":  "12.2 — Data Management \u0026 Versioning",
+                          "bullet":  "12.2 — Data Management \u0026 Versioning",
+                          "type":  "conceptual",
+                          "question":  "How do Airflow, Prefect, and Luigi orchestrate data and ML pipelines, and when should you choose each?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  7,
+                          "number":  7,
+                          "section":  "12.3 — Experiment Tracking",
+                          "bullet":  "12.3 — Experiment Tracking",
+                          "type":  "conceptual",
+                          "question":  "How do you track hyperparameters, metrics, artifacts, datasets, and code versions to make ML experiments reproducible?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  8,
+                          "number":  8,
+                          "section":  "12.3 — Experiment Tracking",
+                          "bullet":  "12.3 — Experiment Tracking",
+                          "type":  "conceptual",
+                          "question":  "How do Weights \u0026 Biases and MLflow differ in experiment tracking, model registry, and lifecycle management?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  9,
+                          "number":  9,
+                          "section":  "12.4 — Training Infrastructure",
+                          "bullet":  "12.4 — Training Infrastructure",
+                          "type":  "conceptual",
+                          "question":  "How do you select GPU hardware and cloud infrastructure based on model size, memory requirements, workload, and cost?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  10,
+                          "number":  10,
+                          "section":  "12.4 — Training Infrastructure",
+                          "bullet":  "12.4 — Training Infrastructure",
+                          "type":  "conceptual",
+                          "question":  "What is distributed training, and how do data parallelism, tensor parallelism, and pipeline parallelism work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  11,
+                          "number":  11,
+                          "section":  "12.4 — Training Infrastructure",
+                          "bullet":  "12.4 — Training Infrastructure",
+                          "type":  "conceptual",
+                          "question":  "How do PyTorch DDP, FSDP, and DeepSpeed differ in distributed model training?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  12,
+                          "number":  12,
+                          "section":  "12.4 — Training Infrastructure",
+                          "bullet":  "12.4 — Training Infrastructure",
+                          "type":  "conceptual",
+                          "question":  "What is mixed-precision training, and how do FP32, FP16, and BF16 affect memory consumption, numerical stability, and training speed?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  13,
+                          "number":  13,
+                          "section":  "12.4 — Training Infrastructure",
+                          "bullet":  "12.4 — Training Infrastructure",
+                          "type":  "conceptual",
+                          "question":  "How do model checkpointing, training monitoring, and failure recovery work in large-scale training jobs?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  14,
+                          "number":  14,
+                          "section":  "12.5 — Model Evaluation \u0026 Testing",
+                          "bullet":  "12.5 — Model Evaluation \u0026 Testing",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between offline and online model evaluation, and how do they complement each other?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  15,
+                          "number":  15,
+                          "section":  "12.5 — Model Evaluation \u0026 Testing",
+                          "bullet":  "12.5 — Model Evaluation \u0026 Testing",
+                          "type":  "conceptual",
+                          "question":  "How does red teaming identify vulnerabilities, unreliable behavior, and safety issues in AI systems?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  16,
+                          "number":  16,
+                          "section":  "12.5 — Model Evaluation \u0026 Testing",
+                          "bullet":  "12.5 — Model Evaluation \u0026 Testing",
+                          "type":  "conceptual",
+                          "question":  "How do A/B testing, shadow deployment, and canary releases help evaluate new models safely in production?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  17,
+                          "number":  17,
+                          "section":  "12.5 — Model Evaluation \u0026 Testing",
+                          "bullet":  "12.5 — Model Evaluation \u0026 Testing",
+                          "type":  "conceptual",
+                          "question":  "How do you collect and utilize user feedback to continuously evaluate and improve AI applications?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  18,
+                          "number":  18,
+                          "section":  "12.6 — Model Deployment \u0026 API Serving",
+                          "bullet":  "12.6 — Model Deployment \u0026 API Serving",
+                          "type":  "conceptual",
+                          "question":  "How do you deploy an ML or LLM model as a production-ready API using FastAPI?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  19,
+                          "number":  19,
+                          "section":  "12.6 — Model Deployment \u0026 API Serving",
+                          "bullet":  "12.6 — Model Deployment \u0026 API Serving",
+                          "type":  "conceptual",
+                          "question":  "How do FastAPI, Flask, gRPC, BentoML, and Ray Serve differ, and when should you choose each?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  20,
+                          "number":  20,
+                          "section":  "12.6 — Model Deployment \u0026 API Serving",
+                          "bullet":  "12.6 — Model Deployment \u0026 API Serving",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between synchronous, asynchronous, batch, and streaming inference?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  21,
+                          "number":  21,
+                          "section":  "12.6 — Model Deployment \u0026 API Serving",
+                          "bullet":  "12.6 — Model Deployment \u0026 API Serving",
+                          "type":  "conceptual",
+                          "question":  "How do request batching, continuous batching, concurrency, and GPU utilization affect inference throughput and latency?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  22,
+                          "number":  22,
+                          "section":  "12.6 — Model Deployment \u0026 API Serving",
+                          "bullet":  "12.6 — Model Deployment \u0026 API Serving",
+                          "type":  "conceptual",
+                          "question":  "How do you scale model-serving infrastructure using load balancing, model replicas, and request queues?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  23,
+                          "number":  23,
+                          "section":  "12.6 — Model Deployment \u0026 API Serving",
+                          "bullet":  "12.6 — Model Deployment \u0026 API Serving",
+                          "type":  "conceptual",
+                          "question":  "What are cold starts and model warm-up, and how do you minimize their impact on inference latency?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  24,
+                          "number":  24,
+                          "section":  "12.7 — Model Optimization",
+                          "bullet":  "12.7 — Model Optimization",
+                          "type":  "conceptual",
+                          "question":  "What is model quantization, and how do FP16, INT8, and INT4 affect model size, memory, accuracy, and inference speed?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  25,
+                          "number":  25,
+                          "section":  "12.7 — Model Optimization",
+                          "bullet":  "12.7 — Model Optimization",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between post-training quantization (PTQ) and quantization-aware training (QAT)?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  26,
+                          "number":  26,
+                          "section":  "12.7 — Model Optimization",
+                          "bullet":  "12.7 — Model Optimization",
+                          "type":  "conceptual",
+                          "question":  "How do AWQ, GPTQ, GGUF, and bitsandbytes differ in model quantization and deployment?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  27,
+                          "number":  27,
+                          "section":  "12.7 — Model Optimization",
+                          "bullet":  "12.7 — Model Optimization",
+                          "type":  "conceptual",
+                          "question":  "What is model pruning, and how does it reduce computational requirements?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  28,
+                          "number":  28,
+                          "section":  "12.7 — Model Optimization",
+                          "bullet":  "12.7 — Model Optimization",
+                          "type":  "conceptual",
+                          "question":  "What is knowledge distillation, and how does a smaller student model learn from a larger teacher model?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  29,
+                          "number":  29,
+                          "section":  "12.7 — Model Optimization",
+                          "bullet":  "12.7 — Model Optimization",
+                          "type":  "conceptual",
+                          "question":  "What are ONNX and TensorRT, and how do they optimize model inference?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  30,
+                          "number":  30,
+                          "section":  "12.8 — LLM Inference Engines",
+                          "bullet":  "12.8 — LLM Inference Engines",
+                          "type":  "conceptual",
+                          "question":  "What is an LLM inference engine, and how does it differ from a model-serving API?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  31,
+                          "number":  31,
+                          "section":  "12.8 — LLM Inference Engines",
+                          "bullet":  "12.8 — LLM Inference Engines",
+                          "type":  "conceptual",
+                          "question":  "How does vLLM improve inference throughput using PagedAttention, continuous batching, and KV cache management?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  32,
+                          "number":  32,
+                          "section":  "12.8 — LLM Inference Engines",
+                          "bullet":  "12.8 — LLM Inference Engines",
+                          "type":  "conceptual",
+                          "question":  "How do Ollama, vLLM, Hugging Face TGI, and NVIDIA NIM differ, and when should you choose each?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  33,
+                          "number":  33,
+                          "section":  "12.8 — LLM Inference Engines",
+                          "bullet":  "12.8 — LLM Inference Engines",
+                          "type":  "conceptual",
+                          "question":  "What is LiteLLM, and how does it provide a unified interface and gateway for multiple model providers?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  34,
+                          "number":  34,
+                          "section":  "12.8 — LLM Inference Engines",
+                          "bullet":  "12.8 — LLM Inference Engines",
+                          "type":  "conceptual",
+                          "question":  "How do Time to First Token (TTFT), Time Per Output Token (TPOT), tokens per second, and throughput measure LLM inference performance?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  35,
+                          "number":  35,
+                          "section":  "12.9 — Containerization \u0026 Orchestration",
+                          "bullet":  "12.9 — Containerization \u0026 Orchestration",
+                          "type":  "conceptual",
+                          "question":  "What is Docker, and how do you containerize an AI service with its dependencies and GPU requirements?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  36,
+                          "number":  36,
+                          "section":  "12.9 — Containerization \u0026 Orchestration",
+                          "bullet":  "12.9 — Containerization \u0026 Orchestration",
+                          "type":  "conceptual",
+                          "question":  "How do Docker images, containers, volumes, networking, and multi-stage builds work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  37,
+                          "number":  37,
+                          "section":  "12.9 — Containerization \u0026 Orchestration",
+                          "bullet":  "12.9 — Containerization \u0026 Orchestration",
+                          "type":  "conceptual",
+                          "question":  "How does Docker Compose manage multi-service AI applications involving APIs, databases, Redis, and inference servers?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  38,
+                          "number":  38,
+                          "section":  "12.9 — Containerization \u0026 Orchestration",
+                          "bullet":  "12.9 — Containerization \u0026 Orchestration",
+                          "type":  "conceptual",
+                          "question":  "What is Kubernetes, and how do Pods, Deployments, Services, and Ingress work together?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  39,
+                          "number":  39,
+                          "section":  "12.9 — Containerization \u0026 Orchestration",
+                          "bullet":  "12.9 — Containerization \u0026 Orchestration",
+                          "type":  "conceptual",
+                          "question":  "How do Kubernetes autoscaling, GPU scheduling, resource requests, and resource limits support AI workloads?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  40,
+                          "number":  40,
+                          "section":  "12.9 — Containerization \u0026 Orchestration",
+                          "bullet":  "12.9 — Containerization \u0026 Orchestration",
+                          "type":  "conceptual",
+                          "question":  "What are Helm charts, and how do they simplify Kubernetes deployments?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  41,
+                          "number":  41,
+                          "section":  "12.10 — Cloud Deployment",
+                          "bullet":  "12.10 — Cloud Deployment",
+                          "type":  "conceptual",
+                          "question":  "How do AWS, GCP, and Azure differ in their managed AI platforms and infrastructure offerings?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  42,
+                          "number":  42,
+                          "section":  "12.10 — Cloud Deployment",
+                          "bullet":  "12.10 — Cloud Deployment",
+                          "type":  "conceptual",
+                          "question":  "How do you design an AI deployment architecture using compute instances, object storage, container services, and monitoring?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  43,
+                          "number":  43,
+                          "section":  "12.10 — Cloud Deployment",
+                          "bullet":  "12.10 — Cloud Deployment",
+                          "type":  "conceptual",
+                          "question":  "When should you choose virtual machines, serverless functions, managed ML platforms, or Kubernetes for AI deployment?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  44,
+                          "number":  44,
+                          "section":  "12.10 — Cloud Deployment",
+                          "bullet":  "12.10 — Cloud Deployment",
+                          "type":  "conceptual",
+                          "question":  "How do you optimize cloud infrastructure costs using autoscaling, spot instances, GPU utilization, and workload scheduling?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  45,
+                          "number":  45,
+                          "section":  "12.11 — Monitoring \u0026 Observability",
+                          "bullet":  "12.11 — Monitoring \u0026 Observability",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between logging, monitoring, tracing, and observability in production AI systems?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  46,
+                          "number":  46,
+                          "section":  "12.11 — Monitoring \u0026 Observability",
+                          "bullet":  "12.11 — Monitoring \u0026 Observability",
+                          "type":  "conceptual",
+                          "question":  "How do you monitor token consumption, cost per request, p50/p95/p99 latency, error rates, and provider availability?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  47,
+                          "number":  47,
+                          "section":  "12.11 — Monitoring \u0026 Observability",
+                          "bullet":  "12.11 — Monitoring \u0026 Observability",
+                          "type":  "conceptual",
+                          "question":  "What are data drift, concept drift, and model behavior drift, and how do you detect them?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  48,
+                          "number":  48,
+                          "section":  "12.11 — Monitoring \u0026 Observability",
+                          "bullet":  "12.11 — Monitoring \u0026 Observability",
+                          "type":  "conceptual",
+                          "question":  "How do you monitor LLM response quality, hallucinations, and prompt performance in production?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  49,
+                          "number":  49,
+                          "section":  "12.11 — Monitoring \u0026 Observability",
+                          "bullet":  "12.11 — Monitoring \u0026 Observability",
+                          "type":  "conceptual",
+                          "question":  "How do LangSmith, Langfuse, and Helicone differ in LLM observability?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  50,
+                          "number":  50,
+                          "section":  "12.11 — Monitoring \u0026 Observability",
+                          "bullet":  "12.11 — Monitoring \u0026 Observability",
+                          "type":  "conceptual",
+                          "question":  "How do Prometheus, Grafana, Datadog, and Sentry support infrastructure monitoring, alerting, and error tracking?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  51,
+                          "number":  51,
+                          "section":  "12.12 — CI/CD for AI Systems",
+                          "bullet":  "12.12 — CI/CD for AI Systems",
+                          "type":  "conceptual",
+                          "question":  "How does CI/CD for AI applications differ from traditional software CI/CD?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  52,
+                          "number":  52,
+                          "section":  "12.12 — CI/CD for AI Systems",
+                          "bullet":  "12.12 — CI/CD for AI Systems",
+                          "type":  "conceptual",
+                          "question":  "How do you build an automated AI deployment pipeline using GitHub Actions or GitLab CI?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  53,
+                          "number":  53,
+                          "section":  "12.12 — CI/CD for AI Systems",
+                          "bullet":  "12.12 — CI/CD for AI Systems",
+                          "type":  "conceptual",
+                          "question":  "How do unit tests, integration tests, model validation, prompt regression testing, and automated evaluation work together in CI?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  54,
+                          "number":  54,
+                          "section":  "12.12 — CI/CD for AI Systems",
+                          "bullet":  "12.12 — CI/CD for AI Systems",
+                          "type":  "conceptual",
+                          "question":  "How do model registries and versioning enable controlled model releases and rollbacks?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  55,
+                          "number":  55,
+                          "section":  "12.12 — CI/CD for AI Systems",
+                          "bullet":  "12.12 — CI/CD for AI Systems",
+                          "type":  "conceptual",
+                          "question":  "How do feature flags, rolling updates, and blue-green deployments reduce deployment risks?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  56,
+                          "number":  56,
+                          "section":  "12.13 — LLM Security \u0026 Safety",
+                          "bullet":  "12.13 — LLM Security \u0026 Safety",
+                          "type":  "conceptual",
+                          "question":  "What are direct and indirect prompt injection attacks, and how do they affect LLM applications?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  57,
+                          "number":  57,
+                          "section":  "12.13 — LLM Security \u0026 Safety",
+                          "bullet":  "12.13 — LLM Security \u0026 Safety",
+                          "type":  "conceptual",
+                          "question":  "How do instruction separation, least-privilege access, input/output validation, and tool authorization mitigate prompt injection?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  58,
+                          "number":  58,
+                          "section":  "12.13 — LLM Security \u0026 Safety",
+                          "bullet":  "12.13 — LLM Security \u0026 Safety",
+                          "type":  "conceptual",
+                          "question":  "How do you protect document-processing and RAG systems against malicious instructions embedded in external content?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  59,
+                          "number":  59,
+                          "section":  "12.13 — LLM Security \u0026 Safety",
+                          "bullet":  "12.13 — LLM Security \u0026 Safety",
+                          "type":  "conceptual",
+                          "question":  "How do content moderation APIs and custom classifiers screen AI inputs and outputs?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  60,
+                          "number":  60,
+                          "section":  "12.13 — LLM Security \u0026 Safety",
+                          "bullet":  "12.13 — LLM Security \u0026 Safety",
+                          "type":  "conceptual",
+                          "question":  "How do you implement PII detection, masking, encryption, and secure handling of sensitive information?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  61,
+                          "number":  61,
+                          "section":  "12.13 — LLM Security \u0026 Safety",
+                          "bullet":  "12.13 — LLM Security \u0026 Safety",
+                          "type":  "conceptual",
+                          "question":  "What are data residency, retention policies, and audit logs, and how do they influence AI deployment decisions?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  62,
+                          "number":  62,
+                          "section":  "12.13 — LLM Security \u0026 Safety",
+                          "bullet":  "12.13 — LLM Security \u0026 Safety",
+                          "type":  "conceptual",
+                          "question":  "When should organizations choose on-premise or private-cloud model deployment instead of external model APIs?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      }
+                  ]
+}

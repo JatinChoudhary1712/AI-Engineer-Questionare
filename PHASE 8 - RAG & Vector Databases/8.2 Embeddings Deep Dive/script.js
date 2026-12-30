@@ -1,21 +1,25 @@
 const topics = [
   {
-    "title": "8.2 Embeddings Deep Dive",
+    "title": "8.2 — Embeddings",
     "questions": [
       [
-        "What are embeddings, and how do they represent the semantic meaning of text?",
+        "What are embeddings, and how do they represent semantic meaning in numerical vectors?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do you select an embedding model among OpenAI, Hugging Face, BGE, and Cohere models?",
+        "How do embedding models such as OpenAI, MiniLM, BGE, and Cohere differ, and how do you select the right embedding model?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do embedding dimensions affect retrieval quality, storage, latency, and cost?",
+        "What are embedding dimensions, and how do they affect retrieval quality, storage, and computational cost?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do cosine similarity, dot product, and Euclidean distance measure embedding similarity, and when should you use each?",
+        "How do cosine similarity, dot product, and Euclidean distance work, and when should you use each?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "What is batch embedding, and how does it improve indexing efficiency?",
         "<p><em>Answer coming soon.</em></p>"
       ]
     ]

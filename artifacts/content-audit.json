@@ -1,5 +1,5 @@
 {
-  "sheets": 50,
+  "sheets": 56,
   "questions": 723,
   "phaseCounts": [
     {
@@ -23,55 +23,55 @@
     {
       "phase": 3,
       "sheets": 5,
-      "questions": 156,
+      "questions": 159,
       "officialChapters": 6
     },
     {
       "phase": 4,
       "sheets": 7,
-      "questions": 117,
+      "questions": 125,
       "officialChapters": 7
     },
     {
       "phase": 5,
       "sheets": 9,
-      "questions": 131,
+      "questions": 136,
       "officialChapters": 9
     },
     {
       "phase": 6,
       "sheets": 5,
-      "questions": 95,
+      "questions": 109,
       "officialChapters": 5
     },
     {
       "phase": 7,
       "sheets": 6,
-      "questions": 67,
+      "questions": 69,
       "officialChapters": 6
     },
     {
       "phase": 8,
       "sheets": 6,
-      "questions": 54,
+      "questions": 33,
       "officialChapters": 6
     },
     {
       "phase": 9,
       "sheets": 5,
-      "questions": 63,
+      "questions": 29,
       "officialChapters": 5
     },
     {
       "phase": 10,
-      "sheets": 0,
-      "questions": 0,
+      "sheets": 6,
+      "questions": 28,
       "officialChapters": 6
     },
     {
       "phase": 11,
       "sheets": 7,
-      "questions": 40,
+      "questions": 35,
       "officialChapters": 7
     },
     {
@@ -227,7 +227,7 @@
       "sourceTopic": "Gradient boosting - XGBoost and LightGBM",
       "canonicalTopic": "Gradient boosting - XGBoost, LightGBM (used in ML features)",
       "topicId": "3.3-point-2",
-      "questions": 8,
+      "questions": 9,
       "review": false
     },
     {
@@ -243,7 +243,7 @@
       "sourceTopic": "K-Means clustering",
       "canonicalTopic": "K-Means clustering",
       "topicId": "3.4-point-0",
-      "questions": 7,
+      "questions": 9,
       "review": false
     },
     {
@@ -307,7 +307,7 @@
       "sourceTopic": "Neuron, Perceptron, MLP",
       "canonicalTopic": "Neuron, Perceptron, MLP",
       "topicId": "4.1-point-0",
-      "questions": 4,
+      "questions": 7,
       "review": false
     },
     {
@@ -315,7 +315,7 @@
       "sourceTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
       "canonicalTopic": "Activation functions: Sigmoid, Tanh, ReLU, GELU, SwiGLU",
       "topicId": "4.1-point-1",
-      "questions": 11,
+      "questions": 8,
       "review": false
     },
     {
@@ -323,7 +323,7 @@
       "sourceTopic": "Forward pass - how information flows",
       "canonicalTopic": "Forward pass - how information flows",
       "topicId": "4.1-point-2",
-      "questions": 2,
+      "questions": 3,
       "review": false
     },
     {
@@ -331,7 +331,7 @@
       "sourceTopic": "Backpropagation - how gradients flow backward",
       "canonicalTopic": "Backpropagation - how gradients flow backward",
       "topicId": "4.1-point-3",
-      "questions": 2,
+      "questions": 3,
       "review": false
     },
     {
@@ -347,7 +347,7 @@
       "sourceTopic": "Vanishing / exploding gradient problem",
       "canonicalTopic": "Vanishing / exploding gradient problem",
       "topicId": "4.1-point-5",
-      "questions": 3,
+      "questions": 4,
       "review": false
     },
     {
@@ -411,7 +411,7 @@
       "sourceTopic": "CNN architectures: LeNet, AlexNet, VGG, ResNet",
       "canonicalTopic": "CNN architectures: LeNet, AlexNet, VGG, ResNet",
       "topicId": "4.3-point-2",
-      "questions": 5,
+      "questions": 6,
       "review": false
     },
     {
@@ -427,7 +427,7 @@
       "sourceTopic": "Applications: image classification, object detection",
       "canonicalTopic": "Applications: image classification, object detection",
       "topicId": "4.3-point-4",
-      "questions": 3,
+      "questions": 4,
       "review": false
     },
     {
@@ -451,7 +451,7 @@
       "sourceTopic": "Vanishing gradient in RNNs",
       "canonicalTopic": "Vanishing gradient in RNNs",
       "topicId": "4.4-point-2",
-      "questions": 2,
+      "questions": 3,
       "review": false
     },
     {
@@ -651,7 +651,7 @@
       "sourceTopic": "ImageNet moment for NLP",
       "canonicalTopic": "ImageNet moment for NLP",
       "topicId": "4.7-point-3",
-      "questions": 2,
+      "questions": 4,
       "review": false
     },
     {
@@ -771,7 +771,7 @@
       "sourceTopic": "Word2Vec - CBOW vs Skip-gram",
       "canonicalTopic": "Word2Vec - CBOW vs Skip-gram",
       "topicId": "5.3-point-1",
-      "questions": 2,
+      "questions": 3,
       "review": false
     },
     {
@@ -811,7 +811,7 @@
       "sourceTopic": "Static vs contextual embeddings",
       "canonicalTopic": "Static vs contextual embeddings",
       "topicId": "5.3-point-6",
-      "questions": 2,
+      "questions": 3,
       "review": false
     },
     {
@@ -947,7 +947,7 @@
       "sourceTopic": "Encoder-Decoder (T5-style) - seq2seq tasks",
       "canonicalTopic": "Encoder-Decoder (T5-style) - seq2seq tasks",
       "topicId": "5.5-point-10",
-      "questions": 2,
+      "questions": 3,
       "review": false
     },
     {
@@ -963,7 +963,7 @@
       "sourceTopic": "P(next token | previous tokens)",
       "canonicalTopic": "P(next token | previous tokens)",
       "topicId": "5.6-point-0",
-      "questions": 2,
+      "questions": 3,
       "review": false
     },
     {
@@ -1104,6 +1104,14 @@
     },
     {
       "sheet": "5.8",
+      "sourceTopic": "BLEU vs ROUGE (Quick Note)",
+      "canonicalTopic": "Perplexity - language models",
+      "topicId": "5.8-point-3",
+      "questions": 1,
+      "review": false
+    },
+    {
+      "sheet": "5.8",
       "sourceTopic": "Perplexity - language models",
       "canonicalTopic": "Perplexity - language models",
       "topicId": "5.8-point-3",
@@ -1203,7 +1211,7 @@
       "sourceTopic": "Context window - how it works and limitations",
       "canonicalTopic": "Context window - how it works and limitations",
       "topicId": "6.1-point-1",
-      "questions": 1,
+      "questions": 2,
       "review": false
     },
     {
@@ -1211,7 +1219,7 @@
       "sourceTopic": "KV Cache - how it speeds up inference",
       "canonicalTopic": "KV Cache - how it speeds up inference",
       "topicId": "6.1-point-2",
-      "questions": 1,
+      "questions": 3,
       "review": false
     },
     {
@@ -1227,7 +1235,7 @@
       "sourceTopic": "Positional encodings: Absolute, Relative, RoPE, ALiBi",
       "canonicalTopic": "Positional encodings: Absolute, Relative, RoPE, ALiBi",
       "topicId": "6.1-point-4",
-      "questions": 1,
+      "questions": 4,
       "review": false
     },
     {
@@ -1236,6 +1244,14 @@
       "canonicalTopic": "Flash Attention - memory-efficient attention",
       "topicId": "6.1-point-5",
       "questions": 1,
+      "review": false
+    },
+    {
+      "sheet": "6.1",
+      "sourceTopic": "Attention Head Architectures in Transformers",
+      "canonicalTopic": "DPO (Direct Preference Optimization) - alternative to RLHF",
+      "topicId": "6.1-point-12",
+      "questions": 4,
       "review": false
     },
     {
@@ -1267,7 +1283,7 @@
       "sourceTopic": "Instruction tuning - following user instructions",
       "canonicalTopic": "Instruction tuning - following user instructions",
       "topicId": "6.1-point-9",
-      "questions": 1,
+      "questions": 2,
       "review": false
     },
     {
@@ -1275,7 +1291,7 @@
       "sourceTopic": "RLHF (Reinforcement Learning from Human Feedback)",
       "canonicalTopic": "RLHF (Reinforcement Learning from Human Feedback)",
       "topicId": "6.1-point-10",
-      "questions": 1,
+      "questions": 2,
       "review": false
     },
     {
@@ -1296,11 +1312,27 @@
     },
     {
       "sheet": "6.1",
-      "sourceTopic": "Scaling laws - model size, data, compute",
-      "canonicalTopic": "Scaling laws - relationship between model size, data, compute",
-      "topicId": "6.1-point-13",
+      "sourceTopic": "SFT vs RLHF vs Constitutional AI vs DPO (Quick Note)",
+      "canonicalTopic": null,
+      "topicId": "6.1-supplement-14",
       "questions": 1,
-      "review": false
+      "review": true
+    },
+    {
+      "sheet": "6.1",
+      "sourceTopic": "SFT vs RLHF vs Constitutional AI vs DPO (Quick Note)",
+      "canonicalTopic": null,
+      "topicId": "6.1-supplement-15",
+      "questions": 1,
+      "review": true
+    },
+    {
+      "sheet": "6.1",
+      "sourceTopic": "Scaling laws - model size, data, compute",
+      "canonicalTopic": null,
+      "topicId": "6.1-supplement-16",
+      "questions": 1,
+      "review": true
     },
     {
       "sheet": "6.2",
@@ -1496,258 +1528,50 @@
     },
     {
       "sheet": "6.3",
-      "sourceTopic": "OpenAI: Chat Completions - messages array",
-      "canonicalTopic": "Chat Completions API - messages array",
-      "topicId": "6.3-point-0",
-      "questions": 1,
+      "sourceTopic": "OpenAI API",
+      "canonicalTopic": "OpenAI API",
+      "topicId": "6.3-topic-0",
+      "questions": 10,
       "review": false
     },
     {
       "sheet": "6.3",
-      "sourceTopic": "OpenAI: Function calling / Tool use",
-      "canonicalTopic": "Function calling / Tool use",
-      "topicId": "6.3-point-1",
-      "questions": 1,
+      "sourceTopic": "Anthropic (Claude) API",
+      "canonicalTopic": "Anthropic (Claude) API",
+      "topicId": "6.3-topic-1",
+      "questions": 6,
       "review": false
     },
     {
       "sheet": "6.3",
-      "sourceTopic": "OpenAI: JSON mode / Structured outputs",
-      "canonicalTopic": "JSON mode / Structured outputs",
-      "topicId": "6.3-point-2",
-      "questions": 1,
+      "sourceTopic": "Google AI (Gemini) API",
+      "canonicalTopic": "Google AI (Gemini) API",
+      "topicId": "6.3-topic-2",
+      "questions": 4,
       "review": false
     },
     {
       "sheet": "6.3",
-      "sourceTopic": "OpenAI: Streaming responses (SSE)",
-      "canonicalTopic": "Streaming responses (SSE)",
-      "topicId": "6.3-point-3",
-      "questions": 1,
+      "sourceTopic": "Mistral AI API",
+      "canonicalTopic": "Mistral AI API",
+      "topicId": "6.3-topic-3",
+      "questions": 4,
       "review": false
     },
     {
       "sheet": "6.3",
-      "sourceTopic": "OpenAI: Embeddings API",
-      "canonicalTopic": "Embeddings API",
-      "topicId": "6.3-point-4",
-      "questions": 1,
+      "sourceTopic": "Meta (LLaMA) via HuggingFace / Ollama",
+      "canonicalTopic": "Meta (LLaMA) via HuggingFace / Ollama",
+      "topicId": "6.3-topic-4",
+      "questions": 3,
       "review": false
     },
     {
       "sheet": "6.3",
-      "sourceTopic": "OpenAI: Vision API (GPT-4V)",
-      "canonicalTopic": "Vision API (GPT-4V)",
-      "topicId": "6.3-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "OpenAI: Assistants API with file search",
-      "canonicalTopic": "Assistants API with file search",
-      "topicId": "6.3-point-6",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "OpenAI: Batch API for bulk processing",
-      "canonicalTopic": "Batch API for bulk processing",
-      "topicId": "6.3-point-7",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "OpenAI: Token counting with tiktoken",
-      "canonicalTopic": "Token counting with tiktoken",
-      "topicId": "6.3-point-8",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "OpenAI: Rate limits and quotas",
-      "canonicalTopic": "Rate limits and quotas",
-      "topicId": "6.3-point-9",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Anthropic: Messages API structure",
-      "canonicalTopic": "Messages API structure",
-      "topicId": "6.3-point-10",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Anthropic: System prompts",
-      "canonicalTopic": "System prompts",
-      "topicId": "6.3-point-11",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Anthropic: Long context (200K tokens)",
-      "canonicalTopic": "Long context (200K tokens)",
-      "topicId": "6.3-point-12",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Anthropic: Vision support",
-      "canonicalTopic": "Vision support",
-      "topicId": "6.3-point-13",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Anthropic: Tool use",
-      "canonicalTopic": "Tool use",
-      "topicId": "6.3-point-14",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Anthropic: Streaming",
-      "canonicalTopic": "Streaming",
-      "topicId": "6.3-point-15",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Gemini: Pro / Ultra model names",
-      "canonicalTopic": "Gemini Pro / Ultra",
-      "topicId": "6.3-point-16",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Gemini: Multimodal text, image, video, audio",
-      "canonicalTopic": "Multimodal inputs (text, image, video, audio)",
-      "topicId": "6.3-point-17",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Gemini: Real-time search grounding",
-      "canonicalTopic": "Real-time search grounding",
-      "topicId": "6.3-point-18",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Gemini: Context caching",
-      "canonicalTopic": "Context caching (cost reduction)",
-      "topicId": "6.3-point-19",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Mistral: 7B, Mixtral 8x7B (MoE), Large",
-      "canonicalTopic": "Mistral 7B, 8x7B (MoE), Large",
-      "topicId": "6.3-point-20",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Mistral: Function calling",
-      "canonicalTopic": "Function calling",
-      "topicId": "6.3-point-21",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Mistral: JSON mode",
-      "canonicalTopic": "JSON mode",
-      "topicId": "6.3-point-22",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Mistral: Open-weight models via Ollama",
-      "canonicalTopic": "Open-source models via Ollama",
-      "topicId": "6.3-point-23",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Meta: LLaMA 3 models",
-      "canonicalTopic": "LLaMA 3 models",
-      "topicId": "6.3-point-24",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Meta: Running locally with Ollama",
-      "canonicalTopic": "Running locally with Ollama",
-      "topicId": "6.3-point-25",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Meta: Fine-tuning LLaMA with PEFT",
-      "canonicalTopic": "Fine-tuning LLaMA with PEFT",
-      "topicId": "6.3-point-26",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Cohere - enterprise embeddings and RAG",
-      "canonicalTopic": "Cohere - enterprise embeddings, RAG",
-      "topicId": "6.3-point-27",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "NVIDIA NIM - GPU-optimized inference",
-      "canonicalTopic": "NVIDIA NIM - GPU-optimized inference",
-      "topicId": "6.3-point-28",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Groq - LPU inference",
-      "canonicalTopic": "Groq - ultra-fast inference (LPU)",
-      "topicId": "6.3-point-29",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Together AI - open-model hosting",
-      "canonicalTopic": "Together AI - open-source hosting",
-      "topicId": "6.3-point-30",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "6.3",
-      "sourceTopic": "Replicate - model API hosting",
-      "canonicalTopic": "Replicate - model API hosting",
-      "topicId": "6.3-point-31",
-      "questions": 1,
+      "sourceTopic": "Other Key Providers",
+      "canonicalTopic": "Other Key Providers",
+      "topicId": "6.3-topic-5",
+      "questions": 5,
       "review": false
     },
     {
@@ -2144,6 +1968,22 @@
     },
     {
       "sheet": "7.4",
+      "sourceTopic": "MCP for multi-agent systems",
+      "canonicalTopic": "MCP for multi-agent systems",
+      "topicId": "7.4-point-7",
+      "questions": 1,
+      "review": false
+    },
+    {
+      "sheet": "7.4",
+      "sourceTopic": "Security considerations in MCP",
+      "canonicalTopic": "Security considerations in MCP",
+      "topicId": "7.4-point-8",
+      "questions": 1,
+      "review": false
+    },
+    {
+      "sheet": "7.4",
       "sourceTopic": "Building an MCP server in Python",
       "canonicalTopic": "Building an MCP server in Python",
       "topicId": "7.4-point-4",
@@ -2167,251 +2007,51 @@
       "review": false
     },
     {
-      "sheet": "7.4",
-      "sourceTopic": "MCP for multi-agent systems",
-      "canonicalTopic": "MCP for multi-agent systems",
-      "topicId": "7.4-point-7",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.4",
-      "sourceTopic": "Security considerations in MCP",
-      "canonicalTopic": "Security considerations in MCP",
-      "topicId": "7.4-point-8",
-      "questions": 1,
-      "review": false
-    },
-    {
       "sheet": "7.5",
-      "sourceTopic": "Core concepts: Chains, Agents, Memory, Tools",
+      "sourceTopic": "7.5.1 LangChain (8 Questions)",
       "canonicalTopic": "Core concepts: Chains, Agents, Memory, Tools",
       "topicId": "7.5-point-0",
-      "questions": 1,
+      "questions": 8,
       "review": false
     },
     {
       "sheet": "7.5",
-      "sourceTopic": "LLMChain - basic prompt + LLM",
-      "canonicalTopic": "LLMChain - basic prompt + LLM",
-      "topicId": "7.5-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "SequentialChain - chaining multiple LLMs",
-      "canonicalTopic": "SequentialChain - chaining multiple LLMs",
-      "topicId": "7.5-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "ConversationalChain - with memory",
-      "canonicalTopic": "ConversationalChain - with memory",
-      "topicId": "7.5-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "RetrievalQA - RAG chain",
-      "canonicalTopic": "RetrievalQA - RAG chain",
-      "topicId": "7.5-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Tool calling with LangChain agents",
-      "canonicalTopic": "Tool calling with LangChain agents",
-      "topicId": "7.5-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "LCEL (LangChain Expression Language) - new composition syntax",
-      "canonicalTopic": "LCEL (LangChain Expression Language) - new composition syntax",
-      "topicId": "7.5-point-6",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "LangSmith - observability and tracing",
-      "canonicalTopic": "LangSmith - observability and tracing",
-      "topicId": "7.5-point-7",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "What LangGraph adds over LangChain - stateful, cyclical workflows",
+      "sourceTopic": "7.5.2 LangGraph (9 Questions)",
       "canonicalTopic": "What LangGraph adds over LangChain - stateful, cyclical workflows",
       "topicId": "7.5-point-8",
-      "questions": 1,
+      "questions": 9,
       "review": false
     },
     {
       "sheet": "7.5",
-      "sourceTopic": "Nodes - units of work (LLM calls, tools, conditions)",
-      "canonicalTopic": "Nodes - units of work (LLM calls, tools, conditions)",
-      "topicId": "7.5-point-9",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Edges - connections between nodes (conditional, parallel)",
-      "canonicalTopic": "Edges - connections between nodes (conditional, parallel)",
-      "topicId": "7.5-point-10",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "State - shared state passed between nodes",
-      "canonicalTopic": "State - shared state passed between nodes",
-      "topicId": "7.5-point-11",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Building multi-agent workflows with LangGraph",
-      "canonicalTopic": "Building multi-agent workflows with LangGraph",
-      "topicId": "7.5-point-12",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Human-in-the-loop patterns",
-      "canonicalTopic": "Human-in-the-loop patterns",
-      "topicId": "7.5-point-13",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Streaming from LangGraph",
-      "canonicalTopic": "Streaming from LangGraph",
-      "topicId": "7.5-point-14",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Persistence and checkpointing",
-      "canonicalTopic": "Persistence and checkpointing",
-      "topicId": "7.5-point-15",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Data connectors - loading documents",
-      "canonicalTopic": "Data connectors - loading documents",
-      "topicId": "7.5-point-16",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Index types: VectorStore, Summary, Knowledge Graph",
+      "sourceTopic": "7.5.3 LlamaIndex (4 Questions)",
       "canonicalTopic": "Index types: VectorStore, Summary, Knowledge Graph",
       "topicId": "7.5-point-17",
-      "questions": 1,
+      "questions": 4,
       "review": false
     },
     {
       "sheet": "7.5",
-      "sourceTopic": "Query engines",
-      "canonicalTopic": "Query engines",
-      "topicId": "7.5-point-18",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Sub-question decomposition",
-      "canonicalTopic": "Sub-question decomposition",
-      "topicId": "7.5-point-19",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "LlamaIndex vs LangChain - when to use which",
-      "canonicalTopic": "LlamaIndex vs LangChain - when to use which",
-      "topicId": "7.5-point-20",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Multi-agent task decomposition",
+      "sourceTopic": "7.5.4 CrewAI (4 Questions)",
       "canonicalTopic": "Multi-agent task decomposition",
       "topicId": "7.5-point-21",
-      "questions": 1,
+      "questions": 4,
       "review": false
     },
     {
       "sheet": "7.5",
-      "sourceTopic": "Agents with roles, backstories, goals",
-      "canonicalTopic": "Agents with roles, backstories, goals",
-      "topicId": "7.5-point-22",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Tasks and process flows",
-      "canonicalTopic": "Tasks and process flows",
-      "topicId": "7.5-point-23",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Tool integration",
-      "canonicalTopic": "Tool integration",
-      "topicId": "7.5-point-24",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Multi-agent conversation patterns",
+      "sourceTopic": "7.5.5 AutoGen (3 Questions)",
       "canonicalTopic": "Multi-agent conversation patterns",
       "topicId": "7.5-point-25",
-      "questions": 1,
+      "questions": 3,
       "review": false
     },
     {
       "sheet": "7.5",
-      "sourceTopic": "AssistantAgent vs UserProxy",
-      "canonicalTopic": "AssistantAgent vs UserProxy",
-      "topicId": "7.5-point-26",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Code execution agents",
-      "canonicalTopic": "Code execution agents",
-      "topicId": "7.5-point-27",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "7.5",
-      "sourceTopic": "Group chat patterns",
+      "sourceTopic": "7.5.6 Production Architecture (3 Questions)",
       "canonicalTopic": "Group chat patterns",
       "topicId": "7.5-point-28",
-      "questions": 1,
+      "questions": 3,
       "review": false
     },
     {
@@ -2488,1258 +2128,210 @@
     },
     {
       "sheet": "8.1",
-      "sourceTopic": "LLMs have knowledge cutoffs",
+      "sourceTopic": "8.1 — RAG Fundamentals",
       "canonicalTopic": "LLMs have knowledge cutoffs",
       "topicId": "8.1-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.1",
-      "sourceTopic": "LLMs can't access private/proprietary data",
-      "canonicalTopic": "LLMs can't access private/proprietary data",
-      "topicId": "8.1-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.1",
-      "sourceTopic": "LLMs hallucinate when they don't know",
-      "canonicalTopic": "LLMs hallucinate when they don't know",
-      "topicId": "8.1-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.1",
-      "sourceTopic": "RAG = Embedding-based search + Prompt-based generation",
-      "canonicalTopic": "RAG = Embedding-based search + Prompt-based generation",
-      "topicId": "8.1-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.1",
-      "sourceTopic": "RAG vs Fine-tuning - when to use which",
-      "canonicalTopic": "RAG vs Fine-tuning - when to use which",
-      "topicId": "8.1-point-4",
-      "questions": 1,
+      "questions": 2,
       "review": false
     },
     {
       "sheet": "8.2",
-      "sourceTopic": "What are embeddings - dense, semantic vector representations",
+      "sourceTopic": "8.2 — Embeddings",
       "canonicalTopic": "What are embeddings - dense, semantic vector representations",
       "topicId": "8.2-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.2",
-      "sourceTopic": "Embedding models: text-embedding-3-small, text-embedding-3-large (OpenAI)",
-      "canonicalTopic": "Embedding models: text-embedding-3-small, text-embedding-3-large (OpenAI)",
-      "topicId": "8.2-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.2",
-      "sourceTopic": "all-MiniLM-L6-v2, bge-large (open source, HuggingFace)",
-      "canonicalTopic": "all-MiniLM-L6-v2, bge-large (open source, HuggingFace)",
-      "topicId": "8.2-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.2",
-      "sourceTopic": "embed-english-v3 (Cohere) - tuned for RAG",
-      "canonicalTopic": "embed-english-v3 (Cohere) - tuned for RAG",
-      "topicId": "8.2-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.2",
-      "sourceTopic": "Embedding dimensions - tradeoff between quality and storage",
-      "canonicalTopic": "Embedding dimensions - tradeoff between quality and storage",
-      "topicId": "8.2-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.2",
-      "sourceTopic": "Batch embedding for efficiency",
-      "canonicalTopic": "Batch embedding for efficiency",
-      "topicId": "8.2-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.2",
-      "sourceTopic": "Embedding similarity: cosine, dot product, Euclidean",
-      "canonicalTopic": "Embedding similarity: cosine, dot product, Euclidean",
-      "topicId": "8.2-point-6",
-      "questions": 1,
+      "questions": 5,
       "review": false
     },
     {
       "sheet": "8.3",
-      "sourceTopic": "Fixed-size chunking - simple but naive",
+      "sourceTopic": "8.3 — Chunking Strategies",
       "canonicalTopic": "Fixed-size chunking - simple but naive",
       "topicId": "8.3-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.3",
-      "sourceTopic": "Sentence-based chunking - respects natural boundaries",
-      "canonicalTopic": "Sentence-based chunking - respects natural boundaries",
-      "topicId": "8.3-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.3",
-      "sourceTopic": "Recursive character text splitting - LangChain default",
-      "canonicalTopic": "Recursive character text splitting - LangChain default",
-      "topicId": "8.3-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.3",
-      "sourceTopic": "Semantic chunking - split on topic change",
-      "canonicalTopic": "Semantic chunking - split on topic change",
-      "topicId": "8.3-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.3",
-      "sourceTopic": "Document-based chunking - by headers, sections",
-      "canonicalTopic": "Document-based chunking - by headers, sections",
-      "topicId": "8.3-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.3",
-      "sourceTopic": "Chunk size vs overlap tradeoff",
-      "canonicalTopic": "Chunk size vs overlap tradeoff",
-      "topicId": "8.3-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.3",
-      "sourceTopic": "Chunk metadata - source, page, section",
-      "canonicalTopic": "Chunk metadata - source, page, section",
-      "topicId": "8.3-point-6",
-      "questions": 1,
+      "questions": 4,
       "review": false
     },
     {
       "sheet": "8.4",
-      "sourceTopic": "FAISS",
-      "canonicalTopic": "FAISS",
-      "topicId": "8.4-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "Chroma",
-      "canonicalTopic": "Chroma",
-      "topicId": "8.4-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "Pinecone",
-      "canonicalTopic": "Pinecone",
-      "topicId": "8.4-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "Weaviate",
-      "canonicalTopic": "Weaviate",
-      "topicId": "8.4-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "Qdrant",
-      "canonicalTopic": "Qdrant",
-      "topicId": "8.4-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "LanceDB",
-      "canonicalTopic": "LanceDB",
-      "topicId": "8.4-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "pgvector",
-      "canonicalTopic": "pgvector",
-      "topicId": "8.4-point-6",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "MongoDB Atlas",
-      "canonicalTopic": "MongoDB Atlas",
-      "topicId": "8.4-point-7",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "Supabase",
-      "canonicalTopic": "Supabase",
-      "topicId": "8.4-point-8",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "Indexing - storing embeddings with metadata",
-      "canonicalTopic": "Indexing - storing embeddings with metadata",
-      "topicId": "8.4-point-9",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "Similarity search - finding nearest neighbors",
-      "canonicalTopic": "Similarity search - finding nearest neighbors",
-      "topicId": "8.4-point-10",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "Filtered search - metadata + vector similarity",
-      "canonicalTopic": "Filtered search - metadata + vector similarity",
-      "topicId": "8.4-point-11",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "Hybrid search - keyword + vector (BM25 + embeddings)",
-      "canonicalTopic": "Hybrid search - keyword + vector (BM25 + embeddings)",
-      "topicId": "8.4-point-12",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "Namespace/collection isolation - multi-tenant",
-      "canonicalTopic": "Namespace/collection isolation - multi-tenant",
-      "topicId": "8.4-point-13",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.4",
-      "sourceTopic": "HNSW index - Hierarchical Navigable Small World (algorithm behind most vector DBs)",
-      "canonicalTopic": "HNSW index - Hierarchical Navigable Small World (algorithm behind most vector DBs)",
-      "topicId": "8.4-point-14",
-      "questions": 1,
-      "review": false
+      "sourceTopic": "8.4 — Vector Databases",
+      "canonicalTopic": null,
+      "topicId": "8.4-supplement-0",
+      "questions": 7,
+      "review": true
     },
     {
       "sheet": "8.5",
-      "sourceTopic": "Basic RAG",
-      "canonicalTopic": "Basic RAG",
-      "topicId": "8.5-topic-0",
-      "questions": 1,
-      "review": false
+      "sourceTopic": "8.5 — RAG Pipeline & Advanced Retrieval",
+      "canonicalTopic": null,
+      "topicId": "8.5-supplement-0",
+      "questions": 8,
+      "review": true
     },
     {
       "sheet": "8.5",
-      "sourceTopic": "Hypothetical Document Embeddings (HyDE) - generate hypothetical answer, embed it for retrieval",
+      "sourceTopic": "8.6 — RAG Evaluation",
       "canonicalTopic": "Hypothetical Document Embeddings (HyDE) - generate hypothetical answer, embed it for retrieval",
       "topicId": "8.5-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Query expansion - generate multiple query variants",
-      "canonicalTopic": "Query expansion - generate multiple query variants",
-      "topicId": "8.5-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Reranking - use a cross-encoder to rerank retrieved chunks (Cohere Rerank, BGE Reranker)",
-      "canonicalTopic": "Reranking - use a cross-encoder to rerank retrieved chunks (Cohere Rerank, BGE Reranker)",
-      "topicId": "8.5-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Multi-query retrieval - decompose complex question into sub-queries",
-      "canonicalTopic": "Multi-query retrieval - decompose complex question into sub-queries",
-      "topicId": "8.5-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Self-querying - LLM generates structured filter from natural language",
-      "canonicalTopic": "Self-querying - LLM generates structured filter from natural language",
-      "topicId": "8.5-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Contextual compression - compress retrieved context before sending to LLM",
-      "canonicalTopic": "Contextual compression - compress retrieved context before sending to LLM",
-      "topicId": "8.5-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Parent document retriever - retrieve small chunks, return parent document",
-      "canonicalTopic": "Parent document retriever - retrieve small chunks, return parent document",
-      "topicId": "8.5-point-6",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Multi-vector retriever - multiple embeddings per document (summary + full text)",
-      "canonicalTopic": "Multi-vector retriever - multiple embeddings per document (summary + full text)",
-      "topicId": "8.5-point-7",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Faithfulness - is the answer grounded in retrieved context?",
-      "canonicalTopic": "Faithfulness - is the answer grounded in retrieved context?",
-      "topicId": "8.5-point-8",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Answer relevance - does the answer address the question?",
-      "canonicalTopic": "Answer relevance - does the answer address the question?",
-      "topicId": "8.5-point-9",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Context precision - are the retrieved chunks relevant?",
-      "canonicalTopic": "Context precision - are the retrieved chunks relevant?",
-      "topicId": "8.5-point-10",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Context recall - did we retrieve all necessary information?",
-      "canonicalTopic": "Context recall - did we retrieve all necessary information?",
-      "topicId": "8.5-point-11",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.5",
-      "sourceTopic": "Tools: RAGAs framework, LangSmith, TRULENS",
-      "canonicalTopic": "Tools: RAGAs framework, LangSmith, TRULENS",
-      "topicId": "8.5-point-12",
-      "questions": 1,
+      "questions": 2,
       "review": false
     },
     {
       "sheet": "8.6",
-      "sourceTopic": "Incremental indexing - adding new documents without reindexing",
+      "sourceTopic": "8.7 — Production RAG",
       "canonicalTopic": "Incremental indexing - adding new documents without reindexing",
       "topicId": "8.6-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.6",
-      "sourceTopic": "Document versioning - handling document updates",
-      "canonicalTopic": "Document versioning - handling document updates",
-      "topicId": "8.6-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.6",
-      "sourceTopic": "Multi-tenant isolation - per-user, per-org vector spaces",
-      "canonicalTopic": "Multi-tenant isolation - per-user, per-org vector spaces",
-      "topicId": "8.6-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.6",
-      "sourceTopic": "Caching - cache embeddings, cache query results",
-      "canonicalTopic": "Caching - cache embeddings, cache query results",
-      "topicId": "8.6-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.6",
-      "sourceTopic": "Monitoring - retrieval quality, latency, hit rates",
-      "canonicalTopic": "Monitoring - retrieval quality, latency, hit rates",
-      "topicId": "8.6-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "8.6",
-      "sourceTopic": "Fallback - \"I don't know\" when context is insufficient",
-      "canonicalTopic": "Fallback - \"I don't know\" when context is insufficient",
-      "topicId": "8.6-point-5",
-      "questions": 1,
+      "questions": 5,
       "review": false
     },
     {
       "sheet": "9.1",
-      "sourceTopic": "Agent = LLM + Tools + Memory + Planning",
+      "sourceTopic": "9.1 — AI Agent Fundamentals",
       "canonicalTopic": "Agent = LLM + Tools + Memory + Planning",
       "topicId": "9.1-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.1",
-      "sourceTopic": "Difference between chain and agent - agents decide dynamically",
-      "canonicalTopic": "Difference between chain and agent - agents decide dynamically",
-      "topicId": "9.1-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.1",
-      "sourceTopic": "Types: ReAct, Plan-and-Execute, Multi-agent",
-      "canonicalTopic": "Types: ReAct, Plan-and-Execute, Multi-agent",
-      "topicId": "9.1-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.1",
-      "sourceTopic": "When to use agents vs chains",
-      "canonicalTopic": "When to use agents vs chains",
-      "topicId": "9.1-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.1",
-      "sourceTopic": "Risks: cost, hallucination, infinite loops",
-      "canonicalTopic": "Risks: cost, hallucination, infinite loops",
-      "topicId": "9.1-point-4",
-      "questions": 1,
+      "questions": 4,
       "review": false
     },
     {
       "sheet": "9.2",
-      "sourceTopic": "Web search tools (Tavily, SerpAPI, Bing)",
+      "sourceTopic": "9.2 — Agent Tools & Memory",
       "canonicalTopic": "Web search tools (Tavily, SerpAPI, Bing)",
       "topicId": "9.2-point-0",
-      "questions": 1,
+      "questions": 4,
       "review": false
     },
     {
       "sheet": "9.2",
-      "sourceTopic": "Code interpreter / execution",
-      "canonicalTopic": "Code interpreter / execution",
-      "topicId": "9.2-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "Calculator",
-      "canonicalTopic": "Calculator",
-      "topicId": "9.2-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "Database query tool",
-      "canonicalTopic": "Database query tool",
-      "topicId": "9.2-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "File read/write tool",
+      "sourceTopic": "9.3 — Agent Planning & Reasoning",
       "canonicalTopic": "File read/write tool",
       "topicId": "9.2-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "API call tools",
-      "canonicalTopic": "API call tools",
-      "topicId": "9.2-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "Web scraping tools",
-      "canonicalTopic": "Web scraping tools",
-      "topicId": "9.2-point-6",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "Calendar, email, calendar tools (via MCP)",
-      "canonicalTopic": "Calendar, email, calendar tools (via MCP)",
-      "topicId": "9.2-point-7",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "In-context memory - conversation history in prompt",
-      "canonicalTopic": "In-context memory - conversation history in prompt",
-      "topicId": "9.2-point-8",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "External memory - vector store of past interactions",
-      "canonicalTopic": "External memory - vector store of past interactions",
-      "topicId": "9.2-point-9",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "Entity memory - tracking mentioned entities",
-      "canonicalTopic": "Entity memory - tracking mentioned entities",
-      "topicId": "9.2-point-10",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "Summary memory - compress old conversation",
-      "canonicalTopic": "Summary memory - compress old conversation",
-      "topicId": "9.2-point-11",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "Episodic memory - remember specific past events",
-      "canonicalTopic": "Episodic memory - remember specific past events",
-      "topicId": "9.2-point-12",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "ReAct (Reason + Act) - interleave thinking and action",
-      "canonicalTopic": "ReAct (Reason + Act) - interleave thinking and action",
-      "topicId": "9.2-point-13",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "Plan-and-execute - generate full plan first, then execute",
-      "canonicalTopic": "Plan-and-execute - generate full plan first, then execute",
-      "topicId": "9.2-point-14",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "Tree of Thoughts - explore multiple reasoning paths",
-      "canonicalTopic": "Tree of Thoughts - explore multiple reasoning paths",
-      "topicId": "9.2-point-15",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.2",
-      "sourceTopic": "MRKL (Modular Reasoning, Knowledge, Language)",
-      "canonicalTopic": "MRKL (Modular Reasoning, Knowledge, Language)",
-      "topicId": "9.2-point-16",
-      "questions": 1,
+      "questions": 4,
       "review": false
     },
     {
       "sheet": "9.3",
-      "sourceTopic": "Define tools as JSON schemas",
+      "sourceTopic": "9.4 — Function Calling & Tool Execution",
       "canonicalTopic": "Define tools as JSON schemas",
       "topicId": "9.3-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Attach to API call",
-      "canonicalTopic": "Attach to API call",
-      "topicId": "9.3-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Parse tool call responses",
-      "canonicalTopic": "Parse tool call responses",
-      "topicId": "9.3-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Execute tool, return result",
-      "canonicalTopic": "Execute tool, return result",
-      "topicId": "9.3-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Continue conversation with tool result",
-      "canonicalTopic": "Continue conversation with tool result",
-      "topicId": "9.3-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Parallel tool calls",
-      "canonicalTopic": "Parallel tool calls",
-      "topicId": "9.3-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Tool definition format",
-      "canonicalTopic": "Tool definition format",
-      "topicId": "9.3-point-6",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Tool result format",
-      "canonicalTopic": "Tool result format",
-      "topicId": "9.3-point-7",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Multi-tool usage",
-      "canonicalTopic": "Multi-tool usage",
-      "topicId": "9.3-point-8",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Tool validation - input schema validation",
-      "canonicalTopic": "Tool validation - input schema validation",
-      "topicId": "9.3-point-9",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Tool error handling - graceful failure",
-      "canonicalTopic": "Tool error handling - graceful failure",
-      "topicId": "9.3-point-10",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Tool timeouts",
-      "canonicalTopic": "Tool timeouts",
-      "topicId": "9.3-point-11",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Tool authorization - what can the agent do?",
-      "canonicalTopic": "Tool authorization - what can the agent do?",
-      "topicId": "9.3-point-12",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.3",
-      "sourceTopic": "Sandboxed code execution",
-      "canonicalTopic": "Sandboxed code execution",
-      "topicId": "9.3-point-13",
-      "questions": 1,
+      "questions": 5,
       "review": false
     },
     {
       "sheet": "9.4",
-      "sourceTopic": "Supervisor → Worker agents (hierarchical)",
+      "sourceTopic": "9.5 — Multi-Agent Systems",
       "canonicalTopic": "Supervisor → Worker agents (hierarchical)",
       "topicId": "9.4-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Peer-to-peer agents (collaborative)",
-      "canonicalTopic": "Peer-to-peer agents (collaborative)",
-      "topicId": "9.4-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Pipeline agents (sequential specialists)",
-      "canonicalTopic": "Pipeline agents (sequential specialists)",
-      "topicId": "9.4-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Adversarial agents (critic + generator)",
-      "canonicalTopic": "Adversarial agents (critic + generator)",
-      "topicId": "9.4-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Stateful graphs with shared state",
-      "canonicalTopic": "Stateful graphs with shared state",
-      "topicId": "9.4-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Conditional edges - dynamic routing",
-      "canonicalTopic": "Conditional edges - dynamic routing",
-      "topicId": "9.4-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Parallel execution of agents",
-      "canonicalTopic": "Parallel execution of agents",
-      "topicId": "9.4-point-6",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Human-in-the-loop checkpoints",
-      "canonicalTopic": "Human-in-the-loop checkpoints",
-      "topicId": "9.4-point-7",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Agent communication protocols",
-      "canonicalTopic": "Agent communication protocols",
-      "topicId": "9.4-point-8",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Code review system: Writer + Reviewer + Tester agents",
-      "canonicalTopic": "Code review system: Writer + Reviewer + Tester agents",
-      "topicId": "9.4-point-9",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Research system: Planner + Researcher + Synthesizer agents",
-      "canonicalTopic": "Research system: Planner + Researcher + Synthesizer agents",
-      "topicId": "9.4-point-10",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Software development: PM + Engineer + QA agents (Devin-style)",
-      "canonicalTopic": "Software development: PM + Engineer + QA agents (Devin-style)",
-      "topicId": "9.4-point-11",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.4",
-      "sourceTopic": "Customer support: Classifier + Specialist + Escalation agents",
-      "canonicalTopic": "Customer support: Classifier + Specialist + Escalation agents",
-      "topicId": "9.4-point-12",
-      "questions": 1,
+      "questions": 6,
       "review": false
     },
     {
       "sheet": "9.5",
-      "sourceTopic": "Autonomy - agents make decisions without human input per step",
+      "sourceTopic": "9.6 — Production Agentic Systems",
       "canonicalTopic": "Autonomy - agents make decisions without human input per step",
       "topicId": "9.5-point-0",
-      "questions": 1,
+      "questions": 6,
       "review": false
     },
     {
-      "sheet": "9.5",
-      "sourceTopic": "Goal-directedness - agents work toward specified objectives",
-      "canonicalTopic": "Goal-directedness - agents work toward specified objectives",
-      "topicId": "9.5-point-1",
-      "questions": 1,
-      "review": false
+      "sheet": "10.1",
+      "sourceTopic": "10.1 — Fine-Tuning Fundamentals",
+      "canonicalTopic": null,
+      "topicId": "10.1-supplement-0",
+      "questions": 3,
+      "review": true
     },
     {
-      "sheet": "9.5",
-      "sourceTopic": "Persistence - agents maintain state across interactions",
-      "canonicalTopic": "Persistence - agents maintain state across interactions",
-      "topicId": "9.5-point-2",
-      "questions": 1,
-      "review": false
+      "sheet": "10.2",
+      "sourceTopic": "10.2 — Full Fine-Tuning",
+      "canonicalTopic": null,
+      "topicId": "10.2-supplement-0",
+      "questions": 4,
+      "review": true
     },
     {
-      "sheet": "9.5",
-      "sourceTopic": "Adaptability - agents adjust based on feedback",
-      "canonicalTopic": "Adaptability - agents adjust based on feedback",
-      "topicId": "9.5-point-3",
-      "questions": 1,
-      "review": false
+      "sheet": "10.3",
+      "sourceTopic": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "canonicalTopic": null,
+      "topicId": "10.3-supplement-0",
+      "questions": 8,
+      "review": true
     },
     {
-      "sheet": "9.5",
-      "sourceTopic": "Task decomposition - breaking complex tasks into subtasks",
-      "canonicalTopic": "Task decomposition - breaking complex tasks into subtasks",
-      "topicId": "9.5-point-4",
-      "questions": 1,
-      "review": false
+      "sheet": "10.4",
+      "sourceTopic": "10.4 — Fine-Tuning Tools & Frameworks",
+      "canonicalTopic": null,
+      "topicId": "10.4-supplement-0",
+      "questions": 3,
+      "review": true
     },
     {
-      "sheet": "9.5",
-      "sourceTopic": "Progress tracking - monitoring multi-step completion",
-      "canonicalTopic": "Progress tracking - monitoring multi-step completion",
-      "topicId": "9.5-point-5",
-      "questions": 1,
-      "review": false
+      "sheet": "10.5",
+      "sourceTopic": "10.5 — Dataset Preparation",
+      "canonicalTopic": null,
+      "topicId": "10.5-supplement-0",
+      "questions": 5,
+      "review": true
     },
     {
-      "sheet": "9.5",
-      "sourceTopic": "Error recovery - retrying failed steps",
-      "canonicalTopic": "Error recovery - retrying failed steps",
-      "topicId": "9.5-point-6",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.5",
-      "sourceTopic": "Human escalation - when to pause and ask for input",
-      "canonicalTopic": "Human escalation - when to pause and ask for input",
-      "topicId": "9.5-point-7",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.5",
-      "sourceTopic": "Audit trails - logging every agent decision",
-      "canonicalTopic": "Audit trails - logging every agent decision",
-      "topicId": "9.5-point-8",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.5",
-      "sourceTopic": "Action confirmation for irreversible operations",
-      "canonicalTopic": "Action confirmation for irreversible operations",
-      "topicId": "9.5-point-9",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.5",
-      "sourceTopic": "Scope limitation - what agents can and cannot do",
-      "canonicalTopic": "Scope limitation - what agents can and cannot do",
-      "topicId": "9.5-point-10",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.5",
-      "sourceTopic": "Cost controls - maximum spend per agent run",
-      "canonicalTopic": "Cost controls - maximum spend per agent run",
-      "topicId": "9.5-point-11",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.5",
-      "sourceTopic": "Sandboxing code execution",
-      "canonicalTopic": "Sandboxing code execution",
-      "topicId": "9.5-point-12",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "9.5",
-      "sourceTopic": "Input/output validation",
-      "canonicalTopic": "Input/output validation",
-      "topicId": "9.5-point-13",
-      "questions": 1,
-      "review": false
+      "sheet": "10.6",
+      "sourceTopic": "10.6 — Fine-Tuning Evaluation",
+      "canonicalTopic": null,
+      "topicId": "10.6-supplement-0",
+      "questions": 5,
+      "review": true
     },
     {
       "sheet": "11.1",
-      "sourceTopic": "Encoder → latent space → decoder",
+      "sourceTopic": "11.1 — Variational Autoencoders (VAEs)",
       "canonicalTopic": "Encoder → latent space → decoder",
       "topicId": "11.1-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.1",
-      "sourceTopic": "KL divergence loss + reconstruction loss",
-      "canonicalTopic": "KL divergence loss + reconstruction loss",
-      "topicId": "11.1-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.1",
-      "sourceTopic": "Reparameterization trick",
-      "canonicalTopic": "Reparameterization trick",
-      "topicId": "11.1-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.1",
-      "sourceTopic": "Applications: image generation, anomaly detection",
-      "canonicalTopic": "Applications: image generation, anomaly detection",
-      "topicId": "11.1-point-3",
-      "questions": 1,
+      "questions": 4,
       "review": false
     },
     {
       "sheet": "11.2",
-      "sourceTopic": "Generator vs Discriminator",
+      "sourceTopic": "11.2 — Generative Adversarial Networks (GANs)",
       "canonicalTopic": "Generator vs Discriminator",
       "topicId": "11.2-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.2",
-      "sourceTopic": "Minimax game",
-      "canonicalTopic": "Minimax game",
-      "topicId": "11.2-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.2",
-      "sourceTopic": "Mode collapse - the main challenge",
-      "canonicalTopic": "Mode collapse - the main challenge",
-      "topicId": "11.2-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.2",
-      "sourceTopic": "Conditional GANs (cGAN)",
-      "canonicalTopic": "Conditional GANs (cGAN)",
-      "topicId": "11.2-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.2",
-      "sourceTopic": "StyleGAN, DCGAN",
-      "canonicalTopic": "StyleGAN, DCGAN",
-      "topicId": "11.2-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.2",
-      "sourceTopic": "Applications: image synthesis, style transfer",
-      "canonicalTopic": "Applications: image synthesis, style transfer",
-      "topicId": "11.2-point-5",
-      "questions": 1,
+      "questions": 3,
       "review": false
     },
     {
       "sheet": "11.3",
-      "sourceTopic": "Forward process - adding noise to data",
+      "sourceTopic": "11.3 — Diffusion Models",
       "canonicalTopic": "Forward process - adding noise to data",
       "topicId": "11.3-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.3",
-      "sourceTopic": "Reverse process - learning to denoise",
-      "canonicalTopic": "Reverse process - learning to denoise",
-      "topicId": "11.3-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.3",
-      "sourceTopic": "DDPM (Denoising Diffusion Probabilistic Models)",
-      "canonicalTopic": "DDPM (Denoising Diffusion Probabilistic Models)",
-      "topicId": "11.3-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.3",
-      "sourceTopic": "Score matching",
-      "canonicalTopic": "Score matching",
-      "topicId": "11.3-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.3",
-      "sourceTopic": "DDIM - faster sampling",
-      "canonicalTopic": "DDIM - faster sampling",
-      "topicId": "11.3-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.3",
-      "sourceTopic": "Classifier-free guidance",
-      "canonicalTopic": "Classifier-free guidance",
-      "topicId": "11.3-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.3",
-      "sourceTopic": "Stable Diffusion architecture",
-      "canonicalTopic": "Stable Diffusion architecture",
-      "topicId": "11.3-point-6",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.3",
-      "sourceTopic": "ControlNet - conditional generation",
-      "canonicalTopic": "ControlNet - conditional generation",
-      "topicId": "11.3-point-7",
-      "questions": 1,
+      "questions": 7,
       "review": false
     },
     {
       "sheet": "11.4",
-      "sourceTopic": "DALL-E 3 API - OpenAI",
+      "sourceTopic": "11.4 — Text-to-Image Generation",
       "canonicalTopic": "DALL-E 3 API - OpenAI",
       "topicId": "11.4-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.4",
-      "sourceTopic": "Stable Diffusion via Replicate / HuggingFace",
-      "canonicalTopic": "Stable Diffusion via Replicate / HuggingFace",
-      "topicId": "11.4-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.4",
-      "sourceTopic": "Midjourney (no API, UI-based)",
-      "canonicalTopic": "Midjourney (no API, UI-based)",
-      "topicId": "11.4-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.4",
-      "sourceTopic": "Ideogram, Flux - newer models",
-      "canonicalTopic": "Ideogram, Flux - newer models",
-      "topicId": "11.4-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.4",
-      "sourceTopic": "Prompt engineering for image generation",
-      "canonicalTopic": "Prompt engineering for image generation",
-      "topicId": "11.4-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.4",
-      "sourceTopic": "Negative prompts",
-      "canonicalTopic": "Negative prompts",
-      "topicId": "11.4-point-5",
-      "questions": 1,
+      "questions": 5,
       "review": false
     },
     {
       "sheet": "11.5",
-      "sourceTopic": "Vision-Language Models (VLMs)",
+      "sourceTopic": "11.5 — Multimodal AI",
       "canonicalTopic": "Vision-Language Models (VLMs)",
       "topicId": "11.5-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.5",
-      "sourceTopic": "GPT-4V / GPT-4o - text + image input",
-      "canonicalTopic": "GPT-4V / GPT-4o - text + image input",
-      "topicId": "11.5-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.5",
-      "sourceTopic": "Claude 3 Vision",
-      "canonicalTopic": "Claude 3 Vision",
-      "topicId": "11.5-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.5",
-      "sourceTopic": "Gemini (text + image + video + audio)",
-      "canonicalTopic": "Gemini (text + image + video + audio)",
-      "topicId": "11.5-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.5",
-      "sourceTopic": "LLaVA - open-source VLM",
-      "canonicalTopic": "LLaVA - open-source VLM",
-      "topicId": "11.5-point-4",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.5",
-      "sourceTopic": "CLIP - connecting text and images",
-      "canonicalTopic": "CLIP - connecting text and images",
-      "topicId": "11.5-point-5",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.5",
-      "sourceTopic": "Applications: image captioning, visual QA, document understanding",
-      "canonicalTopic": "Applications: image captioning, visual QA, document understanding",
-      "topicId": "11.5-point-6",
-      "questions": 1,
+      "questions": 5,
       "review": false
     },
     {
       "sheet": "11.6",
-      "sourceTopic": "OpenAI Whisper - speech-to-text",
+      "sourceTopic": "11.6 — Audio AI",
       "canonicalTopic": "OpenAI Whisper - speech-to-text",
       "topicId": "11.6-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.6",
-      "sourceTopic": "TTS: OpenAI TTS, ElevenLabs, Coqui",
-      "canonicalTopic": "TTS: OpenAI TTS, ElevenLabs, Coqui",
-      "topicId": "11.6-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.6",
-      "sourceTopic": "Music generation: Suno, Udio",
-      "canonicalTopic": "Music generation: Suno, Udio",
-      "topicId": "11.6-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.6",
-      "sourceTopic": "Voice cloning",
-      "canonicalTopic": "Voice cloning",
-      "topicId": "11.6-point-3",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.6",
-      "sourceTopic": "Real-time speech processing",
-      "canonicalTopic": "Real-time speech processing",
-      "topicId": "11.6-point-4",
-      "questions": 1,
+      "questions": 7,
       "review": false
     },
     {
       "sheet": "11.7",
-      "sourceTopic": "Sora (OpenAI) - text-to-video",
+      "sourceTopic": "11.7 — Video AI",
       "canonicalTopic": "Sora (OpenAI) - text-to-video",
       "topicId": "11.7-point-0",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.7",
-      "sourceTopic": "Runway ML, Pika Labs",
-      "canonicalTopic": "Runway ML, Pika Labs",
-      "topicId": "11.7-point-1",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.7",
-      "sourceTopic": "Video understanding with Gemini",
-      "canonicalTopic": "Video understanding with Gemini",
-      "topicId": "11.7-point-2",
-      "questions": 1,
-      "review": false
-    },
-    {
-      "sheet": "11.7",
-      "sourceTopic": "Frame-by-frame analysis",
-      "canonicalTopic": "Frame-by-frame analysis",
-      "topicId": "11.7-point-3",
-      "questions": 1,
+      "questions": 4,
       "review": false
     }
   ],
@@ -3754,19 +2346,19 @@
     },
     {
       "id": "3.3",
-      "sha256": "78f0ca7db86995b6e6ea6461ff14fb6c5e8e0822f0e6f78f8a86bfe0ba509aa3"
+      "sha256": "72fb9caeb1bf418b33b207b2a1fadec471e743c22bed08033d9accd77a9154a1"
     },
     {
       "id": "3.4",
-      "sha256": "330f403eb9711f42f69706e4360a12fbd3463eb0b13bd731b64dbe215a49b364"
+      "sha256": "048d89c5941f22445382a69ba9873f0f32cb47d4eb6b8a6efd222b518968c770"
     },
     {
       "id": "3.5",
-      "sha256": "90de0faa91813e4c1d88bcc544d07cfbea1dd2d2f19610a2ed819b8abbcf0f88"
+      "sha256": "427b4e32bfe469f71977bc33a707bf40bb8cf79685943244318c0358c1a8013b"
     },
     {
       "id": "4.1",
-      "sha256": "2087f1684f1f3fbd01edf4ae56332b23ca8d23ab1da4e63efff7a9c8ef7d9b40"
+      "sha256": "a1d3df1fda5738bba0591ce6c96a71525e807d25efc76cce5eb18ddff924a386"
     },
     {
       "id": "4.2",
@@ -3774,11 +2366,11 @@
     },
     {
       "id": "4.3",
-      "sha256": "06927698e29a2c93e58373c93abe2e1d21197f0959104c014850936dc8251cd3"
+      "sha256": "5091a931aa92e077ca96cd286e80dce45521c1c9de41ba0715b9b031a5b8c12a"
     },
     {
       "id": "4.4",
-      "sha256": "bf3685a0165f5b0736074ee4a412bb5ec542d53cdf3b63ec8ad9c622787b80ac"
+      "sha256": "793a55448da94df8c7c565e6774db7d6eeeec69b49cd6a9f3ea3152be8fa42da"
     },
     {
       "id": "4.5",
@@ -3790,19 +2382,19 @@
     },
     {
       "id": "4.7",
-      "sha256": "03642c75dbcb3bb985a2a0f83537ab1b3e56039d08d0818393b1c86f25f93e17"
+      "sha256": "035553f7102f88a1f1dfe021e784abad183b2ed89640e55b4277c391a45d7faa"
     },
     {
       "id": "5.1",
-      "sha256": "7e845a4170fc1b8e5132b203435e529e68a21f760dcf553928bfb6138d70fc83"
+      "sha256": "063a87ed58aaa5bef2150a53f489c953244c1f17b715521ce08881630b7654bd"
     },
     {
       "id": "5.2",
-      "sha256": "2d81c79da90efd952998f9fd67bedc3eb78a1b56aca05fab7dfeac9631b9ec4d"
+      "sha256": "91d6b67de14c8079d97714bc2e012d536a821c620388ee4f56d92d7b66907f48"
     },
     {
       "id": "5.3",
-      "sha256": "662079ed2fe466b0554a8f5cc7cfdc234f8ebbf4eeb1beb2979404d97e50b44f"
+      "sha256": "3d193bee7e637301d25860051c00e12935510f29bd4c8494ad1f5ba31a633d59"
     },
     {
       "id": "5.4",
@@ -3810,19 +2402,19 @@
     },
     {
       "id": "5.5",
-      "sha256": "d107901fcad3b6c14429f84089a183cc9b9f872c86b1fc95c18872f0d879652f"
+      "sha256": "6b446d7045c53ecd6fede50745c8bb8ad98653e28fb592d2d3115e25bd94a875"
     },
     {
       "id": "5.6",
-      "sha256": "2086e8df4f144c33e71598614b25a7af572754f04a2751a7ae45e1f3e92ac765"
+      "sha256": "6da9da226641d9ed2cc64d82c008017d4721a52539f50d5690a5526944c16f21"
     },
     {
       "id": "5.7",
-      "sha256": "3dc0b600dad586566792a576b127197d912fbc03291c4bc754538ed62f328187"
+      "sha256": "c0ebe015ecf5e6468bfe49278f31812684e69b006364a4f4d846027925eef428"
     },
     {
       "id": "5.8",
-      "sha256": "6b90c57347122a2ba1502396ca23a1f2c2ba6e655725593a9c5c1a19ec5e01cf"
+      "sha256": "44cb351ff31a7fcf82bd8c2c6934db8dbd47f440efc96a99956d46b3753dd2f8"
     },
     {
       "id": "5.9",
@@ -3830,31 +2422,31 @@
     },
     {
       "id": "6.1",
-      "sha256": "a17078bb3e028289c8da28eb20cb4a2a4099aefa7a0dffb19eafc56eb2234d41"
+      "sha256": "a06ee8a66e636ec254ee5b33b5acd9788e9c90ef2b82457bc182eb628295ab16"
     },
     {
       "id": "6.2",
-      "sha256": "dd3b64295db4b0469c97e1f03a6e36cdc41bf32669ffcc5d89c96ebfb246fb7f"
+      "sha256": "16ce6de18a6e051891b58fa8799598611f304606bc29749b40699f7678045738"
     },
     {
       "id": "6.3",
-      "sha256": "5802cec44ac9ff8144aea4422d0e288aa4512546a7537fc4926ed8603b17b3df"
+      "sha256": "ea51dedc4decf9176fd4f913cc2d6b2107a63f0a4abe60c1b57284b0133b3f5e"
     },
     {
       "id": "6.4",
-      "sha256": "57bc3054ae45df93baf66353cdc377051dea73ea493fad451107471692a0a5e6"
+      "sha256": "c0ce609f1adccd3dbb810a4212a14de25d8b3abf74d91f2a28ca5f9515333669"
     },
     {
       "id": "6.5",
-      "sha256": "f8185a95888bb4c99064185b63b8ddfff6062e3a7e4031f46b87fb1c4bb0c5f9"
+      "sha256": "18457fbffe0081bee517d4128bb0138ea2a40e99d25245882d4d3b9fa42c3238"
     },
     {
       "id": "7.1",
-      "sha256": "2d79373919858c4fc8ce3a7d02dce6ed8ad1c1d8ce02121cc61fd386d9e61368"
+      "sha256": "d5bd26259ce6a359a0bf5d5c834e9b52508a6c4259c1c0cfe3f45099d930c33e"
     },
     {
       "id": "7.2",
-      "sha256": "49ee20b5f0904b488daf8ebca35c204dbf149514219896849d5d53201a8dec3c"
+      "sha256": "43c65ef23f5e9453d5c46d07d5f5a1226e8f5ae731ca9e802ac077d0fcce4a6e"
     },
     {
       "id": "7.3",
@@ -3862,11 +2454,11 @@
     },
     {
       "id": "7.4",
-      "sha256": "5d776cadf12cc380722bd655c8dc4c3ca36c2d4e68f442cb874bd515774f0f37"
+      "sha256": "d33116cda6e1a703e6d4f8c340bf40b33b87d569ab21aca8bc747e0410c8e24a"
     },
     {
       "id": "7.5",
-      "sha256": "87d499a14838f61d29a6efc274c788f98a94c1174c4b1f8a7f47e5c07b67992e"
+      "sha256": "7783a8e1bd39f34f7b6d43a039d43e375b262c3b76367146cd0090ee2b52e406"
     },
     {
       "id": "7.6",
@@ -3874,75 +2466,99 @@
     },
     {
       "id": "8.1",
-      "sha256": "194e9c73597bd61a3097cd2ebd868867534a12776c9198f22b539365c82c8148"
+      "sha256": "5b9741d3a6ecd54d8d3795a08c837c8c8c0d1464d481fbc10b6ad82b03a27ee5"
     },
     {
       "id": "8.2",
-      "sha256": "2f0b4638b740e1f907720e313da7712596e851746314e2ce586443e73ea2180d"
+      "sha256": "7b5b9fa7f36bc29ea76ca019fd256ab2293a6ef466e04cbc3f13db9bf41fa571"
     },
     {
       "id": "8.3",
-      "sha256": "4ff4ba674820d1ad401ce3aed9229e574d160b15d7264a83f6810dc79ea03aaf"
+      "sha256": "6dae3aaa398445221d7aea6087c18566bed01e79edcad513848a7ca94e805051"
     },
     {
       "id": "8.4",
-      "sha256": "d9922505304b6f459e57a0d55535d6a2525caef4da861c7931213e64b90dcf2f"
+      "sha256": "f755c7360aa24db92fdfb4eb69c1eb30ee21b680bfea55b9fee06723b730712f"
     },
     {
       "id": "8.5",
-      "sha256": "d920808ac7a40672f8f0ad86ac97c4fca1b82d64450489927e4e5344da214b2a"
+      "sha256": "dc4557fc25fe07966f0a828723841a69873e6f7212e3d9daeab132ef6ca326ce"
     },
     {
       "id": "8.6",
-      "sha256": "5cea7b77e3c9f545d298442ac545eaa73a0ccb4689d055c3bb0c872b77da3931"
+      "sha256": "acd6c72d2ad4b6db1699c70eca10a08d05a5a35cd6e0a9918a545e6e32d3abd8"
     },
     {
       "id": "9.1",
-      "sha256": "4ccda040befbafdad8bf50d8d3aa5d4c2af35e3396ee73f72dd6834d19d3d386"
+      "sha256": "b7a929ecccefa8ef90f87e6a10031dc737b5b8719c51e246eedd31177f84482f"
     },
     {
       "id": "9.2",
-      "sha256": "4c4a79c3191e22a6a5aefc6aa6143a80ca3544f528c8ec7a4a580f5c04d85795"
+      "sha256": "8ce04e8c367ac41fc9f2f3b641a271ca3a047e5276e4d406321f3a3674de12db"
     },
     {
       "id": "9.3",
-      "sha256": "d578c1e3cfbf70174fbb3bb6e666b2bf585123b6ac7447f8ce87a0ffa0a94456"
+      "sha256": "ed9652ea57b7c52780d378f625dbea3ece9eb118069d413b1616b10d8d4aa43b"
     },
     {
       "id": "9.4",
-      "sha256": "e8a9723180c7f50e74d6edc76b086233b5b5035c094fe625bbb83095b40d7eab"
+      "sha256": "8b6d725a764aac4ec5cf2176023d1281dbb5e95a091a55d7083fed181e385224"
     },
     {
       "id": "9.5",
-      "sha256": "24a494dd38efce8b067c5de518587157add602deea85835387467e15bebb2b1c"
+      "sha256": "ca74d6f483daf27853dfaff14fabd0ed66a8f4996464c9a09dc2bf38f4e9fa11"
+    },
+    {
+      "id": "10.1",
+      "sha256": "91b802ef1ec6995afe8812be4332791daa625405b40db533cb9014e7d214e640"
+    },
+    {
+      "id": "10.2",
+      "sha256": "3f3ccdf04194bc51325f5047921f804c507afad7721b66fe1172f1540812c5fb"
+    },
+    {
+      "id": "10.3",
+      "sha256": "3657c295b8722af1829034127407141b7a527d79ed7aae730db438eaa7739ab7"
+    },
+    {
+      "id": "10.4",
+      "sha256": "e5f8206b4dfbfc8f8894468fbc5f5d7d01f059c71aaf58af0e92192214586b5d"
+    },
+    {
+      "id": "10.5",
+      "sha256": "a6eb6343a5798bdf7ca2b395f3128bf66df8c613d36300ba6f0c76005d1374d5"
+    },
+    {
+      "id": "10.6",
+      "sha256": "b78e51b34a893d6b29187ff84ea5bf37bdc6ff04b88cd8b6fe15b5d42bfefcf1"
     },
     {
       "id": "11.1",
-      "sha256": "f9b67fda57e0cc6dc4a4a4ffd290a42502c020a7619e437a04236d59ddbc37d4"
+      "sha256": "274b24cbb2b5843429b7c83df13bb894b87bfe9cec4f7bb557bdcaecd73959dd"
     },
     {
       "id": "11.2",
-      "sha256": "8042e4ecd30d58ff82dc1064f3ceb4557388e412dfb528c9257349007a08bea6"
+      "sha256": "e2aee3155991ae1bc4cc4a0139c397b67201a916941fe9ed120294eb6cc3d36c"
     },
     {
       "id": "11.3",
-      "sha256": "26c06ffd9955258aae8d2ed26ae760e19f392babbb20c823ed3e6196ba3c540c"
+      "sha256": "7fca19b4265cf701f2f051578336ceb1f7d6e225b0f90126b1cd78625ba83dee"
     },
     {
       "id": "11.4",
-      "sha256": "d82b81af96d7e9844d86281f3be3d710421747534843d2e227ea996afdc9bb00"
+      "sha256": "76802f6ffcce389d91ca46927b4c8871822f74dd9337de09b2da274633668f42"
     },
     {
       "id": "11.5",
-      "sha256": "de06a2de1061d6922f999e92158216a459e2564d3a53f3a955be2228bd8e36ad"
+      "sha256": "c3d49e4ce7c32f8bd77658577b26dc75d9444201041d59d8c8a4496117b1952c"
     },
     {
       "id": "11.6",
-      "sha256": "462a15df28187d61c46593e9c7c91f7dc30d6b1b3186dcca6ba0f814db7583ca"
+      "sha256": "35fc10e6649ff507b9233746dc6acfff9b261fff4964464e0db540bc02ab0d12"
     },
     {
       "id": "11.7",
-      "sha256": "1c61edc9e561b89094574d744043332acef842986e9ee6acb17d785f4d1a59be"
+      "sha256": "6dae8d951133e8bbeabb5a448d77b39888e4b34df0d9e2ee1ebb1a48e99a5e97"
     }
   ]
 }

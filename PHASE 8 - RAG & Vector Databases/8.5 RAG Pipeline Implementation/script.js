@@ -1,47 +1,50 @@
 const topics = [
   {
-    "title": "Basic RAG",
+    "title": "8.5 — RAG Pipeline & Advanced Retrieval",
     "questions": [
       [
-        "How does an end-to-end RAG pipeline work, from document ingestion and batch embedding to retrieval and answer generation?",
+        "How does an end-to-end RAG pipeline work, from document ingestion and embedding to retrieval and answer generation?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "How do Top-K, similarity thresholds, and context selection affect RAG accuracy?",
+        "What is Top-K retrieval, and how do you determine the optimal number of chunks to retrieve?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "What is HyDE (Hypothetical Document Embeddings), and how does it improve retrieval?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "How do query expansion, multi-query retrieval, and query decomposition improve retrieval for ambiguous or complex questions?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "What is reranking, and how do cross-encoder models such as Cohere Rerank and BGE Reranker improve retrieval accuracy?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "What is self-query retrieval, and how does an LLM generate metadata filters from natural language?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "What is contextual compression, and how does it reduce irrelevant context before generation?",
+        "<p><em>Answer coming soon.</em></p>"
+      ],
+      [
+        "How do parent document retrievers and multi-vector retrievers improve retrieval and context preservation?",
         "<p><em>Answer coming soon.</em></p>"
       ]
     ]
   },
   {
-    "title": "Advanced RAG",
+    "title": "8.6 — RAG Evaluation",
     "questions": [
       [
-        "How do query expansion, query decomposition, multi-query retrieval, and HyDE improve retrieval quality?",
+        "How do you evaluate a RAG system using faithfulness, answer relevance, context precision, and context recall?",
         "<p><em>Answer coming soon.</em></p>"
       ],
       [
-        "What is reranking, and how does a cross-encoder differ from a bi-encoder?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How does self-querying convert natural language into structured metadata filters?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do parent document retrieval and multi-vector retrieval balance retrieval accuracy with context completeness?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How does contextual compression reduce irrelevant information and token consumption?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  },
-  {
-    "title": "RAG Evaluation",
-    "questions": [
-      [
-        "How do you evaluate a RAG system using faithfulness, answer relevance, context precision, and context recall with tools like RAGAS, LangSmith, and TruLens?",
+        "How do RAGAS, LangSmith, and TruLens help evaluate and debug RAG pipelines?",
         "<p><em>Answer coming soon.</em></p>"
       ]
     ]

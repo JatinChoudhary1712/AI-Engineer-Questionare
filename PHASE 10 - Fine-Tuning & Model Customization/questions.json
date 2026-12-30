@@ -1,0 +1,258 @@
+{
+  "phase": "Phase 10 - Fine-Tuning & Model Customization",
+  "total_questions": 28,
+  "questions": [
+    {
+      "id": 1,
+      "number": 1,
+      "section": "10.1 — Fine-Tuning Fundamentals",
+      "bullet": "10.1 — Fine-Tuning Fundamentals",
+      "type": "conceptual",
+      "question": "What is fine-tuning, and how does it differ from pretraining and instruction tuning?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "section": "10.1 — Fine-Tuning Fundamentals",
+      "bullet": "10.1 — Fine-Tuning Fundamentals",
+      "type": "conceptual",
+      "question": "When should you use fine-tuning instead of RAG or prompt engineering, and what are its limitations?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "section": "10.1 — Fine-Tuning Fundamentals",
+      "bullet": "10.1 — Fine-Tuning Fundamentals",
+      "type": "conceptual",
+      "question": "How does full fine-tuning differ from parameter-efficient fine-tuning (PEFT) in terms of cost, computational requirements, and performance?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "section": "10.2 — Full Fine-Tuning",
+      "bullet": "10.2 — Full Fine-Tuning",
+      "type": "conceptual",
+      "question": "How does the end-to-end fine-tuning pipeline work, from dataset preparation to model deployment?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "section": "10.2 — Full Fine-Tuning",
+      "bullet": "10.2 — Full Fine-Tuning",
+      "type": "conceptual",
+      "question": "How do learning rate, epochs, batch size, and gradient accumulation affect fine-tuning?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "section": "10.2 — Full Fine-Tuning",
+      "bullet": "10.2 — Full Fine-Tuning",
+      "type": "conceptual",
+      "question": "What are overfitting, underfitting, and catastrophic forgetting, and how do you prevent them during fine-tuning?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "section": "10.2 — Full Fine-Tuning",
+      "bullet": "10.2 — Full Fine-Tuning",
+      "type": "conceptual",
+      "question": "How do you fine-tune a model using the OpenAI Fine-Tuning API versus the Hugging Face Trainer API?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "section": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "bullet": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "type": "conceptual",
+      "question": "What is LoRA, and how does it fine-tune models using low-rank trainable matrices while keeping base model weights frozen?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "section": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "bullet": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "type": "conceptual",
+      "question": "How do LoRA rank, alpha, dropout, and target layer selection affect training efficiency and model performance?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "section": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "bullet": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "type": "conceptual",
+      "question": "How do LoRA adapters work during inference, and when should you merge them into the base model?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 11,
+      "number": 11,
+      "section": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "bullet": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "type": "conceptual",
+      "question": "What is QLoRA, and how does it combine 4-bit quantization and LoRA to reduce GPU memory requirements?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 12,
+      "number": 12,
+      "section": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "bullet": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "type": "conceptual",
+      "question": "What is NF4 quantization, and how do double quantization and paged optimizers improve QLoRA efficiency?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 13,
+      "number": 13,
+      "section": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "bullet": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "type": "conceptual",
+      "question": "How do LoRA and QLoRA differ in terms of memory consumption, training speed, and model quality?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 14,
+      "number": 14,
+      "section": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "bullet": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "type": "conceptual",
+      "question": "How do Prefix Tuning, Prompt Tuning, and IA3 work, and how do they differ from LoRA?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 15,
+      "number": 15,
+      "section": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "bullet": "10.3 — Parameter-Efficient Fine-Tuning (PEFT)",
+      "type": "conceptual",
+      "question": "How do you estimate GPU VRAM requirements for full fine-tuning, LoRA, and QLoRA?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 16,
+      "number": 16,
+      "section": "10.4 — Fine-Tuning Tools & Frameworks",
+      "bullet": "10.4 — Fine-Tuning Tools & Frameworks",
+      "type": "conceptual",
+      "question": "How do Hugging Face Transformers, PEFT, and TRL work together in a fine-tuning pipeline?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 17,
+      "number": 17,
+      "section": "10.4 — Fine-Tuning Tools & Frameworks",
+      "bullet": "10.4 — Fine-Tuning Tools & Frameworks",
+      "type": "conceptual",
+      "question": "How do Unsloth, Axolotl, and LLaMA-Factory differ, and when should you choose each?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 18,
+      "number": 18,
+      "section": "10.4 — Fine-Tuning Tools & Frameworks",
+      "bullet": "10.4 — Fine-Tuning Tools & Frameworks",
+      "type": "conceptual",
+      "question": "How do Weights & Biases and MLflow help with experiment tracking, checkpoint management, and model versioning?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 19,
+      "number": 19,
+      "section": "10.5 — Dataset Preparation",
+      "bullet": "10.5 — Dataset Preparation",
+      "type": "conceptual",
+      "question": "How do Alpaca, ShareGPT, and preference-based DPO dataset formats differ, and when should you use each?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 20,
+      "number": 20,
+      "section": "10.5 — Dataset Preparation",
+      "bullet": "10.5 — Dataset Preparation",
+      "type": "conceptual",
+      "question": "How do you prepare a high-quality fine-tuning dataset using data cleaning, deduplication, filtering, and augmentation?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 21,
+      "number": 21,
+      "section": "10.5 — Dataset Preparation",
+      "bullet": "10.5 — Dataset Preparation",
+      "type": "conceptual",
+      "question": "How do dataset size, quality, diversity, and data mixing affect fine-tuning performance?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 22,
+      "number": 22,
+      "section": "10.5 — Dataset Preparation",
+      "bullet": "10.5 — Dataset Preparation",
+      "type": "conceptual",
+      "question": "How do you split datasets into training, validation, and test sets while preventing data leakage?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 23,
+      "number": 23,
+      "section": "10.5 — Dataset Preparation",
+      "bullet": "10.5 — Dataset Preparation",
+      "type": "conceptual",
+      "question": "What are chat templates, special tokens, and loss masking, and why are they important for fine-tuning conversational models?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 24,
+      "number": 24,
+      "section": "10.6 — Fine-Tuning Evaluation",
+      "bullet": "10.6 — Fine-Tuning Evaluation",
+      "type": "conceptual",
+      "question": "How do you evaluate fine-tuned models using task-specific metrics such as BLEU, ROUGE, F1, and accuracy?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 25,
+      "number": 25,
+      "section": "10.6 — Fine-Tuning Evaluation",
+      "bullet": "10.6 — Fine-Tuning Evaluation",
+      "type": "conceptual",
+      "question": "What are MMLU, HumanEval, and MT-Bench, and what model capabilities do they evaluate?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 26,
+      "number": 26,
+      "section": "10.6 — Fine-Tuning Evaluation",
+      "bullet": "10.6 — Fine-Tuning Evaluation",
+      "type": "conceptual",
+      "question": "How do human evaluation and LLM-as-judge evaluation work, and what are their limitations?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 27,
+      "number": 27,
+      "section": "10.6 — Fine-Tuning Evaluation",
+      "bullet": "10.6 — Fine-Tuning Evaluation",
+      "type": "conceptual",
+      "question": "How do you perform regression testing and compare a fine-tuned model against its base model?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    },
+    {
+      "id": 28,
+      "number": 28,
+      "section": "10.6 — Fine-Tuning Evaluation",
+      "bullet": "10.6 — Fine-Tuning Evaluation",
+      "type": "conceptual",
+      "question": "How do you determine whether fine-tuning has actually improved the model enough to justify its training and deployment costs?",
+      "answer": "<p><em>Answer coming soon.</em></p>"
+    }
+  ]
+}
