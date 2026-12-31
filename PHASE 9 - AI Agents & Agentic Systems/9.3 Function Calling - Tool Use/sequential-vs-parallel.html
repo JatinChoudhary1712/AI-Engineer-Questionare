@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sequential vs Parallel Tool Execution</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 16px;
+    background: #ffffff;
+    color: #0f172a;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  .bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    flex-wrap: wrap; margin-bottom: 14px;
+  }
+  .title { font-weight: 700; font-size: 15px; }
+  .sub { font-size: 12px; color: #64748b; }
+  .btns { display: flex; gap: 8px; }
+  button {
+    border: 1px solid #cbd5e1; background: #ffffff; color: #0f172a;
+    border-radius: 8px; padding: 7px 12px; font-weight: 600; font-size: 12.5px; cursor: pointer;
+  }
+  button.primary { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+  button:hover { filter: brightness(0.95); }
+  .card {
+    border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; background: #f8fafc;
+  }
+  .lane-title {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 13px; font-weight: 700; margin-bottom: 8px;
+  }
+  .badge {
+    font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+    background: #e2e8f0; color: #334155;
+  }
+  .badge.done-blue { background: #dbeafe; color: #1e3a8a; }
+  .badge.done-green { background: #d1fae5; color: #065f46; }
+  .track-group { display: flex; flex-direction: column; gap: 6px; position: relative; }
+  .row {
+    position: relative; height: 28px; border-radius: 7px;
+    background: #e2e8f0; overflow: hidden;
+  }
+  .fill {
+    position: absolute; top: 0; bottom: 0; border-radius: 7px;
+    display: flex; align-items: center; justify-content: center;
+    color: #ffffff; font-size: 12px; font-weight: 700; white-space: nowrap;
+    width: 0;
+  }
+  .fill.blue { background: #2563eb; }
+  .fill.green { background: #10b981; }
+  .finish-line {
+    position: absolute; top: -2px; bottom: -2px; left: 33.33%;
+    border-left: 2px dashed #10b981; pointer-events: none;
+  }
+  .axis {
+    display: flex; justify-content: space-between; margin-top: 6px;
+    padding-top: 4px; border-top: 1px solid #cbd5e1;
+    font-size: 11.5px; color: #64748b; font-weight: 600;
+  }
+  .meta {
+    display: flex; justify-content: space-between; font-size: 12px; margin-top: 6px; color: #475569;
+  }
+  .meta strong.green { color: #047857; }
+  hr { border: none; border-top: 1px solid #e2e8f0; margin: 14px 0; }
+  .note { font-size: 11px; color: #64748b; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <div>
+      <div class="title">Sequential vs Parallel Execution</div>
+      <div class="sub">3 tools × 2s each · Live simulation (<span id="clock">0.0s / 6.0s</span>)</div>
+    </div>
+    <div class="btns">
+      <button class="primary" id="play" type="button">▶ Run simulation</button>
+      <button id="reset" type="button">↻ Reset</button>
+    </div>
+  </div>
+  <div class="card">
+    <div class="lane-title">
+      <span>Sequential execution</span>
+      <span class="badge" id="seq-badge">Waiting</span>
+    </div>
+    <div class="track-group">
+      <div class="row"><div class="fill blue" id="sA" style="left:0%;">Tool A · 2s</div></div>
+      <div class="row"><div class="fill blue" id="sB" style="left:33.33%;">Tool B · 2s</div></div>
+      <div class="row"><div class="fill blue" id="sC" style="left:66.66%;">Tool C · 2s</div></div>
+    </div>
+    <div class="axis"><span>0s</span><span>2s</span><span>4s</span><span>6s</span></div>
+    <div class="meta"><span>Ideal execution time</span><strong>6 seconds</strong></div>
+
+    <hr>
+
+    <div class="lane-title">
+      <span>Parallel execution</span>
+      <span class="badge" id="par-badge">Waiting</span>
+    </div>
+    <div class="track-group">
+      <div class="finish-line"></div>
+      <div class="row"><div class="fill green" id="pA" style="left:0%;">Tool A · 2s</div></div>
+      <div class="row"><div class="fill green" id="pB" style="left:0%;">Tool B · 2s</div></div>
+      <div class="row"><div class="fill green" id="pC" style="left:0%;">Tool C · 2s</div></div>
+    </div>
+    <div class="axis"><span>0s</span><span>2s</span><span>4s</span><span>6s</span></div>
+    <div class="meta"><span>Ideal execution time</span><strong class="green">2 seconds</strong></div>
+    <div class="note">Illustrative timings excluding orchestration and network overhead.</div>
+  </div>
+</div>
+<script>
+(() => {
+  const TOTAL = 6000;
+  let elapsed = 0, running = false, last = null, raf = null;
+  const $ = id => document.getElementById(id);
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+  function setBar(el, t, start, dur) {
+    const p = clamp((t - start) / dur, 0, 1);
+    el.style.width = (p * 33.33) + '%';
+    el.style.opacity = p > 0 ? '1' : '0';
+  }
+
+  function render() {
+    setBar($('sA'), elapsed, 0, 2000);
+    setBar($('sB'), elapsed, 2000, 2000);
+    setBar($('sC'), elapsed, 4000, 2000);
+    setBar($('pA'), elapsed, 0, 2000);
+    setBar($('pB'), elapsed, 0, 2000);
+    setBar($('pC'), elapsed, 0, 2000);
+
+    $('clock').textContent = (elapsed / 1000).toFixed(1) + 's / 6.0s';
+
+    const seqDone = elapsed >= 6000;
+    const parDone = elapsed >= 2000;
+    const sb = $('seq-badge'), pb = $('par-badge');
+    sb.textContent = seqDone ? '✓ Done in 6s' : elapsed > 0 ? 'Running…' : 'Waiting';
+    sb.className = 'badge' + (seqDone ? ' done-blue' : '');
+    pb.textContent = parDone ? '✓ Done in 2s' : elapsed > 0 ? 'Running…' : 'Waiting';
+    pb.className = 'badge' + (parDone ? ' done-green' : '');
+
+    $('play').textContent = running ? 'Ⅱ Pause' : seqDone ? '↻ Replay' : elapsed > 0 ? '▶ Resume' : '▶ Run simulation';
+  }
+
+  function tick(now) {
+    if (!running) return;
+    if (last !== null) elapsed = Math.min(TOTAL, elapsed + (now - last));
+    last = now;
+    if (elapsed >= TOTAL) { running = false; last = null; raf = null; }
+    render();
+    if (running) raf = requestAnimationFrame(tick);
+  }
+
+  $('play').addEventListener('click', () => {
+    if (running) { running = false; cancelAnimationFrame(raf); last = null; render(); return; }
+    if (elapsed >= TOTAL) elapsed = 0;
+    running = true; last = null; render(); raf = requestAnimationFrame(tick);
+  });
+
+  $('reset').addEventListener('click', () => {
+    running = false; cancelAnimationFrame(raf); last = null; elapsed = 0; render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
