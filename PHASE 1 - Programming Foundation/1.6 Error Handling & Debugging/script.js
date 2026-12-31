@@ -1,25 +1,25 @@
 const topics = [
-  {
-    "title": "1.6 - Error Handling & Debugging",
-    "questions": [
-      [
-        "How do try, except, else, finally, and raise work in Python exception handling?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do built-in exceptions, custom exceptions, and exception propagation work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you implement structured logging using Python's logging module and appropriate log levels?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you read tracebacks and debug Python applications using pdb and breakpoint()?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.6 — Error Handling \u0026 Debugging",
+        "questions":  [
+                          [
+                              "How do try, except, else, finally, and raise work in Python exception handling?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do built-in exceptions, custom exceptions, and exception propagation work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you implement structured logging using Python\u0027s logging module and appropriate log levels?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you read tracebacks and debug Python applications using pdb and breakpoint()?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

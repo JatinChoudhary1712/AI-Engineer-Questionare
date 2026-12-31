@@ -396,7 +396,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.1-supplement-0",
-              "title": "1.1 - Python Fundamentals",
+              "title": "1.1 — Python Fundamentals",
               "lines": [],
               "points": []
             }
@@ -480,7 +480,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.2-supplement-0",
-              "title": "1.2 - Functions",
+              "title": "1.2 — Functions",
               "lines": [],
               "points": []
             }
@@ -572,7 +572,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.3-supplement-0",
-              "title": "1.3 - Object-Oriented Programming",
+              "title": "1.3 — Object-Oriented Programming",
               "lines": [],
               "points": []
             }
@@ -640,7 +640,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.4-supplement-0",
-              "title": "1.4 - Pythonic Code & Idioms",
+              "title": "1.4 — Pythonic Code & Idioms",
               "lines": [],
               "points": []
             }
@@ -716,7 +716,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.5-supplement-0",
-              "title": "1.5 - File I/O & Data Handling",
+              "title": "1.5 — File I/O & Data Handling",
               "lines": [],
               "points": []
             }
@@ -792,7 +792,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.6-supplement-0",
-              "title": "1.6 - Error Handling & Debugging",
+              "title": "1.6 — Error Handling & Debugging",
               "lines": [],
               "points": []
             }
@@ -852,7 +852,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.7-supplement-0",
-              "title": "1.7 - Performance & Memory",
+              "title": "1.7 — Performance & Memory",
               "lines": [],
               "points": []
             }
@@ -952,7 +952,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.8-supplement-0",
-              "title": "1.8 - NumPy",
+              "title": "1.8 — NumPy",
               "lines": [],
               "points": []
             }
@@ -1036,7 +1036,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.9-supplement-0",
-              "title": "1.9 - Pandas",
+              "title": "1.9 — Pandas",
               "lines": [],
               "points": []
             }
@@ -1120,7 +1120,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.10-supplement-0",
-              "title": "1.10 - Code Quality & Project Structure",
+              "title": "1.10 — Code Quality & Project Structure",
               "lines": [],
               "points": []
             }
@@ -1204,7 +1204,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.11-supplement-0",
-              "title": "1.11 - Python for AI Workflows",
+              "title": "1.11 — Python for AI Workflows",
               "lines": [],
               "points": []
             }
@@ -1273,7 +1273,7 @@ window.RECALL_ROADMAP = {
           "supplements": [
             {
               "id": "1.12-supplement-0",
-              "title": "1.12 - Asynchronous Python",
+              "title": "1.12 — Asynchronous Python",
               "lines": [],
               "points": []
             }
@@ -11407,7 +11407,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.1:1vom8jg",
       "text": "What are Python's built-in data types, and how do type conversion, type(), and isinstance() work?",
-      "sourceTopic": "1.1 - Python Fundamentals",
+      "sourceTopic": "1.1 — Python Fundamentals",
       "topicId": "1.1-supplement-0"
     },
     {
@@ -11416,7 +11416,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.1:l9igjq",
       "text": "What is the difference between mutable and immutable objects, and how does Python handle object references?",
-      "sourceTopic": "1.1 - Python Fundamentals",
+      "sourceTopic": "1.1 — Python Fundamentals",
       "topicId": "1.1-supplement-0"
     },
     {
@@ -11425,7 +11425,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.1:aaptkd",
       "text": "How do string indexing, slicing, formatting, and common string manipulation methods work?",
-      "sourceTopic": "1.1 - Python Fundamentals",
+      "sourceTopic": "1.1 — Python Fundamentals",
       "topicId": "1.1-supplement-0"
     },
     {
@@ -11434,7 +11434,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.1:12kvo3g",
       "text": "How do lists, tuples, dictionaries, and sets differ in functionality, mutability, performance, and use cases?",
-      "sourceTopic": "1.1 - Python Fundamentals",
+      "sourceTopic": "1.1 — Python Fundamentals",
       "topicId": "1.1-supplement-0"
     },
     {
@@ -11443,7 +11443,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.1:19dx0le",
       "text": "How do you access, modify, and iterate over nested collections in Python?",
-      "sourceTopic": "1.1 - Python Fundamentals",
+      "sourceTopic": "1.1 — Python Fundamentals",
       "topicId": "1.1-supplement-0"
     },
     {
@@ -11452,7 +11452,7 @@ window.RECALL_ROADMAP = {
       "id": "question-06",
       "key": "1.1:18afskt",
       "text": "How do conditional statements, for loops, while loops, break, and continue work?",
-      "sourceTopic": "1.1 - Python Fundamentals",
+      "sourceTopic": "1.1 — Python Fundamentals",
       "topicId": "1.1-supplement-0"
     },
     {
@@ -11461,7 +11461,7 @@ window.RECALL_ROADMAP = {
       "id": "question-07",
       "key": "1.1:nqjblv",
       "text": "How do range(), enumerate(), and zip() simplify iteration?",
-      "sourceTopic": "1.1 - Python Fundamentals",
+      "sourceTopic": "1.1 — Python Fundamentals",
       "topicId": "1.1-supplement-0"
     },
     {
@@ -11470,7 +11470,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.2:wxs8xm",
       "text": "How do Python functions work with positional arguments, keyword arguments, default parameters, and return values?",
-      "sourceTopic": "1.2 - Functions",
+      "sourceTopic": "1.2 — Functions",
       "topicId": "1.2-supplement-0"
     },
     {
@@ -11479,7 +11479,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.2:1adlfkf",
       "text": "What are *args and **kwargs, and how are they used in Python libraries and AI SDKs?",
-      "sourceTopic": "1.2 - Functions",
+      "sourceTopic": "1.2 — Functions",
       "topicId": "1.2-supplement-0"
     },
     {
@@ -11488,7 +11488,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.2:t2656k",
       "text": "What are local, global, and nonlocal scopes, and how does the LEGB rule work?",
-      "sourceTopic": "1.2 - Functions",
+      "sourceTopic": "1.2 — Functions",
       "topicId": "1.2-supplement-0"
     },
     {
@@ -11497,7 +11497,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.2:1vzf8vu",
       "text": "What are lambda functions, and when should you use them instead of regular functions?",
-      "sourceTopic": "1.2 - Functions",
+      "sourceTopic": "1.2 — Functions",
       "topicId": "1.2-supplement-0"
     },
     {
@@ -11506,7 +11506,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.2:3r4j8q",
       "text": "What is recursion, and how does it differ from iteration?",
-      "sourceTopic": "1.2 - Functions",
+      "sourceTopic": "1.2 — Functions",
       "topicId": "1.2-supplement-0"
     },
     {
@@ -11515,7 +11515,7 @@ window.RECALL_ROADMAP = {
       "id": "question-06",
       "key": "1.2:gazsq0",
       "text": "What are decorators and closures, and how are they used in frameworks such as FastAPI?",
-      "sourceTopic": "1.2 - Functions",
+      "sourceTopic": "1.2 — Functions",
       "topicId": "1.2-supplement-0"
     },
     {
@@ -11524,7 +11524,7 @@ window.RECALL_ROADMAP = {
       "id": "question-07",
       "key": "1.2:iid92f",
       "text": "How do docstrings and function annotations improve code readability and maintainability?",
-      "sourceTopic": "1.2 - Functions",
+      "sourceTopic": "1.2 — Functions",
       "topicId": "1.2-supplement-0"
     },
     {
@@ -11533,7 +11533,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.3:febi88",
       "text": "What are classes, objects, constructors, and instance methods, and what is the purpose of self?",
-      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "sourceTopic": "1.3 — Object-Oriented Programming",
       "topicId": "1.3-supplement-0"
     },
     {
@@ -11542,7 +11542,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.3:1qdxdoq",
       "text": "What is the difference between class variables and instance variables?",
-      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "sourceTopic": "1.3 — Object-Oriented Programming",
       "topicId": "1.3-supplement-0"
     },
     {
@@ -11551,7 +11551,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.3:1hvhpov",
       "text": "What are encapsulation, inheritance, polymorphism, and abstraction in Python?",
-      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "sourceTopic": "1.3 — Object-Oriented Programming",
       "topicId": "1.3-supplement-0"
     },
     {
@@ -11560,7 +11560,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.3:1kune1j",
       "text": "How do method overriding, super(), multiple inheritance, and Method Resolution Order (MRO) work?",
-      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "sourceTopic": "1.3 — Object-Oriented Programming",
       "topicId": "1.3-supplement-0"
     },
     {
@@ -11569,7 +11569,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.3:13j2mw3",
       "text": "What are magic methods such as __init__, __repr__, __str__, __len__, and __getitem__?",
-      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "sourceTopic": "1.3 — Object-Oriented Programming",
       "topicId": "1.3-supplement-0"
     },
     {
@@ -11578,7 +11578,7 @@ window.RECALL_ROADMAP = {
       "id": "question-06",
       "key": "1.3:17e8f5q",
       "text": "How do instance methods, @classmethod, @staticmethod, and @property differ?",
-      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "sourceTopic": "1.3 — Object-Oriented Programming",
       "topicId": "1.3-supplement-0"
     },
     {
@@ -11587,7 +11587,7 @@ window.RECALL_ROADMAP = {
       "id": "question-07",
       "key": "1.3:43vd3n",
       "text": "What are abstract classes and interfaces, and how does Python's ABC module enforce abstraction?",
-      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "sourceTopic": "1.3 — Object-Oriented Programming",
       "topicId": "1.3-supplement-0"
     },
     {
@@ -11596,7 +11596,7 @@ window.RECALL_ROADMAP = {
       "id": "question-08",
       "key": "1.3:1g0fsnd",
       "text": "What is the difference between inheritance and composition, and when should you prefer each?",
-      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "sourceTopic": "1.3 — Object-Oriented Programming",
       "topicId": "1.3-supplement-0"
     },
     {
@@ -11605,7 +11605,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.4:zoyckt",
       "text": "How do list, dictionary, and set comprehensions simplify Python code?",
-      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "sourceTopic": "1.4 — Pythonic Code & Idioms",
       "topicId": "1.4-supplement-0"
     },
     {
@@ -11614,7 +11614,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.4:1v0vpgu",
       "text": "How do map(), filter(), and reduce() work, and when should you prefer comprehensions?",
-      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "sourceTopic": "1.4 — Pythonic Code & Idioms",
       "topicId": "1.4-supplement-0"
     },
     {
@@ -11623,7 +11623,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.4:1rfeq5l",
       "text": "How do iterable unpacking, tuple unpacking, and starred expressions work?",
-      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "sourceTopic": "1.4 — Pythonic Code & Idioms",
       "topicId": "1.4-supplement-0"
     },
     {
@@ -11632,7 +11632,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.4:ziv48n",
       "text": "How do any(), all(), sorted(), and custom sorting keys work?",
-      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "sourceTopic": "1.4 — Pythonic Code & Idioms",
       "topicId": "1.4-supplement-0"
     },
     {
@@ -11641,7 +11641,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.4:14wb1i8",
       "text": "How do Counter, defaultdict, and deque solve common programming problems?",
-      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "sourceTopic": "1.4 — Pythonic Code & Idioms",
       "topicId": "1.4-supplement-0"
     },
     {
@@ -11650,7 +11650,7 @@ window.RECALL_ROADMAP = {
       "id": "question-06",
       "key": "1.4:12fzdeb",
       "text": "What are iterables, iterators, and generators, and how do iter(), next(), and yield work?",
-      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "sourceTopic": "1.4 — Pythonic Code & Idioms",
       "topicId": "1.4-supplement-0"
     },
     {
@@ -11659,7 +11659,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.5:o0o9zu",
       "text": "How do you read and write files using open(), file modes, and context managers?",
-      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "sourceTopic": "1.5 — File I/O & Data Handling",
       "topicId": "1.5-supplement-0"
     },
     {
@@ -11668,7 +11668,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.5:44742v",
       "text": "How do you read, write, and process CSV and JSON files using Python?",
-      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "sourceTopic": "1.5 — File I/O & Data Handling",
       "topicId": "1.5-supplement-0"
     },
     {
@@ -11677,7 +11677,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.5:syp6jj",
       "text": "What are serialization and deserialization, and how do JSON, Pickle, and Joblib differ?",
-      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "sourceTopic": "1.5 — File I/O & Data Handling",
       "topicId": "1.5-supplement-0"
     },
     {
@@ -11686,7 +11686,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.5:gp9mh2",
       "text": "How do os, pathlib, and glob help manage files, directories, paths, and batch file processing?",
-      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "sourceTopic": "1.5 — File I/O & Data Handling",
       "topicId": "1.5-supplement-0"
     },
     {
@@ -11695,7 +11695,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.5:3ggth9",
       "text": "How do you process large files without loading their entire contents into memory?",
-      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "sourceTopic": "1.5 — File I/O & Data Handling",
       "topicId": "1.5-supplement-0"
     },
     {
@@ -11704,7 +11704,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.6:k178lk",
       "text": "How do try, except, else, finally, and raise work in Python exception handling?",
-      "sourceTopic": "1.6 - Error Handling & Debugging",
+      "sourceTopic": "1.6 — Error Handling & Debugging",
       "topicId": "1.6-supplement-0"
     },
     {
@@ -11713,7 +11713,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.6:1cs4g1h",
       "text": "How do built-in exceptions, custom exceptions, and exception propagation work?",
-      "sourceTopic": "1.6 - Error Handling & Debugging",
+      "sourceTopic": "1.6 — Error Handling & Debugging",
       "topicId": "1.6-supplement-0"
     },
     {
@@ -11722,7 +11722,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.6:1ltw9md",
       "text": "How do you implement structured logging using Python's logging module and appropriate log levels?",
-      "sourceTopic": "1.6 - Error Handling & Debugging",
+      "sourceTopic": "1.6 — Error Handling & Debugging",
       "topicId": "1.6-supplement-0"
     },
     {
@@ -11731,7 +11731,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.6:1oi94l3",
       "text": "How do you read tracebacks and debug Python applications using pdb and breakpoint()?",
-      "sourceTopic": "1.6 - Error Handling & Debugging",
+      "sourceTopic": "1.6 — Error Handling & Debugging",
       "topicId": "1.6-supplement-0"
     },
     {
@@ -11740,7 +11740,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.7:ciwrqr",
       "text": "How does Python manage memory using reference counting and garbage collection?",
-      "sourceTopic": "1.7 - Performance & Memory",
+      "sourceTopic": "1.7 — Performance & Memory",
       "topicId": "1.7-supplement-0"
     },
     {
@@ -11749,7 +11749,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.7:1p0o9rt",
       "text": "What is the difference between shallow copy and deep copy?",
-      "sourceTopic": "1.7 - Performance & Memory",
+      "sourceTopic": "1.7 — Performance & Memory",
       "topicId": "1.7-supplement-0"
     },
     {
@@ -11758,7 +11758,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.7:1i5ta59",
       "text": "How do generators, lazy evaluation, and itertools improve memory efficiency?",
-      "sourceTopic": "1.7 - Performance & Memory",
+      "sourceTopic": "1.7 — Performance & Memory",
       "topicId": "1.7-supplement-0"
     },
     {
@@ -11767,7 +11767,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.7:uneqw6",
       "text": "How do Python lists, dictionaries, sets, and tuples differ in time and space complexity?",
-      "sourceTopic": "1.7 - Performance & Memory",
+      "sourceTopic": "1.7 — Performance & Memory",
       "topicId": "1.7-supplement-0"
     },
     {
@@ -11776,7 +11776,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.7:22s5nw",
       "text": "How do timeit and cProfile identify performance bottlenecks?",
-      "sourceTopic": "1.7 - Performance & Memory",
+      "sourceTopic": "1.7 — Performance & Memory",
       "topicId": "1.7-supplement-0"
     },
     {
@@ -11785,7 +11785,7 @@ window.RECALL_ROADMAP = {
       "id": "question-06",
       "key": "1.7:1j00uc9",
       "text": "What is vectorization, and why is it generally faster than traditional Python loops for numerical computations?",
-      "sourceTopic": "1.7 - Performance & Memory",
+      "sourceTopic": "1.7 — Performance & Memory",
       "topicId": "1.7-supplement-0"
     },
     {
@@ -11794,7 +11794,7 @@ window.RECALL_ROADMAP = {
       "id": "question-07",
       "key": "1.7:nad4gt",
       "text": "What is the Global Interpreter Lock (GIL) in CPython, and how does it affect multithreading?",
-      "sourceTopic": "1.7 - Performance & Memory",
+      "sourceTopic": "1.7 — Performance & Memory",
       "topicId": "1.7-supplement-0"
     },
     {
@@ -11803,7 +11803,7 @@ window.RECALL_ROADMAP = {
       "id": "question-08",
       "key": "1.7:1tlfvcr",
       "text": "How do multithreading, multiprocessing, and asynchronous programming differ, and when should you use each?",
-      "sourceTopic": "1.7 - Performance & Memory",
+      "sourceTopic": "1.7 — Performance & Memory",
       "topicId": "1.7-supplement-0"
     },
     {
@@ -11812,7 +11812,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.8:1vb6yqk",
       "text": "What is NumPy, and how do NumPy arrays differ from Python lists in memory layout and performance?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11821,7 +11821,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.8:zngcxb",
       "text": "How do array creation, shape, dimensions, data types, and array initialization work?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11830,7 +11830,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.8:1trvwkl",
       "text": "How do NumPy indexing, slicing, boolean masking, and np.where() work?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11839,7 +11839,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.8:4o3jxa",
       "text": "How do reshape(), flatten(), ravel(), and transpose operations manipulate array dimensions?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11848,7 +11848,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.8:136nb0c",
       "text": "How do stack(), hstack(), vstack(), and concatenate() combine arrays?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11857,7 +11857,7 @@ window.RECALL_ROADMAP = {
       "id": "question-06",
       "key": "1.8:1cpljcr",
       "text": "What is broadcasting, and how does NumPy perform operations between arrays of different shapes?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11866,7 +11866,7 @@ window.RECALL_ROADMAP = {
       "id": "question-07",
       "key": "1.8:4gvzb1",
       "text": "How do element-wise multiplication, dot products, and matrix multiplication differ?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11875,7 +11875,7 @@ window.RECALL_ROADMAP = {
       "id": "question-08",
       "key": "1.8:rh823e",
       "text": "How do matrix inversion, eigenvalue decomposition, and other linear algebra operations work in NumPy?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11884,7 +11884,7 @@ window.RECALL_ROADMAP = {
       "id": "question-09",
       "key": "1.8:1ydvur1",
       "text": "How do aggregation functions and the axis parameter operate on multidimensional arrays?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11893,7 +11893,7 @@ window.RECALL_ROADMAP = {
       "id": "question-10",
       "key": "1.8:1qzixae",
       "text": "How do random number generation, probability distributions, and random seeds work in NumPy?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11902,7 +11902,7 @@ window.RECALL_ROADMAP = {
       "id": "question-11",
       "key": "1.8:fxpz8t",
       "text": "What is the difference between NumPy views and copies, and how does it affect memory usage?",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "topicId": "1.8-supplement-0"
     },
     {
@@ -11911,7 +11911,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.9:yl6j53",
       "text": "What are Pandas Series and DataFrames, and how do you create, inspect, and manipulate them?",
-      "sourceTopic": "1.9 - Pandas",
+      "sourceTopic": "1.9 — Pandas",
       "topicId": "1.9-supplement-0"
     },
     {
@@ -11920,7 +11920,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.9:1hrfong",
       "text": "What is the difference between loc, iloc, and boolean indexing?",
-      "sourceTopic": "1.9 - Pandas",
+      "sourceTopic": "1.9 — Pandas",
       "topicId": "1.9-supplement-0"
     },
     {
@@ -11929,7 +11929,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.9:lhicwy",
       "text": "How do you detect and handle missing values, duplicate records, and inconsistent data types?",
-      "sourceTopic": "1.9 - Pandas",
+      "sourceTopic": "1.9 — Pandas",
       "topicId": "1.9-supplement-0"
     },
     {
@@ -11938,7 +11938,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.9:fbtgou",
       "text": "How do groupby(), agg(), pivot_table(), and value_counts() perform data aggregation and analysis?",
-      "sourceTopic": "1.9 - Pandas",
+      "sourceTopic": "1.9 — Pandas",
       "topicId": "1.9-supplement-0"
     },
     {
@@ -11947,7 +11947,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.9:9bm0tp",
       "text": "How do merge(), join(), and concat() combine datasets?",
-      "sourceTopic": "1.9 - Pandas",
+      "sourceTopic": "1.9 — Pandas",
       "topicId": "1.9-supplement-0"
     },
     {
@@ -11956,7 +11956,7 @@ window.RECALL_ROADMAP = {
       "id": "question-06",
       "key": "1.9:io9bl0",
       "text": "How do melt() and pivot() transform data between wide and long formats?",
-      "sourceTopic": "1.9 - Pandas",
+      "sourceTopic": "1.9 — Pandas",
       "topicId": "1.9-supplement-0"
     },
     {
@@ -11965,7 +11965,7 @@ window.RECALL_ROADMAP = {
       "id": "question-07",
       "key": "1.9:t4i55n",
       "text": "How do you parse, filter, and manipulate dates and time-series data in Pandas?",
-      "sourceTopic": "1.9 - Pandas",
+      "sourceTopic": "1.9 — Pandas",
       "topicId": "1.9-supplement-0"
     },
     {
@@ -11974,7 +11974,7 @@ window.RECALL_ROADMAP = {
       "id": "question-08",
       "key": "1.9:1eqp9yh",
       "text": "How do vectorized operations, apply(), and row-wise iteration differ in performance?",
-      "sourceTopic": "1.9 - Pandas",
+      "sourceTopic": "1.9 — Pandas",
       "topicId": "1.9-supplement-0"
     },
     {
@@ -11983,7 +11983,7 @@ window.RECALL_ROADMAP = {
       "id": "question-09",
       "key": "1.9:f8p9fm",
       "text": "How do you efficiently process large datasets using Pandas?",
-      "sourceTopic": "1.9 - Pandas",
+      "sourceTopic": "1.9 — Pandas",
       "topicId": "1.9-supplement-0"
     },
     {
@@ -11992,7 +11992,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.10:opft4e",
       "text": "How do virtual environments, dependency management, requirements.txt, and pyproject.toml work?",
-      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "sourceTopic": "1.10 — Code Quality & Project Structure",
       "topicId": "1.10-supplement-0"
     },
     {
@@ -12001,7 +12001,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.10:3sfdso",
       "text": "What are Python modules and packages, and how do imports and __init__.py work?",
-      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "sourceTopic": "1.10 — Code Quality & Project Structure",
       "topicId": "1.10-supplement-0"
     },
     {
@@ -12010,7 +12010,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.10:18wqjot",
       "text": "How do you structure a modular, maintainable, production-ready Python project?",
-      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "sourceTopic": "1.10 — Code Quality & Project Structure",
       "topicId": "1.10-supplement-0"
     },
     {
@@ -12019,7 +12019,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.10:nu0zqi",
       "text": "How do type hints, Optional, Union, generics, and static type checking work?",
-      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "sourceTopic": "1.10 — Code Quality & Project Structure",
       "topicId": "1.10-supplement-0"
     },
     {
@@ -12028,7 +12028,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.10:zipr3h",
       "text": "How do Python dictionaries, dataclasses, and Pydantic models differ, and when should you use each?",
-      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "sourceTopic": "1.10 — Code Quality & Project Structure",
       "topicId": "1.10-supplement-0"
     },
     {
@@ -12037,7 +12037,7 @@ window.RECALL_ROADMAP = {
       "id": "question-06",
       "key": "1.10:g3wz7x",
       "text": "What are the SOLID, DRY, KISS, YAGNI, and separation of concerns principles?",
-      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "sourceTopic": "1.10 — Code Quality & Project Structure",
       "topicId": "1.10-supplement-0"
     },
     {
@@ -12046,7 +12046,7 @@ window.RECALL_ROADMAP = {
       "id": "question-07",
       "key": "1.10:15cfim1",
       "text": "How do unit testing, integration testing, fixtures, mocking, and parameterized testing work with pytest?",
-      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "sourceTopic": "1.10 — Code Quality & Project Structure",
       "topicId": "1.10-supplement-0"
     },
     {
@@ -12055,7 +12055,7 @@ window.RECALL_ROADMAP = {
       "id": "question-08",
       "key": "1.10:b1kob0",
       "text": "How do Ruff, Flake8, Black, and MyPy improve code quality, formatting, and type safety?",
-      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "sourceTopic": "1.10 — Code Quality & Project Structure",
       "topicId": "1.10-supplement-0"
     },
     {
@@ -12064,7 +12064,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.11:1dflsfm",
       "text": "How do Jupyter notebooks and Google Colab support AI experimentation, and when should you move notebook code into Python scripts?",
-      "sourceTopic": "1.11 - Python for AI Workflows",
+      "sourceTopic": "1.11 — Python for AI Workflows",
       "topicId": "1.11-supplement-0"
     },
     {
@@ -12073,7 +12073,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.11:1d7sbt",
       "text": "How do argparse and tqdm improve command-line AI scripts and long-running processing tasks?",
-      "sourceTopic": "1.11 - Python for AI Workflows",
+      "sourceTopic": "1.11 — Python for AI Workflows",
       "topicId": "1.11-supplement-0"
     },
     {
@@ -12082,7 +12082,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.11:1lv7u2e",
       "text": "How do YAML, Hydra, and configuration files help manage AI experiments and application settings?",
-      "sourceTopic": "1.11 - Python for AI Workflows",
+      "sourceTopic": "1.11 — Python for AI Workflows",
       "topicId": "1.11-supplement-0"
     },
     {
@@ -12091,7 +12091,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.11:1qlu3ik",
       "text": "How do environment variables and python-dotenv securely manage API keys and application configurations?",
-      "sourceTopic": "1.11 - Python for AI Workflows",
+      "sourceTopic": "1.11 — Python for AI Workflows",
       "topicId": "1.11-supplement-0"
     },
     {
@@ -12100,7 +12100,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.11:1r7tu6d",
       "text": "How do random seeds enable reproducibility across Python, NumPy, and PyTorch, and what are their limitations?",
-      "sourceTopic": "1.11 - Python for AI Workflows",
+      "sourceTopic": "1.11 — Python for AI Workflows",
       "topicId": "1.11-supplement-0"
     },
     {
@@ -12109,7 +12109,7 @@ window.RECALL_ROADMAP = {
       "id": "question-06",
       "key": "1.11:1kk8epm",
       "text": "How do you save and load trained models using Pickle, Joblib, PyTorch serialization, and SafeTensors?",
-      "sourceTopic": "1.11 - Python for AI Workflows",
+      "sourceTopic": "1.11 — Python for AI Workflows",
       "topicId": "1.11-supplement-0"
     },
     {
@@ -12118,7 +12118,7 @@ window.RECALL_ROADMAP = {
       "id": "question-01",
       "key": "1.12:14x3hup",
       "text": "What is asynchronous programming, and how do async, await, coroutines, and the event loop work?",
-      "sourceTopic": "1.12 - Asynchronous Python",
+      "sourceTopic": "1.12 — Asynchronous Python",
       "topicId": "1.12-supplement-0"
     },
     {
@@ -12127,7 +12127,7 @@ window.RECALL_ROADMAP = {
       "id": "question-02",
       "key": "1.12:11qgcoi",
       "text": "What is the difference between concurrency and parallelism, and between blocking and non-blocking operations?",
-      "sourceTopic": "1.12 - Asynchronous Python",
+      "sourceTopic": "1.12 — Asynchronous Python",
       "topicId": "1.12-supplement-0"
     },
     {
@@ -12136,7 +12136,7 @@ window.RECALL_ROADMAP = {
       "id": "question-03",
       "key": "1.12:1dbq8pr",
       "text": "How do asyncio.gather(), create_task(), and TaskGroup execute concurrent operations?",
-      "sourceTopic": "1.12 - Asynchronous Python",
+      "sourceTopic": "1.12 — Asynchronous Python",
       "topicId": "1.12-supplement-0"
     },
     {
@@ -12145,7 +12145,7 @@ window.RECALL_ROADMAP = {
       "id": "question-04",
       "key": "1.12:cle2va",
       "text": "How do httpx and aiohttp enable asynchronous API requests, connection pooling, and efficient HTTP communication?",
-      "sourceTopic": "1.12 - Asynchronous Python",
+      "sourceTopic": "1.12 — Asynchronous Python",
       "topicId": "1.12-supplement-0"
     },
     {
@@ -12154,7 +12154,7 @@ window.RECALL_ROADMAP = {
       "id": "question-05",
       "key": "1.12:1jzbmd5",
       "text": "How do asynchronous generators enable streaming LLM responses?",
-      "sourceTopic": "1.12 - Asynchronous Python",
+      "sourceTopic": "1.12 — Asynchronous Python",
       "topicId": "1.12-supplement-0"
     },
     {
@@ -12163,7 +12163,7 @@ window.RECALL_ROADMAP = {
       "id": "question-06",
       "key": "1.12:1mzxplb",
       "text": "How do semaphores, locks, and asynchronous queues control concurrency?",
-      "sourceTopic": "1.12 - Asynchronous Python",
+      "sourceTopic": "1.12 — Asynchronous Python",
       "topicId": "1.12-supplement-0"
     },
     {
@@ -12172,7 +12172,7 @@ window.RECALL_ROADMAP = {
       "id": "question-07",
       "key": "1.12:37l16a",
       "text": "How do timeout handling, task cancellation, and exception handling work in asynchronous Python?",
-      "sourceTopic": "1.12 - Asynchronous Python",
+      "sourceTopic": "1.12 — Asynchronous Python",
       "topicId": "1.12-supplement-0"
     },
     {
@@ -12181,7 +12181,7 @@ window.RECALL_ROADMAP = {
       "id": "question-08",
       "key": "1.12:1cfm9f4",
       "text": "How do you integrate blocking or CPU-intensive operations into an asynchronous application without blocking the event loop?",
-      "sourceTopic": "1.12 - Asynchronous Python",
+      "sourceTopic": "1.12 — Asynchronous Python",
       "topicId": "1.12-supplement-0"
     },
     {

@@ -1,33 +1,33 @@
 const topics = [
-  {
-    "title": "1.11 - Python for AI Workflows",
-    "questions": [
-      [
-        "How do Jupyter notebooks and Google Colab support AI experimentation, and when should you move notebook code into Python scripts?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do argparse and tqdm improve command-line AI scripts and long-running processing tasks?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do YAML, Hydra, and configuration files help manage AI experiments and application settings?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do environment variables and python-dotenv securely manage API keys and application configurations?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do random seeds enable reproducibility across Python, NumPy, and PyTorch, and what are their limitations?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you save and load trained models using Pickle, Joblib, PyTorch serialization, and SafeTensors?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.11 — Python for AI Workflows",
+        "questions":  [
+                          [
+                              "How do Jupyter notebooks and Google Colab support AI experimentation, and when should you move notebook code into Python scripts?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do argparse and tqdm improve command-line AI scripts and long-running processing tasks?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do YAML, Hydra, and configuration files help manage AI experiments and application settings?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do environment variables and python-dotenv securely manage API keys and application configurations?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do random seeds enable reproducibility across Python, NumPy, and PyTorch, and what are their limitations?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you save and load trained models using Pickle, Joblib, PyTorch serialization, and SafeTensors?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

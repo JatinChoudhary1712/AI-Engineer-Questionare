@@ -1,37 +1,37 @@
 const topics = [
-  {
-    "title": "1.2 - Functions",
-    "questions": [
-      [
-        "How do Python functions work with positional arguments, keyword arguments, default parameters, and return values?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are *args and **kwargs, and how are they used in Python libraries and AI SDKs?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are local, global, and nonlocal scopes, and how does the LEGB rule work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are lambda functions, and when should you use them instead of regular functions?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is recursion, and how does it differ from iteration?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are decorators and closures, and how are they used in frameworks such as FastAPI?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do docstrings and function annotations improve code readability and maintainability?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.2 — Functions",
+        "questions":  [
+                          [
+                              "How do Python functions work with positional arguments, keyword arguments, default parameters, and return values?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are *args and **kwargs, and how are they used in Python libraries and AI SDKs?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are local, global, and nonlocal scopes, and how does the LEGB rule work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are lambda functions, and when should you use them instead of regular functions?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is recursion, and how does it differ from iteration?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are decorators and closures, and how are they used in frameworks such as FastAPI?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do docstrings and function annotations improve code readability and maintainability?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

@@ -1,37 +1,37 @@
 const topics = [
-  {
-    "title": "1.1 - Python Fundamentals",
-    "questions": [
-      [
-        "What are Python's built-in data types, and how do type conversion, type(), and isinstance() work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is the difference between mutable and immutable objects, and how does Python handle object references?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do string indexing, slicing, formatting, and common string manipulation methods work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do lists, tuples, dictionaries, and sets differ in functionality, mutability, performance, and use cases?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you access, modify, and iterate over nested collections in Python?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do conditional statements, for loops, while loops, break, and continue work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do range(), enumerate(), and zip() simplify iteration?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.1 — Python Fundamentals",
+        "questions":  [
+                          [
+                              "What are Python\u0027s built-in data types, and how do type conversion, type(), and isinstance() work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is the difference between mutable and immutable objects, and how does Python handle object references?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do string indexing, slicing, formatting, and common string manipulation methods work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do lists, tuples, dictionaries, and sets differ in functionality, mutability, performance, and use cases?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you access, modify, and iterate over nested collections in Python?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do conditional statements, for loops, while loops, break, and continue work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do range(), enumerate(), and zip() simplify iteration?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

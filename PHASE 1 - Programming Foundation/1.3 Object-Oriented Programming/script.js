@@ -1,41 +1,41 @@
 const topics = [
-  {
-    "title": "1.3 - Object-Oriented Programming",
-    "questions": [
-      [
-        "What are classes, objects, constructors, and instance methods, and what is the purpose of self?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is the difference between class variables and instance variables?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are encapsulation, inheritance, polymorphism, and abstraction in Python?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do method overriding, super(), multiple inheritance, and Method Resolution Order (MRO) work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are magic methods such as __init__, __repr__, __str__, __len__, and __getitem__?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do instance methods, @classmethod, @staticmethod, and @property differ?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are abstract classes and interfaces, and how does Python's ABC module enforce abstraction?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is the difference between inheritance and composition, and when should you prefer each?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.3 — Object-Oriented Programming",
+        "questions":  [
+                          [
+                              "What are classes, objects, constructors, and instance methods, and what is the purpose of self?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is the difference between class variables and instance variables?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are encapsulation, inheritance, polymorphism, and abstraction in Python?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do method overriding, super(), multiple inheritance, and Method Resolution Order (MRO) work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are magic methods such as __init__, __repr__, __str__, __len__, and __getitem__?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do instance methods, @classmethod, @staticmethod, and @property differ?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are abstract classes and interfaces, and how does Python\u0027s ABC module enforce abstraction?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is the difference between inheritance and composition, and when should you prefer each?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

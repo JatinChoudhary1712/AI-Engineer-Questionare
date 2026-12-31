@@ -1,53 +1,53 @@
 const topics = [
-  {
-    "title": "1.8 - NumPy",
-    "questions": [
-      [
-        "What is NumPy, and how do NumPy arrays differ from Python lists in memory layout and performance?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do array creation, shape, dimensions, data types, and array initialization work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do NumPy indexing, slicing, boolean masking, and np.where() work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do reshape(), flatten(), ravel(), and transpose operations manipulate array dimensions?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do stack(), hstack(), vstack(), and concatenate() combine arrays?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is broadcasting, and how does NumPy perform operations between arrays of different shapes?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do element-wise multiplication, dot products, and matrix multiplication differ?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do matrix inversion, eigenvalue decomposition, and other linear algebra operations work in NumPy?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do aggregation functions and the axis parameter operate on multidimensional arrays?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do random number generation, probability distributions, and random seeds work in NumPy?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is the difference between NumPy views and copies, and how does it affect memory usage?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.8 — NumPy",
+        "questions":  [
+                          [
+                              "What is NumPy, and how do NumPy arrays differ from Python lists in memory layout and performance?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do array creation, shape, dimensions, data types, and array initialization work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do NumPy indexing, slicing, boolean masking, and np.where() work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do reshape(), flatten(), ravel(), and transpose operations manipulate array dimensions?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do stack(), hstack(), vstack(), and concatenate() combine arrays?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is broadcasting, and how does NumPy perform operations between arrays of different shapes?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do element-wise multiplication, dot products, and matrix multiplication differ?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do matrix inversion, eigenvalue decomposition, and other linear algebra operations work in NumPy?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do aggregation functions and the axis parameter operate on multidimensional arrays?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do random number generation, probability distributions, and random seeds work in NumPy?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is the difference between NumPy views and copies, and how does it affect memory usage?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

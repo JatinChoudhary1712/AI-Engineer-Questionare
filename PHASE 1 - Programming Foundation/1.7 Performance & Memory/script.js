@@ -1,41 +1,41 @@
 const topics = [
-  {
-    "title": "1.7 - Performance & Memory",
-    "questions": [
-      [
-        "How does Python manage memory using reference counting and garbage collection?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is the difference between shallow copy and deep copy?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do generators, lazy evaluation, and itertools improve memory efficiency?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do Python lists, dictionaries, sets, and tuples differ in time and space complexity?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do timeit and cProfile identify performance bottlenecks?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is vectorization, and why is it generally faster than traditional Python loops for numerical computations?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is the Global Interpreter Lock (GIL) in CPython, and how does it affect multithreading?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do multithreading, multiprocessing, and asynchronous programming differ, and when should you use each?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.7 — Performance \u0026 Memory",
+        "questions":  [
+                          [
+                              "How does Python manage memory using reference counting and garbage collection?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is the difference between shallow copy and deep copy?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do generators, lazy evaluation, and itertools improve memory efficiency?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do Python lists, dictionaries, sets, and tuples differ in time and space complexity?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do timeit and cProfile identify performance bottlenecks?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is vectorization, and why is it generally faster than traditional Python loops for numerical computations?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is the Global Interpreter Lock (GIL) in CPython, and how does it affect multithreading?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do multithreading, multiprocessing, and asynchronous programming differ, and when should you use each?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

@@ -1,41 +1,41 @@
 const topics = [
-  {
-    "title": "1.10 - Code Quality & Project Structure",
-    "questions": [
-      [
-        "How do virtual environments, dependency management, requirements.txt, and pyproject.toml work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are Python modules and packages, and how do imports and __init__.py work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you structure a modular, maintainable, production-ready Python project?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do type hints, Optional, Union, generics, and static type checking work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do Python dictionaries, dataclasses, and Pydantic models differ, and when should you use each?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are the SOLID, DRY, KISS, YAGNI, and separation of concerns principles?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do unit testing, integration testing, fixtures, mocking, and parameterized testing work with pytest?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do Ruff, Flake8, Black, and MyPy improve code quality, formatting, and type safety?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.10 — Code Quality \u0026 Project Structure",
+        "questions":  [
+                          [
+                              "How do virtual environments, dependency management, requirements.txt, and pyproject.toml work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are Python modules and packages, and how do imports and __init__.py work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you structure a modular, maintainable, production-ready Python project?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do type hints, Optional, Union, generics, and static type checking work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do Python dictionaries, dataclasses, and Pydantic models differ, and when should you use each?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are the SOLID, DRY, KISS, YAGNI, and separation of concerns principles?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do unit testing, integration testing, fixtures, mocking, and parameterized testing work with pytest?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do Ruff, Flake8, Black, and MyPy improve code quality, formatting, and type safety?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

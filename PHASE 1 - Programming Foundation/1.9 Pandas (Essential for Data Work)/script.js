@@ -1,45 +1,45 @@
 const topics = [
-  {
-    "title": "1.9 - Pandas",
-    "questions": [
-      [
-        "What are Pandas Series and DataFrames, and how do you create, inspect, and manipulate them?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is the difference between loc, iloc, and boolean indexing?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you detect and handle missing values, duplicate records, and inconsistent data types?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do groupby(), agg(), pivot_table(), and value_counts() perform data aggregation and analysis?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do merge(), join(), and concat() combine datasets?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do melt() and pivot() transform data between wide and long formats?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you parse, filter, and manipulate dates and time-series data in Pandas?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do vectorized operations, apply(), and row-wise iteration differ in performance?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you efficiently process large datasets using Pandas?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.9 — Pandas",
+        "questions":  [
+                          [
+                              "What are Pandas Series and DataFrames, and how do you create, inspect, and manipulate them?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is the difference between loc, iloc, and boolean indexing?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you detect and handle missing values, duplicate records, and inconsistent data types?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do groupby(), agg(), pivot_table(), and value_counts() perform data aggregation and analysis?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do merge(), join(), and concat() combine datasets?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do melt() and pivot() transform data between wide and long formats?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you parse, filter, and manipulate dates and time-series data in Pandas?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do vectorized operations, apply(), and row-wise iteration differ in performance?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you efficiently process large datasets using Pandas?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

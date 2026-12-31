@@ -1,41 +1,41 @@
 const topics = [
-  {
-    "title": "1.12 - Asynchronous Python",
-    "questions": [
-      [
-        "What is asynchronous programming, and how do async, await, coroutines, and the event loop work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What is the difference between concurrency and parallelism, and between blocking and non-blocking operations?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do asyncio.gather(), create_task(), and TaskGroup execute concurrent operations?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do httpx and aiohttp enable asynchronous API requests, connection pooling, and efficient HTTP communication?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do asynchronous generators enable streaming LLM responses?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do semaphores, locks, and asynchronous queues control concurrency?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do timeout handling, task cancellation, and exception handling work in asynchronous Python?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you integrate blocking or CPU-intensive operations into an asynchronous application without blocking the event loop?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.12 — Asynchronous Python",
+        "questions":  [
+                          [
+                              "What is asynchronous programming, and how do async, await, coroutines, and the event loop work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What is the difference between concurrency and parallelism, and between blocking and non-blocking operations?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do asyncio.gather(), create_task(), and TaskGroup execute concurrent operations?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do httpx and aiohttp enable asynchronous API requests, connection pooling, and efficient HTTP communication?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do asynchronous generators enable streaming LLM responses?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do semaphores, locks, and asynchronous queues control concurrency?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do timeout handling, task cancellation, and exception handling work in asynchronous Python?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you integrate blocking or CPU-intensive operations into an asynchronous application without blocking the event loop?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

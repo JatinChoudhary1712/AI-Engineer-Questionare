@@ -1,29 +1,29 @@
 const topics = [
-  {
-    "title": "1.5 - File I/O & Data Handling",
-    "questions": [
-      [
-        "How do you read and write files using open(), file modes, and context managers?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you read, write, and process CSV and JSON files using Python?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are serialization and deserialization, and how do JSON, Pickle, and Joblib differ?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do os, pathlib, and glob help manage files, directories, paths, and batch file processing?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do you process large files without loading their entire contents into memory?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.5 — File I/O \u0026 Data Handling",
+        "questions":  [
+                          [
+                              "How do you read and write files using open(), file modes, and context managers?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you read, write, and process CSV and JSON files using Python?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are serialization and deserialization, and how do JSON, Pickle, and Joblib differ?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do os, pathlib, and glob help manage files, directories, paths, and batch file processing?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do you process large files without loading their entire contents into memory?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

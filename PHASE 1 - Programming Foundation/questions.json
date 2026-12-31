@@ -1,789 +1,789 @@
 {
-  "phase": "Phase 1 - Programming Foundation",
-  "total_questions": 87,
-  "questions": [
-    {
-      "id": 1,
-      "number": 1,
-      "section": "1.1 - Python Fundamentals",
-      "bullet": "1.1 - Python Fundamentals",
-      "type": "conceptual",
-      "question": "What are Python's built-in data types, and how do type conversion, type(), and isinstance() work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 2,
-      "number": 2,
-      "section": "1.1 - Python Fundamentals",
-      "bullet": "1.1 - Python Fundamentals",
-      "type": "conceptual",
-      "question": "What is the difference between mutable and immutable objects, and how does Python handle object references?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 3,
-      "number": 3,
-      "section": "1.1 - Python Fundamentals",
-      "bullet": "1.1 - Python Fundamentals",
-      "type": "conceptual",
-      "question": "How do string indexing, slicing, formatting, and common string manipulation methods work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 4,
-      "number": 4,
-      "section": "1.1 - Python Fundamentals",
-      "bullet": "1.1 - Python Fundamentals",
-      "type": "conceptual",
-      "question": "How do lists, tuples, dictionaries, and sets differ in functionality, mutability, performance, and use cases?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 5,
-      "number": 5,
-      "section": "1.1 - Python Fundamentals",
-      "bullet": "1.1 - Python Fundamentals",
-      "type": "conceptual",
-      "question": "How do you access, modify, and iterate over nested collections in Python?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 6,
-      "number": 6,
-      "section": "1.1 - Python Fundamentals",
-      "bullet": "1.1 - Python Fundamentals",
-      "type": "conceptual",
-      "question": "How do conditional statements, for loops, while loops, break, and continue work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 7,
-      "number": 7,
-      "section": "1.1 - Python Fundamentals",
-      "bullet": "1.1 - Python Fundamentals",
-      "type": "conceptual",
-      "question": "How do range(), enumerate(), and zip() simplify iteration?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 8,
-      "number": 8,
-      "section": "1.2 - Functions",
-      "bullet": "1.2 - Functions",
-      "type": "conceptual",
-      "question": "How do Python functions work with positional arguments, keyword arguments, default parameters, and return values?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 9,
-      "number": 9,
-      "section": "1.2 - Functions",
-      "bullet": "1.2 - Functions",
-      "type": "conceptual",
-      "question": "What are *args and **kwargs, and how are they used in Python libraries and AI SDKs?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 10,
-      "number": 10,
-      "section": "1.2 - Functions",
-      "bullet": "1.2 - Functions",
-      "type": "conceptual",
-      "question": "What are local, global, and nonlocal scopes, and how does the LEGB rule work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 11,
-      "number": 11,
-      "section": "1.2 - Functions",
-      "bullet": "1.2 - Functions",
-      "type": "conceptual",
-      "question": "What are lambda functions, and when should you use them instead of regular functions?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 12,
-      "number": 12,
-      "section": "1.2 - Functions",
-      "bullet": "1.2 - Functions",
-      "type": "conceptual",
-      "question": "What is recursion, and how does it differ from iteration?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 13,
-      "number": 13,
-      "section": "1.2 - Functions",
-      "bullet": "1.2 - Functions",
-      "type": "conceptual",
-      "question": "What are decorators and closures, and how are they used in frameworks such as FastAPI?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 14,
-      "number": 14,
-      "section": "1.2 - Functions",
-      "bullet": "1.2 - Functions",
-      "type": "conceptual",
-      "question": "How do docstrings and function annotations improve code readability and maintainability?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 15,
-      "number": 15,
-      "section": "1.3 - Object-Oriented Programming",
-      "bullet": "1.3 - Object-Oriented Programming",
-      "type": "conceptual",
-      "question": "What are classes, objects, constructors, and instance methods, and what is the purpose of self?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 16,
-      "number": 16,
-      "section": "1.3 - Object-Oriented Programming",
-      "bullet": "1.3 - Object-Oriented Programming",
-      "type": "conceptual",
-      "question": "What is the difference between class variables and instance variables?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 17,
-      "number": 17,
-      "section": "1.3 - Object-Oriented Programming",
-      "bullet": "1.3 - Object-Oriented Programming",
-      "type": "conceptual",
-      "question": "What are encapsulation, inheritance, polymorphism, and abstraction in Python?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 18,
-      "number": 18,
-      "section": "1.3 - Object-Oriented Programming",
-      "bullet": "1.3 - Object-Oriented Programming",
-      "type": "conceptual",
-      "question": "How do method overriding, super(), multiple inheritance, and Method Resolution Order (MRO) work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 19,
-      "number": 19,
-      "section": "1.3 - Object-Oriented Programming",
-      "bullet": "1.3 - Object-Oriented Programming",
-      "type": "conceptual",
-      "question": "What are magic methods such as __init__, __repr__, __str__, __len__, and __getitem__?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 20,
-      "number": 20,
-      "section": "1.3 - Object-Oriented Programming",
-      "bullet": "1.3 - Object-Oriented Programming",
-      "type": "conceptual",
-      "question": "How do instance methods, @classmethod, @staticmethod, and @property differ?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 21,
-      "number": 21,
-      "section": "1.3 - Object-Oriented Programming",
-      "bullet": "1.3 - Object-Oriented Programming",
-      "type": "conceptual",
-      "question": "What are abstract classes and interfaces, and how does Python's ABC module enforce abstraction?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 22,
-      "number": 22,
-      "section": "1.3 - Object-Oriented Programming",
-      "bullet": "1.3 - Object-Oriented Programming",
-      "type": "conceptual",
-      "question": "What is the difference between inheritance and composition, and when should you prefer each?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 23,
-      "number": 23,
-      "section": "1.4 - Pythonic Code & Idioms",
-      "bullet": "1.4 - Pythonic Code & Idioms",
-      "type": "conceptual",
-      "question": "How do list, dictionary, and set comprehensions simplify Python code?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 24,
-      "number": 24,
-      "section": "1.4 - Pythonic Code & Idioms",
-      "bullet": "1.4 - Pythonic Code & Idioms",
-      "type": "conceptual",
-      "question": "How do map(), filter(), and reduce() work, and when should you prefer comprehensions?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 25,
-      "number": 25,
-      "section": "1.4 - Pythonic Code & Idioms",
-      "bullet": "1.4 - Pythonic Code & Idioms",
-      "type": "conceptual",
-      "question": "How do iterable unpacking, tuple unpacking, and starred expressions work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 26,
-      "number": 26,
-      "section": "1.4 - Pythonic Code & Idioms",
-      "bullet": "1.4 - Pythonic Code & Idioms",
-      "type": "conceptual",
-      "question": "How do any(), all(), sorted(), and custom sorting keys work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 27,
-      "number": 27,
-      "section": "1.4 - Pythonic Code & Idioms",
-      "bullet": "1.4 - Pythonic Code & Idioms",
-      "type": "conceptual",
-      "question": "How do Counter, defaultdict, and deque solve common programming problems?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 28,
-      "number": 28,
-      "section": "1.4 - Pythonic Code & Idioms",
-      "bullet": "1.4 - Pythonic Code & Idioms",
-      "type": "conceptual",
-      "question": "What are iterables, iterators, and generators, and how do iter(), next(), and yield work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 29,
-      "number": 29,
-      "section": "1.5 - File I/O & Data Handling",
-      "bullet": "1.5 - File I/O & Data Handling",
-      "type": "conceptual",
-      "question": "How do you read and write files using open(), file modes, and context managers?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 30,
-      "number": 30,
-      "section": "1.5 - File I/O & Data Handling",
-      "bullet": "1.5 - File I/O & Data Handling",
-      "type": "conceptual",
-      "question": "How do you read, write, and process CSV and JSON files using Python?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 31,
-      "number": 31,
-      "section": "1.5 - File I/O & Data Handling",
-      "bullet": "1.5 - File I/O & Data Handling",
-      "type": "conceptual",
-      "question": "What are serialization and deserialization, and how do JSON, Pickle, and Joblib differ?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 32,
-      "number": 32,
-      "section": "1.5 - File I/O & Data Handling",
-      "bullet": "1.5 - File I/O & Data Handling",
-      "type": "conceptual",
-      "question": "How do os, pathlib, and glob help manage files, directories, paths, and batch file processing?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 33,
-      "number": 33,
-      "section": "1.5 - File I/O & Data Handling",
-      "bullet": "1.5 - File I/O & Data Handling",
-      "type": "conceptual",
-      "question": "How do you process large files without loading their entire contents into memory?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 34,
-      "number": 34,
-      "section": "1.6 - Error Handling & Debugging",
-      "bullet": "1.6 - Error Handling & Debugging",
-      "type": "conceptual",
-      "question": "How do try, except, else, finally, and raise work in Python exception handling?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 35,
-      "number": 35,
-      "section": "1.6 - Error Handling & Debugging",
-      "bullet": "1.6 - Error Handling & Debugging",
-      "type": "conceptual",
-      "question": "How do built-in exceptions, custom exceptions, and exception propagation work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 36,
-      "number": 36,
-      "section": "1.6 - Error Handling & Debugging",
-      "bullet": "1.6 - Error Handling & Debugging",
-      "type": "conceptual",
-      "question": "How do you implement structured logging using Python's logging module and appropriate log levels?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 37,
-      "number": 37,
-      "section": "1.6 - Error Handling & Debugging",
-      "bullet": "1.6 - Error Handling & Debugging",
-      "type": "conceptual",
-      "question": "How do you read tracebacks and debug Python applications using pdb and breakpoint()?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 38,
-      "number": 38,
-      "section": "1.7 - Performance & Memory",
-      "bullet": "1.7 - Performance & Memory",
-      "type": "conceptual",
-      "question": "How does Python manage memory using reference counting and garbage collection?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 39,
-      "number": 39,
-      "section": "1.7 - Performance & Memory",
-      "bullet": "1.7 - Performance & Memory",
-      "type": "conceptual",
-      "question": "What is the difference between shallow copy and deep copy?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 40,
-      "number": 40,
-      "section": "1.7 - Performance & Memory",
-      "bullet": "1.7 - Performance & Memory",
-      "type": "conceptual",
-      "question": "How do generators, lazy evaluation, and itertools improve memory efficiency?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 41,
-      "number": 41,
-      "section": "1.7 - Performance & Memory",
-      "bullet": "1.7 - Performance & Memory",
-      "type": "conceptual",
-      "question": "How do Python lists, dictionaries, sets, and tuples differ in time and space complexity?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 42,
-      "number": 42,
-      "section": "1.7 - Performance & Memory",
-      "bullet": "1.7 - Performance & Memory",
-      "type": "conceptual",
-      "question": "How do timeit and cProfile identify performance bottlenecks?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 43,
-      "number": 43,
-      "section": "1.7 - Performance & Memory",
-      "bullet": "1.7 - Performance & Memory",
-      "type": "conceptual",
-      "question": "What is vectorization, and why is it generally faster than traditional Python loops for numerical computations?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 44,
-      "number": 44,
-      "section": "1.7 - Performance & Memory",
-      "bullet": "1.7 - Performance & Memory",
-      "type": "conceptual",
-      "question": "What is the Global Interpreter Lock (GIL) in CPython, and how does it affect multithreading?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 45,
-      "number": 45,
-      "section": "1.7 - Performance & Memory",
-      "bullet": "1.7 - Performance & Memory",
-      "type": "conceptual",
-      "question": "How do multithreading, multiprocessing, and asynchronous programming differ, and when should you use each?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 46,
-      "number": 46,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "What is NumPy, and how do NumPy arrays differ from Python lists in memory layout and performance?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 47,
-      "number": 47,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "How do array creation, shape, dimensions, data types, and array initialization work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 48,
-      "number": 48,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "How do NumPy indexing, slicing, boolean masking, and np.where() work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 49,
-      "number": 49,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "How do reshape(), flatten(), ravel(), and transpose operations manipulate array dimensions?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 50,
-      "number": 50,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "How do stack(), hstack(), vstack(), and concatenate() combine arrays?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 51,
-      "number": 51,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "What is broadcasting, and how does NumPy perform operations between arrays of different shapes?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 52,
-      "number": 52,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "How do element-wise multiplication, dot products, and matrix multiplication differ?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 53,
-      "number": 53,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "How do matrix inversion, eigenvalue decomposition, and other linear algebra operations work in NumPy?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 54,
-      "number": 54,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "How do aggregation functions and the axis parameter operate on multidimensional arrays?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 55,
-      "number": 55,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "How do random number generation, probability distributions, and random seeds work in NumPy?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 56,
-      "number": 56,
-      "section": "1.8 - NumPy",
-      "bullet": "1.8 - NumPy",
-      "type": "conceptual",
-      "question": "What is the difference between NumPy views and copies, and how does it affect memory usage?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 57,
-      "number": 57,
-      "section": "1.9 - Pandas",
-      "bullet": "1.9 - Pandas",
-      "type": "conceptual",
-      "question": "What are Pandas Series and DataFrames, and how do you create, inspect, and manipulate them?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 58,
-      "number": 58,
-      "section": "1.9 - Pandas",
-      "bullet": "1.9 - Pandas",
-      "type": "conceptual",
-      "question": "What is the difference between loc, iloc, and boolean indexing?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 59,
-      "number": 59,
-      "section": "1.9 - Pandas",
-      "bullet": "1.9 - Pandas",
-      "type": "conceptual",
-      "question": "How do you detect and handle missing values, duplicate records, and inconsistent data types?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 60,
-      "number": 60,
-      "section": "1.9 - Pandas",
-      "bullet": "1.9 - Pandas",
-      "type": "conceptual",
-      "question": "How do groupby(), agg(), pivot_table(), and value_counts() perform data aggregation and analysis?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 61,
-      "number": 61,
-      "section": "1.9 - Pandas",
-      "bullet": "1.9 - Pandas",
-      "type": "conceptual",
-      "question": "How do merge(), join(), and concat() combine datasets?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 62,
-      "number": 62,
-      "section": "1.9 - Pandas",
-      "bullet": "1.9 - Pandas",
-      "type": "conceptual",
-      "question": "How do melt() and pivot() transform data between wide and long formats?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 63,
-      "number": 63,
-      "section": "1.9 - Pandas",
-      "bullet": "1.9 - Pandas",
-      "type": "conceptual",
-      "question": "How do you parse, filter, and manipulate dates and time-series data in Pandas?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 64,
-      "number": 64,
-      "section": "1.9 - Pandas",
-      "bullet": "1.9 - Pandas",
-      "type": "conceptual",
-      "question": "How do vectorized operations, apply(), and row-wise iteration differ in performance?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 65,
-      "number": 65,
-      "section": "1.9 - Pandas",
-      "bullet": "1.9 - Pandas",
-      "type": "conceptual",
-      "question": "How do you efficiently process large datasets using Pandas?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 66,
-      "number": 66,
-      "section": "1.10 - Code Quality & Project Structure",
-      "bullet": "1.10 - Code Quality & Project Structure",
-      "type": "conceptual",
-      "question": "How do virtual environments, dependency management, requirements.txt, and pyproject.toml work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 67,
-      "number": 67,
-      "section": "1.10 - Code Quality & Project Structure",
-      "bullet": "1.10 - Code Quality & Project Structure",
-      "type": "conceptual",
-      "question": "What are Python modules and packages, and how do imports and __init__.py work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 68,
-      "number": 68,
-      "section": "1.10 - Code Quality & Project Structure",
-      "bullet": "1.10 - Code Quality & Project Structure",
-      "type": "conceptual",
-      "question": "How do you structure a modular, maintainable, production-ready Python project?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 69,
-      "number": 69,
-      "section": "1.10 - Code Quality & Project Structure",
-      "bullet": "1.10 - Code Quality & Project Structure",
-      "type": "conceptual",
-      "question": "How do type hints, Optional, Union, generics, and static type checking work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 70,
-      "number": 70,
-      "section": "1.10 - Code Quality & Project Structure",
-      "bullet": "1.10 - Code Quality & Project Structure",
-      "type": "conceptual",
-      "question": "How do Python dictionaries, dataclasses, and Pydantic models differ, and when should you use each?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 71,
-      "number": 71,
-      "section": "1.10 - Code Quality & Project Structure",
-      "bullet": "1.10 - Code Quality & Project Structure",
-      "type": "conceptual",
-      "question": "What are the SOLID, DRY, KISS, YAGNI, and separation of concerns principles?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 72,
-      "number": 72,
-      "section": "1.10 - Code Quality & Project Structure",
-      "bullet": "1.10 - Code Quality & Project Structure",
-      "type": "conceptual",
-      "question": "How do unit testing, integration testing, fixtures, mocking, and parameterized testing work with pytest?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 73,
-      "number": 73,
-      "section": "1.10 - Code Quality & Project Structure",
-      "bullet": "1.10 - Code Quality & Project Structure",
-      "type": "conceptual",
-      "question": "How do Ruff, Flake8, Black, and MyPy improve code quality, formatting, and type safety?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 74,
-      "number": 74,
-      "section": "1.11 - Python for AI Workflows",
-      "bullet": "1.11 - Python for AI Workflows",
-      "type": "conceptual",
-      "question": "How do Jupyter notebooks and Google Colab support AI experimentation, and when should you move notebook code into Python scripts?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 75,
-      "number": 75,
-      "section": "1.11 - Python for AI Workflows",
-      "bullet": "1.11 - Python for AI Workflows",
-      "type": "conceptual",
-      "question": "How do argparse and tqdm improve command-line AI scripts and long-running processing tasks?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 76,
-      "number": 76,
-      "section": "1.11 - Python for AI Workflows",
-      "bullet": "1.11 - Python for AI Workflows",
-      "type": "conceptual",
-      "question": "How do YAML, Hydra, and configuration files help manage AI experiments and application settings?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 77,
-      "number": 77,
-      "section": "1.11 - Python for AI Workflows",
-      "bullet": "1.11 - Python for AI Workflows",
-      "type": "conceptual",
-      "question": "How do environment variables and python-dotenv securely manage API keys and application configurations?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 78,
-      "number": 78,
-      "section": "1.11 - Python for AI Workflows",
-      "bullet": "1.11 - Python for AI Workflows",
-      "type": "conceptual",
-      "question": "How do random seeds enable reproducibility across Python, NumPy, and PyTorch, and what are their limitations?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 79,
-      "number": 79,
-      "section": "1.11 - Python for AI Workflows",
-      "bullet": "1.11 - Python for AI Workflows",
-      "type": "conceptual",
-      "question": "How do you save and load trained models using Pickle, Joblib, PyTorch serialization, and SafeTensors?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 80,
-      "number": 80,
-      "section": "1.12 - Asynchronous Python",
-      "bullet": "1.12 - Asynchronous Python",
-      "type": "conceptual",
-      "question": "What is asynchronous programming, and how do async, await, coroutines, and the event loop work?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 81,
-      "number": 81,
-      "section": "1.12 - Asynchronous Python",
-      "bullet": "1.12 - Asynchronous Python",
-      "type": "conceptual",
-      "question": "What is the difference between concurrency and parallelism, and between blocking and non-blocking operations?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 82,
-      "number": 82,
-      "section": "1.12 - Asynchronous Python",
-      "bullet": "1.12 - Asynchronous Python",
-      "type": "conceptual",
-      "question": "How do asyncio.gather(), create_task(), and TaskGroup execute concurrent operations?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 83,
-      "number": 83,
-      "section": "1.12 - Asynchronous Python",
-      "bullet": "1.12 - Asynchronous Python",
-      "type": "conceptual",
-      "question": "How do httpx and aiohttp enable asynchronous API requests, connection pooling, and efficient HTTP communication?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 84,
-      "number": 84,
-      "section": "1.12 - Asynchronous Python",
-      "bullet": "1.12 - Asynchronous Python",
-      "type": "conceptual",
-      "question": "How do asynchronous generators enable streaming LLM responses?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 85,
-      "number": 85,
-      "section": "1.12 - Asynchronous Python",
-      "bullet": "1.12 - Asynchronous Python",
-      "type": "conceptual",
-      "question": "How do semaphores, locks, and asynchronous queues control concurrency?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 86,
-      "number": 86,
-      "section": "1.12 - Asynchronous Python",
-      "bullet": "1.12 - Asynchronous Python",
-      "type": "conceptual",
-      "question": "How do timeout handling, task cancellation, and exception handling work in asynchronous Python?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    },
-    {
-      "id": 87,
-      "number": 87,
-      "section": "1.12 - Asynchronous Python",
-      "bullet": "1.12 - Asynchronous Python",
-      "type": "conceptual",
-      "question": "How do you integrate blocking or CPU-intensive operations into an asynchronous application without blocking the event loop?",
-      "answer": "<p><em>Answer coming soon.</em></p>"
-    }
-  ]
+    "phase":  "Phase 1 - Programming Foundation",
+    "total_questions":  87,
+    "questions":  [
+                      {
+                          "id":  1,
+                          "number":  1,
+                          "section":  "1.1 — Python Fundamentals",
+                          "bullet":  "1.1 — Python Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What are Python\u0027s built-in data types, and how do type conversion, type(), and isinstance() work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  2,
+                          "number":  2,
+                          "section":  "1.1 — Python Fundamentals",
+                          "bullet":  "1.1 — Python Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between mutable and immutable objects, and how does Python handle object references?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  3,
+                          "number":  3,
+                          "section":  "1.1 — Python Fundamentals",
+                          "bullet":  "1.1 — Python Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "How do string indexing, slicing, formatting, and common string manipulation methods work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  4,
+                          "number":  4,
+                          "section":  "1.1 — Python Fundamentals",
+                          "bullet":  "1.1 — Python Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "How do lists, tuples, dictionaries, and sets differ in functionality, mutability, performance, and use cases?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  5,
+                          "number":  5,
+                          "section":  "1.1 — Python Fundamentals",
+                          "bullet":  "1.1 — Python Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "How do you access, modify, and iterate over nested collections in Python?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  6,
+                          "number":  6,
+                          "section":  "1.1 — Python Fundamentals",
+                          "bullet":  "1.1 — Python Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "How do conditional statements, for loops, while loops, break, and continue work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  7,
+                          "number":  7,
+                          "section":  "1.1 — Python Fundamentals",
+                          "bullet":  "1.1 — Python Fundamentals",
+                          "type":  "conceptual",
+                          "question":  "How do range(), enumerate(), and zip() simplify iteration?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  8,
+                          "number":  8,
+                          "section":  "1.2 — Functions",
+                          "bullet":  "1.2 — Functions",
+                          "type":  "conceptual",
+                          "question":  "How do Python functions work with positional arguments, keyword arguments, default parameters, and return values?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  9,
+                          "number":  9,
+                          "section":  "1.2 — Functions",
+                          "bullet":  "1.2 — Functions",
+                          "type":  "conceptual",
+                          "question":  "What are *args and **kwargs, and how are they used in Python libraries and AI SDKs?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  10,
+                          "number":  10,
+                          "section":  "1.2 — Functions",
+                          "bullet":  "1.2 — Functions",
+                          "type":  "conceptual",
+                          "question":  "What are local, global, and nonlocal scopes, and how does the LEGB rule work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  11,
+                          "number":  11,
+                          "section":  "1.2 — Functions",
+                          "bullet":  "1.2 — Functions",
+                          "type":  "conceptual",
+                          "question":  "What are lambda functions, and when should you use them instead of regular functions?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  12,
+                          "number":  12,
+                          "section":  "1.2 — Functions",
+                          "bullet":  "1.2 — Functions",
+                          "type":  "conceptual",
+                          "question":  "What is recursion, and how does it differ from iteration?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  13,
+                          "number":  13,
+                          "section":  "1.2 — Functions",
+                          "bullet":  "1.2 — Functions",
+                          "type":  "conceptual",
+                          "question":  "What are decorators and closures, and how are they used in frameworks such as FastAPI?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  14,
+                          "number":  14,
+                          "section":  "1.2 — Functions",
+                          "bullet":  "1.2 — Functions",
+                          "type":  "conceptual",
+                          "question":  "How do docstrings and function annotations improve code readability and maintainability?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  15,
+                          "number":  15,
+                          "section":  "1.3 — Object-Oriented Programming",
+                          "bullet":  "1.3 — Object-Oriented Programming",
+                          "type":  "conceptual",
+                          "question":  "What are classes, objects, constructors, and instance methods, and what is the purpose of self?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  16,
+                          "number":  16,
+                          "section":  "1.3 — Object-Oriented Programming",
+                          "bullet":  "1.3 — Object-Oriented Programming",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between class variables and instance variables?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  17,
+                          "number":  17,
+                          "section":  "1.3 — Object-Oriented Programming",
+                          "bullet":  "1.3 — Object-Oriented Programming",
+                          "type":  "conceptual",
+                          "question":  "What are encapsulation, inheritance, polymorphism, and abstraction in Python?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  18,
+                          "number":  18,
+                          "section":  "1.3 — Object-Oriented Programming",
+                          "bullet":  "1.3 — Object-Oriented Programming",
+                          "type":  "conceptual",
+                          "question":  "How do method overriding, super(), multiple inheritance, and Method Resolution Order (MRO) work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  19,
+                          "number":  19,
+                          "section":  "1.3 — Object-Oriented Programming",
+                          "bullet":  "1.3 — Object-Oriented Programming",
+                          "type":  "conceptual",
+                          "question":  "What are magic methods such as __init__, __repr__, __str__, __len__, and __getitem__?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  20,
+                          "number":  20,
+                          "section":  "1.3 — Object-Oriented Programming",
+                          "bullet":  "1.3 — Object-Oriented Programming",
+                          "type":  "conceptual",
+                          "question":  "How do instance methods, @classmethod, @staticmethod, and @property differ?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  21,
+                          "number":  21,
+                          "section":  "1.3 — Object-Oriented Programming",
+                          "bullet":  "1.3 — Object-Oriented Programming",
+                          "type":  "conceptual",
+                          "question":  "What are abstract classes and interfaces, and how does Python\u0027s ABC module enforce abstraction?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  22,
+                          "number":  22,
+                          "section":  "1.3 — Object-Oriented Programming",
+                          "bullet":  "1.3 — Object-Oriented Programming",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between inheritance and composition, and when should you prefer each?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  23,
+                          "number":  23,
+                          "section":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "bullet":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "type":  "conceptual",
+                          "question":  "How do list, dictionary, and set comprehensions simplify Python code?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  24,
+                          "number":  24,
+                          "section":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "bullet":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "type":  "conceptual",
+                          "question":  "How do map(), filter(), and reduce() work, and when should you prefer comprehensions?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  25,
+                          "number":  25,
+                          "section":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "bullet":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "type":  "conceptual",
+                          "question":  "How do iterable unpacking, tuple unpacking, and starred expressions work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  26,
+                          "number":  26,
+                          "section":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "bullet":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "type":  "conceptual",
+                          "question":  "How do any(), all(), sorted(), and custom sorting keys work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  27,
+                          "number":  27,
+                          "section":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "bullet":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "type":  "conceptual",
+                          "question":  "How do Counter, defaultdict, and deque solve common programming problems?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  28,
+                          "number":  28,
+                          "section":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "bullet":  "1.4 — Pythonic Code \u0026 Idioms",
+                          "type":  "conceptual",
+                          "question":  "What are iterables, iterators, and generators, and how do iter(), next(), and yield work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  29,
+                          "number":  29,
+                          "section":  "1.5 — File I/O \u0026 Data Handling",
+                          "bullet":  "1.5 — File I/O \u0026 Data Handling",
+                          "type":  "conceptual",
+                          "question":  "How do you read and write files using open(), file modes, and context managers?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  30,
+                          "number":  30,
+                          "section":  "1.5 — File I/O \u0026 Data Handling",
+                          "bullet":  "1.5 — File I/O \u0026 Data Handling",
+                          "type":  "conceptual",
+                          "question":  "How do you read, write, and process CSV and JSON files using Python?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  31,
+                          "number":  31,
+                          "section":  "1.5 — File I/O \u0026 Data Handling",
+                          "bullet":  "1.5 — File I/O \u0026 Data Handling",
+                          "type":  "conceptual",
+                          "question":  "What are serialization and deserialization, and how do JSON, Pickle, and Joblib differ?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  32,
+                          "number":  32,
+                          "section":  "1.5 — File I/O \u0026 Data Handling",
+                          "bullet":  "1.5 — File I/O \u0026 Data Handling",
+                          "type":  "conceptual",
+                          "question":  "How do os, pathlib, and glob help manage files, directories, paths, and batch file processing?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  33,
+                          "number":  33,
+                          "section":  "1.5 — File I/O \u0026 Data Handling",
+                          "bullet":  "1.5 — File I/O \u0026 Data Handling",
+                          "type":  "conceptual",
+                          "question":  "How do you process large files without loading their entire contents into memory?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  34,
+                          "number":  34,
+                          "section":  "1.6 — Error Handling \u0026 Debugging",
+                          "bullet":  "1.6 — Error Handling \u0026 Debugging",
+                          "type":  "conceptual",
+                          "question":  "How do try, except, else, finally, and raise work in Python exception handling?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  35,
+                          "number":  35,
+                          "section":  "1.6 — Error Handling \u0026 Debugging",
+                          "bullet":  "1.6 — Error Handling \u0026 Debugging",
+                          "type":  "conceptual",
+                          "question":  "How do built-in exceptions, custom exceptions, and exception propagation work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  36,
+                          "number":  36,
+                          "section":  "1.6 — Error Handling \u0026 Debugging",
+                          "bullet":  "1.6 — Error Handling \u0026 Debugging",
+                          "type":  "conceptual",
+                          "question":  "How do you implement structured logging using Python\u0027s logging module and appropriate log levels?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  37,
+                          "number":  37,
+                          "section":  "1.6 — Error Handling \u0026 Debugging",
+                          "bullet":  "1.6 — Error Handling \u0026 Debugging",
+                          "type":  "conceptual",
+                          "question":  "How do you read tracebacks and debug Python applications using pdb and breakpoint()?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  38,
+                          "number":  38,
+                          "section":  "1.7 — Performance \u0026 Memory",
+                          "bullet":  "1.7 — Performance \u0026 Memory",
+                          "type":  "conceptual",
+                          "question":  "How does Python manage memory using reference counting and garbage collection?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  39,
+                          "number":  39,
+                          "section":  "1.7 — Performance \u0026 Memory",
+                          "bullet":  "1.7 — Performance \u0026 Memory",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between shallow copy and deep copy?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  40,
+                          "number":  40,
+                          "section":  "1.7 — Performance \u0026 Memory",
+                          "bullet":  "1.7 — Performance \u0026 Memory",
+                          "type":  "conceptual",
+                          "question":  "How do generators, lazy evaluation, and itertools improve memory efficiency?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  41,
+                          "number":  41,
+                          "section":  "1.7 — Performance \u0026 Memory",
+                          "bullet":  "1.7 — Performance \u0026 Memory",
+                          "type":  "conceptual",
+                          "question":  "How do Python lists, dictionaries, sets, and tuples differ in time and space complexity?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  42,
+                          "number":  42,
+                          "section":  "1.7 — Performance \u0026 Memory",
+                          "bullet":  "1.7 — Performance \u0026 Memory",
+                          "type":  "conceptual",
+                          "question":  "How do timeit and cProfile identify performance bottlenecks?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  43,
+                          "number":  43,
+                          "section":  "1.7 — Performance \u0026 Memory",
+                          "bullet":  "1.7 — Performance \u0026 Memory",
+                          "type":  "conceptual",
+                          "question":  "What is vectorization, and why is it generally faster than traditional Python loops for numerical computations?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  44,
+                          "number":  44,
+                          "section":  "1.7 — Performance \u0026 Memory",
+                          "bullet":  "1.7 — Performance \u0026 Memory",
+                          "type":  "conceptual",
+                          "question":  "What is the Global Interpreter Lock (GIL) in CPython, and how does it affect multithreading?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  45,
+                          "number":  45,
+                          "section":  "1.7 — Performance \u0026 Memory",
+                          "bullet":  "1.7 — Performance \u0026 Memory",
+                          "type":  "conceptual",
+                          "question":  "How do multithreading, multiprocessing, and asynchronous programming differ, and when should you use each?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  46,
+                          "number":  46,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "What is NumPy, and how do NumPy arrays differ from Python lists in memory layout and performance?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  47,
+                          "number":  47,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "How do array creation, shape, dimensions, data types, and array initialization work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  48,
+                          "number":  48,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "How do NumPy indexing, slicing, boolean masking, and np.where() work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  49,
+                          "number":  49,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "How do reshape(), flatten(), ravel(), and transpose operations manipulate array dimensions?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  50,
+                          "number":  50,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "How do stack(), hstack(), vstack(), and concatenate() combine arrays?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  51,
+                          "number":  51,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "What is broadcasting, and how does NumPy perform operations between arrays of different shapes?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  52,
+                          "number":  52,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "How do element-wise multiplication, dot products, and matrix multiplication differ?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  53,
+                          "number":  53,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "How do matrix inversion, eigenvalue decomposition, and other linear algebra operations work in NumPy?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  54,
+                          "number":  54,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "How do aggregation functions and the axis parameter operate on multidimensional arrays?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  55,
+                          "number":  55,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "How do random number generation, probability distributions, and random seeds work in NumPy?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  56,
+                          "number":  56,
+                          "section":  "1.8 — NumPy",
+                          "bullet":  "1.8 — NumPy",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between NumPy views and copies, and how does it affect memory usage?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  57,
+                          "number":  57,
+                          "section":  "1.9 — Pandas",
+                          "bullet":  "1.9 — Pandas",
+                          "type":  "conceptual",
+                          "question":  "What are Pandas Series and DataFrames, and how do you create, inspect, and manipulate them?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  58,
+                          "number":  58,
+                          "section":  "1.9 — Pandas",
+                          "bullet":  "1.9 — Pandas",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between loc, iloc, and boolean indexing?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  59,
+                          "number":  59,
+                          "section":  "1.9 — Pandas",
+                          "bullet":  "1.9 — Pandas",
+                          "type":  "conceptual",
+                          "question":  "How do you detect and handle missing values, duplicate records, and inconsistent data types?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  60,
+                          "number":  60,
+                          "section":  "1.9 — Pandas",
+                          "bullet":  "1.9 — Pandas",
+                          "type":  "conceptual",
+                          "question":  "How do groupby(), agg(), pivot_table(), and value_counts() perform data aggregation and analysis?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  61,
+                          "number":  61,
+                          "section":  "1.9 — Pandas",
+                          "bullet":  "1.9 — Pandas",
+                          "type":  "conceptual",
+                          "question":  "How do merge(), join(), and concat() combine datasets?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  62,
+                          "number":  62,
+                          "section":  "1.9 — Pandas",
+                          "bullet":  "1.9 — Pandas",
+                          "type":  "conceptual",
+                          "question":  "How do melt() and pivot() transform data between wide and long formats?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  63,
+                          "number":  63,
+                          "section":  "1.9 — Pandas",
+                          "bullet":  "1.9 — Pandas",
+                          "type":  "conceptual",
+                          "question":  "How do you parse, filter, and manipulate dates and time-series data in Pandas?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  64,
+                          "number":  64,
+                          "section":  "1.9 — Pandas",
+                          "bullet":  "1.9 — Pandas",
+                          "type":  "conceptual",
+                          "question":  "How do vectorized operations, apply(), and row-wise iteration differ in performance?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  65,
+                          "number":  65,
+                          "section":  "1.9 — Pandas",
+                          "bullet":  "1.9 — Pandas",
+                          "type":  "conceptual",
+                          "question":  "How do you efficiently process large datasets using Pandas?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  66,
+                          "number":  66,
+                          "section":  "1.10 — Code Quality \u0026 Project Structure",
+                          "bullet":  "1.10 — Code Quality \u0026 Project Structure",
+                          "type":  "conceptual",
+                          "question":  "How do virtual environments, dependency management, requirements.txt, and pyproject.toml work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  67,
+                          "number":  67,
+                          "section":  "1.10 — Code Quality \u0026 Project Structure",
+                          "bullet":  "1.10 — Code Quality \u0026 Project Structure",
+                          "type":  "conceptual",
+                          "question":  "What are Python modules and packages, and how do imports and __init__.py work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  68,
+                          "number":  68,
+                          "section":  "1.10 — Code Quality \u0026 Project Structure",
+                          "bullet":  "1.10 — Code Quality \u0026 Project Structure",
+                          "type":  "conceptual",
+                          "question":  "How do you structure a modular, maintainable, production-ready Python project?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  69,
+                          "number":  69,
+                          "section":  "1.10 — Code Quality \u0026 Project Structure",
+                          "bullet":  "1.10 — Code Quality \u0026 Project Structure",
+                          "type":  "conceptual",
+                          "question":  "How do type hints, Optional, Union, generics, and static type checking work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  70,
+                          "number":  70,
+                          "section":  "1.10 — Code Quality \u0026 Project Structure",
+                          "bullet":  "1.10 — Code Quality \u0026 Project Structure",
+                          "type":  "conceptual",
+                          "question":  "How do Python dictionaries, dataclasses, and Pydantic models differ, and when should you use each?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  71,
+                          "number":  71,
+                          "section":  "1.10 — Code Quality \u0026 Project Structure",
+                          "bullet":  "1.10 — Code Quality \u0026 Project Structure",
+                          "type":  "conceptual",
+                          "question":  "What are the SOLID, DRY, KISS, YAGNI, and separation of concerns principles?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  72,
+                          "number":  72,
+                          "section":  "1.10 — Code Quality \u0026 Project Structure",
+                          "bullet":  "1.10 — Code Quality \u0026 Project Structure",
+                          "type":  "conceptual",
+                          "question":  "How do unit testing, integration testing, fixtures, mocking, and parameterized testing work with pytest?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  73,
+                          "number":  73,
+                          "section":  "1.10 — Code Quality \u0026 Project Structure",
+                          "bullet":  "1.10 — Code Quality \u0026 Project Structure",
+                          "type":  "conceptual",
+                          "question":  "How do Ruff, Flake8, Black, and MyPy improve code quality, formatting, and type safety?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  74,
+                          "number":  74,
+                          "section":  "1.11 — Python for AI Workflows",
+                          "bullet":  "1.11 — Python for AI Workflows",
+                          "type":  "conceptual",
+                          "question":  "How do Jupyter notebooks and Google Colab support AI experimentation, and when should you move notebook code into Python scripts?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  75,
+                          "number":  75,
+                          "section":  "1.11 — Python for AI Workflows",
+                          "bullet":  "1.11 — Python for AI Workflows",
+                          "type":  "conceptual",
+                          "question":  "How do argparse and tqdm improve command-line AI scripts and long-running processing tasks?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  76,
+                          "number":  76,
+                          "section":  "1.11 — Python for AI Workflows",
+                          "bullet":  "1.11 — Python for AI Workflows",
+                          "type":  "conceptual",
+                          "question":  "How do YAML, Hydra, and configuration files help manage AI experiments and application settings?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  77,
+                          "number":  77,
+                          "section":  "1.11 — Python for AI Workflows",
+                          "bullet":  "1.11 — Python for AI Workflows",
+                          "type":  "conceptual",
+                          "question":  "How do environment variables and python-dotenv securely manage API keys and application configurations?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  78,
+                          "number":  78,
+                          "section":  "1.11 — Python for AI Workflows",
+                          "bullet":  "1.11 — Python for AI Workflows",
+                          "type":  "conceptual",
+                          "question":  "How do random seeds enable reproducibility across Python, NumPy, and PyTorch, and what are their limitations?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  79,
+                          "number":  79,
+                          "section":  "1.11 — Python for AI Workflows",
+                          "bullet":  "1.11 — Python for AI Workflows",
+                          "type":  "conceptual",
+                          "question":  "How do you save and load trained models using Pickle, Joblib, PyTorch serialization, and SafeTensors?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  80,
+                          "number":  80,
+                          "section":  "1.12 — Asynchronous Python",
+                          "bullet":  "1.12 — Asynchronous Python",
+                          "type":  "conceptual",
+                          "question":  "What is asynchronous programming, and how do async, await, coroutines, and the event loop work?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  81,
+                          "number":  81,
+                          "section":  "1.12 — Asynchronous Python",
+                          "bullet":  "1.12 — Asynchronous Python",
+                          "type":  "conceptual",
+                          "question":  "What is the difference between concurrency and parallelism, and between blocking and non-blocking operations?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  82,
+                          "number":  82,
+                          "section":  "1.12 — Asynchronous Python",
+                          "bullet":  "1.12 — Asynchronous Python",
+                          "type":  "conceptual",
+                          "question":  "How do asyncio.gather(), create_task(), and TaskGroup execute concurrent operations?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  83,
+                          "number":  83,
+                          "section":  "1.12 — Asynchronous Python",
+                          "bullet":  "1.12 — Asynchronous Python",
+                          "type":  "conceptual",
+                          "question":  "How do httpx and aiohttp enable asynchronous API requests, connection pooling, and efficient HTTP communication?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  84,
+                          "number":  84,
+                          "section":  "1.12 — Asynchronous Python",
+                          "bullet":  "1.12 — Asynchronous Python",
+                          "type":  "conceptual",
+                          "question":  "How do asynchronous generators enable streaming LLM responses?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  85,
+                          "number":  85,
+                          "section":  "1.12 — Asynchronous Python",
+                          "bullet":  "1.12 — Asynchronous Python",
+                          "type":  "conceptual",
+                          "question":  "How do semaphores, locks, and asynchronous queues control concurrency?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  86,
+                          "number":  86,
+                          "section":  "1.12 — Asynchronous Python",
+                          "bullet":  "1.12 — Asynchronous Python",
+                          "type":  "conceptual",
+                          "question":  "How do timeout handling, task cancellation, and exception handling work in asynchronous Python?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      },
+                      {
+                          "id":  87,
+                          "number":  87,
+                          "section":  "1.12 — Asynchronous Python",
+                          "bullet":  "1.12 — Asynchronous Python",
+                          "type":  "conceptual",
+                          "question":  "How do you integrate blocking or CPU-intensive operations into an asynchronous application without blocking the event loop?",
+                          "answer":  "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                      }
+                  ]
 }

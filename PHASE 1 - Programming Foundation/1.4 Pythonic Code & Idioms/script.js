@@ -1,33 +1,33 @@
 const topics = [
-  {
-    "title": "1.4 - Pythonic Code & Idioms",
-    "questions": [
-      [
-        "How do list, dictionary, and set comprehensions simplify Python code?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do map(), filter(), and reduce() work, and when should you prefer comprehensions?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do iterable unpacking, tuple unpacking, and starred expressions work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do any(), all(), sorted(), and custom sorting keys work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "How do Counter, defaultdict, and deque solve common programming problems?",
-        "<p><em>Answer coming soon.</em></p>"
-      ],
-      [
-        "What are iterables, iterators, and generators, and how do iter(), next(), and yield work?",
-        "<p><em>Answer coming soon.</em></p>"
-      ]
-    ]
-  }
+    {
+        "title":  "1.4 — Pythonic Code \u0026 Idioms",
+        "questions":  [
+                          [
+                              "How do list, dictionary, and set comprehensions simplify Python code?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do map(), filter(), and reduce() work, and when should you prefer comprehensions?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do iterable unpacking, tuple unpacking, and starred expressions work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do any(), all(), sorted(), and custom sorting keys work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "How do Counter, defaultdict, and deque solve common programming problems?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ],
+                          [
+                              "What are iterables, iterators, and generators, and how do iter(), next(), and yield work?",
+                              "\u003cp\u003e\u003cem\u003eAnswer coming soon.\u003c/em\u003e\u003c/p\u003e"
+                          ]
+                      ]
+    }
 ];
 
 function escapeText(value) {

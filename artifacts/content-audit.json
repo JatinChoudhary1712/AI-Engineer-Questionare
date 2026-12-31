@@ -120,7 +120,7 @@
   "mappings": [
     {
       "sheet": "1.1",
-      "sourceTopic": "1.1 - Python Fundamentals",
+      "sourceTopic": "1.1 — Python Fundamentals",
       "canonicalTopic": null,
       "topicId": "1.1-supplement-0",
       "questions": 7,
@@ -128,7 +128,7 @@
     },
     {
       "sheet": "1.2",
-      "sourceTopic": "1.2 - Functions",
+      "sourceTopic": "1.2 — Functions",
       "canonicalTopic": null,
       "topicId": "1.2-supplement-0",
       "questions": 7,
@@ -136,7 +136,7 @@
     },
     {
       "sheet": "1.3",
-      "sourceTopic": "1.3 - Object-Oriented Programming",
+      "sourceTopic": "1.3 — Object-Oriented Programming",
       "canonicalTopic": null,
       "topicId": "1.3-supplement-0",
       "questions": 8,
@@ -144,7 +144,7 @@
     },
     {
       "sheet": "1.4",
-      "sourceTopic": "1.4 - Pythonic Code & Idioms",
+      "sourceTopic": "1.4 — Pythonic Code & Idioms",
       "canonicalTopic": null,
       "topicId": "1.4-supplement-0",
       "questions": 6,
@@ -152,7 +152,7 @@
     },
     {
       "sheet": "1.5",
-      "sourceTopic": "1.5 - File I/O & Data Handling",
+      "sourceTopic": "1.5 — File I/O & Data Handling",
       "canonicalTopic": null,
       "topicId": "1.5-supplement-0",
       "questions": 5,
@@ -160,7 +160,7 @@
     },
     {
       "sheet": "1.6",
-      "sourceTopic": "1.6 - Error Handling & Debugging",
+      "sourceTopic": "1.6 — Error Handling & Debugging",
       "canonicalTopic": null,
       "topicId": "1.6-supplement-0",
       "questions": 4,
@@ -168,7 +168,7 @@
     },
     {
       "sheet": "1.7",
-      "sourceTopic": "1.7 - Performance & Memory",
+      "sourceTopic": "1.7 — Performance & Memory",
       "canonicalTopic": null,
       "topicId": "1.7-supplement-0",
       "questions": 8,
@@ -176,7 +176,7 @@
     },
     {
       "sheet": "1.8",
-      "sourceTopic": "1.8 - NumPy",
+      "sourceTopic": "1.8 — NumPy",
       "canonicalTopic": null,
       "topicId": "1.8-supplement-0",
       "questions": 11,
@@ -184,7 +184,7 @@
     },
     {
       "sheet": "1.9",
-      "sourceTopic": "1.9 - Pandas",
+      "sourceTopic": "1.9 — Pandas",
       "canonicalTopic": null,
       "topicId": "1.9-supplement-0",
       "questions": 9,
@@ -192,7 +192,7 @@
     },
     {
       "sheet": "1.10",
-      "sourceTopic": "1.10 - Code Quality & Project Structure",
+      "sourceTopic": "1.10 — Code Quality & Project Structure",
       "canonicalTopic": null,
       "topicId": "1.10-supplement-0",
       "questions": 8,
@@ -200,7 +200,7 @@
     },
     {
       "sheet": "1.11",
-      "sourceTopic": "1.11 - Python for AI Workflows",
+      "sourceTopic": "1.11 — Python for AI Workflows",
       "canonicalTopic": null,
       "topicId": "1.11-supplement-0",
       "questions": 6,
@@ -208,7 +208,7 @@
     },
     {
       "sheet": "1.12",
-      "sourceTopic": "1.12 - Asynchronous Python",
+      "sourceTopic": "1.12 — Asynchronous Python",
       "canonicalTopic": null,
       "topicId": "1.12-supplement-0",
       "questions": 8,
@@ -2658,51 +2658,51 @@
   "fingerprints": [
     {
       "id": "1.1",
-      "sha256": "35aa28caa59b0e6446f08c4e9cbd4c09480d66b9fcc95a990bd0496dc258a609"
+      "sha256": "496bbb3eb4e841e7abe365cee58bc41630c34df8ebd0eb47f86d4107d19f1be4"
     },
     {
       "id": "1.2",
-      "sha256": "3c698dd6287310a8fe58f1e13361080c6a1196412daf41ea04e089bff61157c9"
+      "sha256": "764ffd1c96536731c3c320d7f0be9af794034664d6e55c3d6a44aeb0c3beeec2"
     },
     {
       "id": "1.3",
-      "sha256": "cb2ab7219206cf0f22d3f0d85ee1711dab1859bb0f4b736e8737daf5037d1b6e"
+      "sha256": "c949405a01c6c30afaad245cd795762a4d99eda276888649387812c10d490cd0"
     },
     {
       "id": "1.4",
-      "sha256": "7b5bd97879ac507bcf0555e813ac538f06faf019efd14fd4bfdbc1b5408fd628"
+      "sha256": "f58afc3c4ca1a2f08fbd4157314328be3a47bcbea4dba5f711d7fcaab65be6b2"
     },
     {
       "id": "1.5",
-      "sha256": "4629ac3c74c3930d7fc0bef2be3b26a8bab10061f84f4286511981d76b0b25b1"
+      "sha256": "ae70c86d34eeec7c8fd5f638f1b997be12634cb1c14be846097038019683e6b9"
     },
     {
       "id": "1.6",
-      "sha256": "b112e8aed61a3e80dd1a7ecd39a9c35a0dd49ef759404010d7d32106153cc8e2"
+      "sha256": "5b2dad26e4f0ab956f07eb182587807324e3c1ebff553e128cdaa012454b1e4d"
     },
     {
       "id": "1.7",
-      "sha256": "03e6a954eaae5aca7fb58636b111a39f49c5094667bb31721c205f053437e536"
+      "sha256": "436030238c25c182b5900108bb3511dfd351b204417ab981fd5b140ab1f6f6be"
     },
     {
       "id": "1.8",
-      "sha256": "c5ec0750e482b28da42a05005dcf7488e64f25f74807d5d027b2a924f0a67db8"
+      "sha256": "6c64d1c5675b28ad70c8d47fe0d9de88604a9b1b2df1ee9b4f0af67e77effc6d"
     },
     {
       "id": "1.9",
-      "sha256": "ec3ddd7b61614eda40b75140b6a3c7573395b0f65e169ec6912f8dacfdde6c9f"
+      "sha256": "5d1291a2d613cb4fc9318dc805c382654244bfecce17069aa9dd6c8b22054ac5"
     },
     {
       "id": "1.10",
-      "sha256": "77368edb9fd097f56c2199ef91f7ce7fbfc69ec46839f82372600e9553c57912"
+      "sha256": "60beb8b0430284c5a720fa526af1ef28867f889e5cf023f9bdb89366162e1755"
     },
     {
       "id": "1.11",
-      "sha256": "463d67d92bf61ca40d35c1e17ba90d925b71f212f99903333e99a03fef7f61fd"
+      "sha256": "c8ab5c939d876977b0f290f583a9d402fc913d076193f25902617140f5fa0db5"
     },
     {
       "id": "1.12",
-      "sha256": "6521cc73e03a885bb57b7ed196f2c576391fe68ede58311e4ab261b0d7685d16"
+      "sha256": "8025a146ddd00df60c60ad38d8023c20316f092f464af0a20a3f8a5640adf0e4"
     },
     {
       "id": "3.1",
@@ -2858,7 +2858,7 @@
     },
     {
       "id": "9.1",
-      "sha256": "b7a929ecccefa8ef90f87e6a10031dc737b5b8719c51e246eedd31177f84482f"
+      "sha256": "916d48d9abd484dc249d6bf0098a02be43cf475fd9e19b076f3cf3677edc04eb"
     },
     {
       "id": "9.2",
