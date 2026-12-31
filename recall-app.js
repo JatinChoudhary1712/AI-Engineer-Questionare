@@ -93,6 +93,14 @@
       notes:''
     },
     {
+      id:'github-ml-system-design-case-studies',category:'resources',
+      title:'A Curated List of ML System Design Case Studies',
+      source:'GitHub · Engineer1999',type:'Article / post',status:'To explore',
+      url:'https://github.com/Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies',
+      content:'A curated collection of 300+ real-world ML and AI system design case studies from leading engineering teams (Netflix, Uber, Airbnb, DoorDash, Meta, Swiggy, LinkedIn, and more).\n\n• Covers recommendations, search & ranking, LLMs & GenAI, RAG, fraud detection, ads, forecasting, pricing, and MLOps infrastructure.\n• Useful for studying production architecture trade-offs and preparing for ML/AI System Design interviews.',
+      notes:''
+    },
+    {
       id:'linkedin-ai-interview-resources-7523388742007586817',category:'resources',
       title:'AI Engineer interview questions and resources — Shirin Khosravi Jam',
       source:'LinkedIn · Shirin Khosravi Jam',type:'Article / post',status:'To explore',
@@ -239,12 +247,25 @@
   brandRow.append(brand,collapseBtn);
   const nav=el('nav','product-nav');nav.setAttribute('aria-label','Main navigation');
   const navGroups=[
-    ['Learning', [['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['revision','Revision'],['checklist','Checklist']]],
-    ['Projects & Engineering', [['projects','Projects'],['inference','Inference Engine'],['inference-map','LLM Inference P&S']]],
-    ['Career', [['jobs','Job Websites'],['interview-experience','Interview Experience'],['interviews',notebookTypes.interviews.title]]],
-    ['Personal Space', [['bookmarks','Bookmarks'],['resources',notebookTypes.resources.title],['ux',notebookTypes.ux.title],['digital-avatar','Digital Avatar'],['miscellaneous',notebookTypes.miscellaneous.title]]]
+    {id:'study',label:'Study',subgroups:[
+      {label:'Core',items:[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank']]},
+      {label:'Review & Progress',items:[['revision','Revision'],['bookmarks','Bookmarks'],['checklist','Checklist']]}
+    ]},
+    {id:'build',label:'Build & Systems',subgroups:[
+      {label:'Projects',items:[['projects','Projects'],['digital-avatar','Digital Avatar']]},
+      {label:'Inference Lab',items:[['inference','Inference Engine'],['inference-map','LLM Inference P&S']]}
+    ]},
+    {id:'career',label:'Career & Interviews',subgroups:[
+      {label:'Interviewing',items:[['interviews',notebookTypes.interviews.title],['interview-experience','Interview Experience']]},
+      {label:'Job Search',items:[['jobs','Job Websites']]}
+    ]},
+    {id:'library',label:'Library & Notes',subgroups:[
+      {label:'Reading & Design',items:[['resources',notebookTypes.resources.title],['ux',notebookTypes.ux.title]]},
+      {label:'Notes',items:[['miscellaneous',notebookTypes.miscellaneous.title]]}
+    ]}
   ];
-  const navItems=navGroups.flatMap(([,items])=>items);
+  const navItems=navGroups.flatMap(g=>g.subgroups.flatMap(sg=>sg.items));
+  let collapsedNavGroups=load('recall.nav-groups.v1',{});
   const inferenceWeeks=[
     {id:'w1',title:'Week 1 — From Matmul to Text',summary:'Build the core Qwen3 transformer forward pass and text generation loop using raw array operations.',items:[
       'Implement Attention & Grouped-Query Attention (GQA) from raw array ops',
@@ -284,20 +305,41 @@
     }
     return { total, done };
   };
-  for(const [label,items] of navGroups){
+  for(const g of navGroups){
     const group=el('div','nav-group');
     group.setAttribute('role','group');
-    group.setAttribute('aria-label',label);
-    group.append(el('p','nav-group-label',label));
-    for(const [key,title] of items){
-      const a=el('a');a.href=url(key);a.dataset.page=key;a.dataset.tooltip=title;
-      a.innerHTML=icon(key==='questions'?'search':key==='checklist'?'check':key)+`<span>${title}</span>`;
-      if(key==='bookmarks'){const b=el('span','nav-badge',String(Object.keys(bookmarks).filter(k=>bookmarks[k]).length));b.dataset.badgeFor='bookmarks';if(b.textContent==='0')b.hidden=true;a.append(b);}
-      if(key==='checklist'){const {done,total}=checklistTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='checklist';if(!total)b.hidden=true;a.append(b);}
-      if(key==='inference'){const {done,total}=inferenceTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='inference';if(!total)b.hidden=true;a.append(b);}
-      a.setAttribute('aria-label',title);
-      group.append(a);
+    group.setAttribute('aria-label',g.label);
+    group.dataset.navGroup=g.id;
+    const isCollapsed=collapsedNavGroups[g.id]===true;
+    if(isCollapsed)group.classList.add('is-collapsed');
+    const toggle=el('button','nav-group-toggle');
+    toggle.type='button';
+    toggle.setAttribute('aria-expanded',String(!isCollapsed));
+    toggle.innerHTML=`<span>${esc(g.label)}</span><span class="nav-group-chevron" aria-hidden="true">${icon('chevron')}</span>`;
+    toggle.onclick=()=>{
+      const collapsed=group.classList.toggle('is-collapsed');
+      toggle.setAttribute('aria-expanded',String(!collapsed));
+      collapsedNavGroups[g.id]=collapsed;
+      save('recall.nav-groups.v1',collapsedNavGroups);
+    };
+    const body=el('div','nav-group-body');
+    for(const sg of g.subgroups){
+      const subgroup=el('div','nav-subgroup');
+      subgroup.append(el('p','nav-subgroup-label',sg.label));
+      const links=el('div','nav-subgroup-links');
+      for(const [key,title] of sg.items){
+        const a=el('a');a.href=url(key);a.dataset.page=key;a.dataset.tooltip=title;
+        a.innerHTML=icon(key==='questions'?'search':key==='checklist'?'check':key)+`<span>${title}</span>`;
+        if(key==='bookmarks'){const b=el('span','nav-badge',String(Object.keys(bookmarks).filter(k=>bookmarks[k]).length));b.dataset.badgeFor='bookmarks';if(b.textContent==='0')b.hidden=true;a.append(b);}
+        if(key==='checklist'){const {done,total}=checklistTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='checklist';if(!total)b.hidden=true;a.append(b);}
+        if(key==='inference'){const {done,total}=inferenceTotals();const b=el('span','nav-badge',`${done}/${total}`);b.dataset.badgeFor='inference';if(!total)b.hidden=true;a.append(b);}
+        a.setAttribute('aria-label',title);
+        links.append(a);
+      }
+      subgroup.append(links);
+      body.append(subgroup);
     }
+    group.append(toggle,body);
     nav.append(group);
   }
   const syncBadges=(animate=false)=>{
@@ -371,7 +413,17 @@
     if(e.key==='Tab'&&document.body.classList.contains('drawer-open')){const controls=[...sidebar.querySelectorAll('a,select,#recall-fs-widget button')];const first=controls[0],last=controls.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}
   });
   let main;
-  const updateNav=view=>nav.querySelectorAll('a').forEach(a=>{if(a.dataset.page===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+  const updateNav=view=>nav.querySelectorAll('a').forEach(a=>{
+    if(a.dataset.page===view){
+      a.setAttribute('aria-current','page');
+      const group=a.closest('.nav-group');
+      if(group&&group.classList.contains('is-collapsed')){
+        group.classList.remove('is-collapsed');
+        const toggle=group.querySelector('.nav-group-toggle');
+        if(toggle)toggle.setAttribute('aria-expanded','true');
+      }
+    }else a.removeAttribute('aria-current');
+  });
   function setGloveStep(root,step){
     const s=Math.max(1,Math.min(6,step));
     root.dataset.step=String(s);
