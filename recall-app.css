@@ -360,8 +360,19 @@ html::-webkit-scrollbar-button,
   text-align: left;
   border-radius: var(--radius-sm);
 }
-.nav-group-toggle:hover {
+/* Outranks the generic .recall-app button reset and shared button styles. */
+.recall-sidebar .nav-group-toggle {
+  min-height: 28px;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--sidebar-muted);
+  box-shadow: none;
+}
+.recall-sidebar .nav-group-toggle:hover {
   color: var(--sidebar-foreground);
+  background: var(--sidebar-accent);
+  transform: none;
 }
 .nav-group-chevron {
   display: inline-flex;
@@ -1090,19 +1101,27 @@ details[open] > summary > .chevron svg { transform: rotate(90deg); }
 .chapter-count { font-size: 12px; color: var(--muted-foreground); font-weight: 500; }
 .chapter-topics { padding: 8px 10px 16px; }
 .chapter-topics > .primary-button { margin-bottom: 12px; }
-.topic-row { border-top: 1px solid var(--border); margin-top: 4px; }
-.topic-row > summary {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  min-height: 40px;
-  list-style: none;
-  padding: 6px 4px;
-  cursor: pointer;
-}
-.topic-row > summary > span:first-child { flex: 1; font-size: 13.5px; font-weight: 500; }
+.topic-group-title { margin: 18px 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted-foreground); }
+.topic-tree { list-style: none; margin: 0; padding: 0; }
+.topic-node { position: relative; }
+/* Child levels: a vertical trunk per parent and an elbow per child. */
+.topic-body > .topic-tree { margin-left: 13px; }
+.topic-body > .topic-tree > .topic-node { padding-left: 16px; }
+.topic-body > .topic-tree > .topic-node::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; border-left: 1px solid var(--border); }
+.topic-body > .topic-tree > .topic-node::after { content: ""; position: absolute; top: 17px; left: 0; width: 12px; border-top: 1px solid var(--border); }
+.topic-body > .topic-tree > .topic-node:last-child::before { bottom: auto; height: 17px; }
+.topic-row > summary, .topic-leaf { display: flex; flex-wrap: wrap; align-items: center; column-gap: 8px; min-height: 34px; padding: 5px 6px; border-radius: var(--radius-sm); }
+.topic-row > summary { list-style: none; cursor: pointer; }
+.topic-row > summary::-webkit-details-marker { display: none; }
+.topic-row > summary:hover { background: var(--accent); }
+.topic-row > summary > .chevron { display: inline-flex; justify-content: center; width: 14px; }
+.topic-row > summary > .chevron svg { width: 14px; height: 14px; }
+.topic-row > summary > .topic-title { flex: 1; min-width: 0; font-size: 13.5px; font-weight: 600; }
 .topic-row > summary small { color: var(--muted-foreground); font-size: 11.5px; }
-.topic-body { padding: 6px 12px 12px; border-left: 2px solid var(--primary-soft); margin: 0 0 8px 4px; }
+.topic-leaf::before { content: ""; width: 5px; height: 5px; margin: 0 4.5px; border-radius: 50%; background: var(--muted-foreground); opacity: 0.55; }
+.topic-leaf > .topic-title { flex: 1; min-width: 0; font-size: 13px; overflow-wrap: anywhere; }
+.topic-leaf > .roadmap-notes { flex-basis: 100%; margin: 0 0 0 22px; }
+.topic-body > .roadmap-notes, .topic-body > .topic-question { margin-left: 22px; }
 .topic-question {
   display: block;
   padding: 7px 8px;
@@ -1124,7 +1143,6 @@ details[open] > summary > .chevron svg { transform: rotate(90deg); }
 .roadmap-notes:empty { display: none; }
 .roadmap-notes pre { white-space: pre; overflow: auto; padding: 12px 14px; background: var(--ui-code-bg); border-radius: var(--radius-sm); border: 1px solid var(--border); }
 .roadmap-notes p { margin: 4px 0; }
-.mapping-note { font-size: 12px; color: var(--warning); padding-top: 12px; }
 
 .page-heading { margin: 0 0 18px; }
 .page-heading h1 { font-size: clamp(20px, 2.4vw, 26px); font-weight: 700; margin: 0 0 4px; }
@@ -1668,6 +1686,37 @@ details[open] > summary > .chevron svg { transform: rotate(90deg); }
 .resources-simple-table td p { margin: 0; color: var(--foreground); font-weight: 500; }
 .resource-table-link { font-size: 12.5px; font-weight: 500; display: inline-flex; align-items: center; color: var(--primary); text-decoration: none; }
 .resource-table-link:hover { text-decoration: underline; }
+.recall-app .resources-table-search, .recall-app .resources-filter { font-size: 13.5px; }
+.recall-app button.notebook-secondary { font-size: 12.5px; font-weight: 500; }
+.resources-simple-table tbody tr:last-child td { border-bottom: 0; }
+.resources-list-wrap th:first-child { width: 78%; }
+.resources-list-wrap td { vertical-align: middle; }
+.resources-list-wrap tbody tr { transition: background-color 140ms ease; }
+.resources-list-wrap tbody tr:hover { background: var(--accent); }
+.resource-view-notes { display: inline-block; margin-top: 4px; font-size: 12.5px; color: var(--muted-foreground); text-underline-offset: 3px; }
+.resource-view-notes:hover { color: var(--foreground); }
+.resources-no-link, .resources-table-count, .resources-note-state { font-size: 12.5px; color: var(--muted-foreground); }
+.resources-table-count { margin: 12px 2px 0; }
+.resources-simple-table .resources-empty { padding: 36px 14px; text-align: center; color: var(--muted-foreground); }
+.resources-original-source { display: inline-block; margin: 0 0 14px; font-size: 13px; font-weight: 500; color: var(--primary); text-underline-offset: 3px; }
+.resource-detail-content { max-width: 80ch; margin: 0 0 18px; font-size: 14px; line-height: 1.65; white-space: pre-line; overflow-wrap: anywhere; }
+.resource-personal-notes { max-width: 80ch; margin-top: 18px; padding: 16px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); }
+.resource-personal-notes label { display: block; margin-bottom: 8px; font-size: 13px; font-weight: 600; }
+.resource-personal-notes textarea { display: block; width: 100%; box-sizing: border-box; margin-bottom: 12px; padding: 10px 12px; border: 1px solid var(--input); border-radius: var(--radius-sm); background: var(--background); color: var(--foreground); resize: vertical; }
+.resources-note-state { margin: 8px 0 0; }
+@media (max-width: 640px) {
+  .resources-toolbar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .resources-toolbar .resources-table-search { grid-column: 1 / -1; }
+  .resources-toolbar .resources-filter { width: 100%; min-width: 0; }
+  .resources-toolbar .resources-filter:nth-of-type(3) { grid-column: 1 / -1; }
+  .resources-list-wrap thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .resources-list-wrap table, .resources-list-wrap tbody, .resources-list-wrap tr, .resources-list-wrap td { display: block; }
+  .resources-list-wrap tr { padding: 12px 14px; border-bottom: 1px solid var(--border); }
+  .resources-list-wrap tbody tr:last-child { border-bottom: 0; }
+  .resources-list-wrap td { padding: 0; border: 0; }
+  .resources-list-wrap td + td { margin-top: 4px; }
+  .resources-list-wrap .resource-table-link { min-height: 32px; }
+}
 
 /* UX Principles Page */
 .ux-principles-grid {
@@ -1701,7 +1750,9 @@ details[open] > summary > .chevron svg { transform: rotate(90deg); }
 
 /* ==================== RESPONSIVE BREAKPOINTS ==================== */
 @media (max-width: 1120px) {
-  .phase-page-layout { grid-template-columns: 1fr; }
+  .phase-page-layout { grid-template-columns: minmax(0, 1fr); }
+  .chapter-row-detail > summary { flex-wrap: wrap; row-gap: 4px; }
+  .chapter-row-detail > summary > strong { flex-basis: 100%; }
   .phase-learning-panel { position: static; }
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .revision-priority-list { grid-template-columns: 1fr; }
@@ -2265,3 +2316,12 @@ body:has(.topic-panel[open]) { overflow: hidden; }
   margin-left: auto;
   color: var(--destructive);
 }
+
+/* Notebook editor: regular-weight field text, aligned notes column, roomier details. */
+.recall-app .notebook-field input, .recall-app .notebook-field select, .recall-app .notebook-field textarea { font-weight: 400; color: var(--foreground); }
+.personal-note-panel { gap: 4px; }
+.personal-note-panel > h3 { margin: 0; font-size: 14px; font-weight: 650; }
+.personal-note-panel > p { margin: 0 0 8px; font-size: 12px; color: var(--muted-foreground); }
+.personal-note-panel > .notebook-field { flex: 1; }
+.personal-note-panel textarea { flex: 1; min-height: 240px; }
+#notebook-content { min-height: 320px; line-height: 1.6; resize: vertical; }
