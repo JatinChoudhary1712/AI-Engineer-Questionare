@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offer Letter Approval Simulation</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 14px; background: #ffffff; color: #0f172a; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; }
+  .wrap { max-width: 560px; margin: 0 auto; display: grid; gap: 10px; }
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .head { padding-bottom: 10px; border-bottom: 1px solid #e2e8f0; }
+  .muted { color: #64748b; }
+  .badge { font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: #ffedd5; color: #9a3412; white-space: nowrap; }
+  .badge.approved { background: #dcfce7; color: #166534; }
+  .badge.rejected { background: #fee2e2; color: #991b1b; }
+  .badge.escalated { background: #ede9fe; color: #5b21b6; }
+  label { display: grid; gap: 5px; font-weight: 600; }
+  input { width: 100%; padding: 8px 14px; border: 1px solid #cbd5e1; border-radius: 999px; font: inherit; color: #0f172a; background: #ffffff; }
+  .checkpoint { background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 10px 12px; line-height: 1.6; min-height: 92px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 8px; }
+  button { border: 1px solid #cbd5e1; background: #ffffff; color: #0f172a; border-radius: 999px; padding: 7px 14px; font: inherit; font-weight: 600; cursor: pointer; }
+  button.primary { background: #0f172a; border-color: #0f172a; color: #ffffff; }
+  button.danger { border-color: #dc2626; color: #b91c1c; }
+  button:disabled, input:disabled { opacity: .45; cursor: default; }
+  #reset { margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="row head">
+    <div><strong>Offer Letter Approval</strong><div class="muted">Recruitment Agent · Simulated workflow</div></div>
+    <span class="badge" id="badge"></span>
+  </div>
+  <div class="row"><span class="muted">Candidate</span><strong>Rahul Sharma</strong></div>
+  <div class="row"><span class="muted">Position</span><strong>AI Engineer</strong></div>
+  <label>Proposed annual salary (₹)<input id="salary" type="number" min="1" step="1000" value="800000"></label>
+  <div class="checkpoint" role="status"><strong id="title"></strong><div>Thread: hiring_1024</div><div id="state"></div></div>
+  <div class="btns">
+    <button id="approve" type="button" class="primary">✓ Approve</button>
+    <button id="reject" type="button" class="danger">Reject</button>
+    <button id="escalate" type="button">Escalate</button>
+    <button id="reset" type="button">Reset</button>
+  </div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const salary = $('salary');
+let status = 'pending', escalated = false;
+const views = {
+  pending: ['Pending review', 'Checkpoint saved', () => 'State: Awaiting RM approval'],
+  escalated: ['Escalated', 'Checkpoint saved', () => 'State: Awaiting senior approver'],
+  approved: ['Approved', 'Workflow resumed', () => 'State: Offer letter issued at ₹' + Number(salary.value).toLocaleString('en-IN') + (salary.value === salary.defaultValue ? '' : ' (edited by approver)')],
+  rejected: ['Rejected', 'Workflow resumed', () => 'State: Offer stopped, sent back for revision']
+};
+function render() {
+  const [label, title, state] = views[status];
+  const closed = status === 'approved' || status === 'rejected';
+  $('badge').textContent = label;
+  $('badge').className = 'badge ' + status;
+  $('title').textContent = title;
+  $('state').textContent = state();
+  salary.disabled = closed;
+  $('approve').disabled = closed || !(Number(salary.value) > 0);
+  $('reject').disabled = closed;
+  $('escalate').disabled = closed || escalated;
+}
+$('approve').addEventListener('click', () => { status = 'approved'; render(); });
+$('reject').addEventListener('click', () => { status = 'rejected'; render(); });
+$('escalate').addEventListener('click', () => { status = 'escalated'; escalated = true; render(); });
+$('reset').addEventListener('click', () => { status = 'pending'; escalated = false; salary.value = salary.defaultValue; render(); });
+salary.addEventListener('input', render);
+render();
+</script>
+</body>
+</html>
