@@ -730,8 +730,9 @@
         const content=el('div','chapter-topics');
         if(cq.length){const a=el('a','primary-button',`Open learning sheet ${c.id} →`);a.href=sheetURL(sheets.find(s=>s.id===c.id));content.append(a);}else content.append(placeholder());
         if(c.lines.filter(l=>l.trim()).length)content.append(notes(c.lines,c.topics.length>0));
-        for(const t of c.topics)content.append(topicRow(c,t));
-        if(c.supplements?.length){content.append(el('p','mapping-note','Sheet topics'));for(const t of c.supplements)content.append(topicRow(c,t));}
+        const group=(title,nodes)=>{if(!nodes?.length)return;const tree=el('ul','topic-tree');for(const t of nodes)tree.append(topicNode(c,t));content.append(el('h3','topic-group-title',title),tree);};
+        group('In the learning sheet',c.supplements);
+        group('Roadmap topics',c.topics);
         chapterDetail.append(content);body.append(chapterDetail);
       }return body;
   }
@@ -759,15 +760,20 @@
     const chapter=params.get('chapter');if(chapter){const target=document.getElementById('chapter-'+chapter);if(target)target.open=true;}
     const topic=params.get('topic');if(topic){const target=document.getElementById('topic-'+topic);if(target){for(let node=target;node&&node!==main;node=node.parentElement)if(node.tagName==='DETAILS')node.open=true;target.scrollIntoView({block:'center'});}}
   }
-  function topicRow(c,t){
-    const tq=nodeQuestions(c,t);const detail=el('details','topic-row');detail.id='topic-'+t.id;
-    const s=el('summary');s.innerHTML=`<span>${esc(t.title)}</span><small>${tq.length?`${tq.length} questions · ${percent(tq)}%`:''}</small>${badge(tq.length)}`;detail.append(s);
+  // Only nodes with children or questions expand; everything else is a plain leaf.
+  function topicNode(c,t){
+    const tq=nodeQuestions(c,t),own=tq.filter(q=>q.topicId===t.id),item=el('li','topic-node');
+    const text=t.lines.length?notes(t.lines,t.points.length>0):null;
+    if(!t.points.length&&!own.length){
+      const leaf=el('div','topic-leaf');leaf.id='topic-'+t.id;leaf.append(el('span','topic-title',t.title));if(text)leaf.append(text);item.append(leaf);return item;
+    }
+    const detail=el('details','topic-row');detail.id='topic-'+t.id;
+    const s=el('summary');s.innerHTML=`<span class="chevron">${icon('chevron')}</span><span class="topic-title">${esc(t.title)}</span>${tq.length?`<small>${tq.length} questions · ${percent(tq)}% reviewed</small>`:''}`;detail.append(s);
     const body=el('div','topic-body');
-    if(t.lines.length)body.append(notes(t.lines,t.points.length>0));
-    if(!tq.length)body.append(placeholder());
-    for(const q of questions.filter(q=>q.topicId===t.id)){const a=el('a','topic-question',q.text);a.href=questionURL(q);body.append(a);}
-    for(const point of t.points)body.append(topicRow(c,point));
-    detail.append(body);return detail;
+    if(text)body.append(text);
+    for(const q of own){const a=el('a','topic-question',q.text);a.href=questionURL(q);body.append(a);}
+    if(t.points.length){const tree=el('ul','topic-tree');for(const point of t.points)tree.append(topicNode(c,point));body.append(tree);}
+    detail.append(body);item.append(detail);return item;
   }
   function overview(){
     const done=countDone(questions),pct=percent(questions);
@@ -883,8 +889,8 @@
   function resourcesPage(params){
     const config=notebookTypes.resources,items=notebookItems('resources'),selected=items.find(item=>item.id===params.get('item'))||(items.length===1?items[0]:null);
     main.classList.add('resources-table-page');
-    const back=el('a','resources-back','← Back to overview');back.href=url('overview');main.append(back);
-    const heading=el('div','resources-page-heading');heading.innerHTML=pageHeading(selected?selected.title:'Saved Resources','Explore your saved resources. Main information on the left, original links on the right.');
+    const inList=selected&&items.length>1;const back=el('a','resources-back',inList?'← All saved resources':'← Back to overview');back.href=url(inList?'resources':'overview');main.append(back);
+    const heading=el('div','resources-page-heading');heading.innerHTML=pageHeading(selected?selected.title:'Saved Resources',selected?[selected.source,selected.type,selected.status].filter(Boolean).join(' · '):'Articles, videos, and topics you saved to explore later.');
     const actions=el('div','resources-page-actions');const add=el('a','primary-button','+ Add resource');add.href=url('resources',{new:'1'});actions.append(add);
     if(selected){const edit=el('a','notebook-secondary','Edit item');edit.href=url('resources',{item:selected.id,edit:'1'});actions.append(edit);const notes=el('button','notebook-secondary','My notes');notes.type='button';notes.setAttribute('aria-expanded','false');notes.setAttribute('aria-controls','resource-personal-notes');notes.onclick=()=>{const panel=document.getElementById('resource-personal-notes');panel.hidden=!panel.hidden;notes.setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden)panel.querySelector('textarea').focus();};actions.append(notes);}
     if(!selected&&items.length){const manage=el('a','notebook-secondary','Manage items');manage.href=url('resources',{edit:'1'});actions.append(manage);}
@@ -904,16 +910,18 @@
     if(groupFilter)toolbar.append(groupFilter);
     const clearBtn=el('button','notebook-secondary resources-filter-clear','Clear');clearBtn.type='button';clearBtn.hidden=true;
     toolbar.append(clearBtn);
-    main.append(toolbar);
+    const detailOnly=selected&&!(Array.isArray(selected.resourceTable)&&selected.resourceTable.length);
+    toolbar.hidden=!!detailOnly;main.append(toolbar);
     if(selected&&externalURL(selected.url)){const source=el('a','resources-original-source','Open original post / source ↗');source.href=externalURL(selected.url);source.target='_blank';source.rel='noopener noreferrer';main.append(source);}
-    const wrap=el('div','resources-simple-table-wrap');wrap.innerHTML='<table class="resources-simple-table"><caption class="sr-only">Saved resources with main information and original links</caption><thead><tr><th scope="col">Main info</th><th scope="col">Link</th></tr></thead><tbody></tbody></table>';main.append(wrap);const count=el('p','resources-table-count');count.setAttribute('role','status');main.append(count);
+    if(selected&&selected.content)main.append(el('div','resource-detail-content',selected.content));
+    const wrap=el('div','resources-simple-table-wrap resources-list-wrap');wrap.hidden=!!detailOnly;wrap.innerHTML='<table class="resources-simple-table"><caption class="sr-only">Saved resources with main information and original links</caption><thead><tr><th scope="col">Resource</th><th scope="col">Link</th></tr></thead><tbody></tbody></table>';main.append(wrap);const count=el('p','resources-table-count');count.setAttribute('role','status');count.hidden=!!detailOnly;main.append(count);
     const draw=()=>{
       const terms=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
       const tVal=typeFilter?typeFilter.value:'',sVal=statusFilter?statusFilter.value:'',gVal=groupFilter?groupFilter.value:'';
       clearBtn.hidden=!(terms.length||tVal||sVal||gVal);
       const found=entries.filter(row=>(!tVal||(row.item.type||config.types[0])===tVal)&&(!sVal||(row.item.status||config.statuses[0])===sVal)&&(!gVal||row.group===gVal)&&terms.every(term=>[row.info,row.group,row.item.title,row.item.type,row.item.status,row.url].join(' ').toLowerCase().includes(term)));
       const body=wrap.querySelector('tbody');body.replaceChildren();
-      for(const resource of found){const row=el('tr'),info=el('td'),linkCell=el('td');info.append(el('small','',resource.group||''),el('p','',resource.info));if(!Array.isArray(resource.item.resourceTable)){const view=el('a','resource-view-notes','View details & notes');view.href=url('resources',{item:resource.item.id});info.append(view);}if(externalURL(resource.url)){const a=el('a','resource-table-link',new URL(resource.url).host+new URL(resource.url).pathname+' ↗');a.href=externalURL(resource.url);a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Open resource: '+resource.info);linkCell.append(a);}else linkCell.append(el('span','resources-no-link','No source link added'));row.append(info,linkCell);body.append(row);}
+      for(const resource of found){const row=el('tr'),info=el('td'),linkCell=el('td');info.append(el('small','',resource.group||''),el('p','',resource.info));if(!Array.isArray(resource.item.resourceTable)){const view=el('a','resource-view-notes','View details & notes');view.href=url('resources',{item:resource.item.id});info.append(view);}if(externalURL(resource.url)){const a=el('a','resource-table-link',new URL(resource.url).hostname.replace(/^www\./,'')+' ↗');a.title=resource.url;a.href=externalURL(resource.url);a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Open resource: '+resource.info);linkCell.append(a);}else linkCell.append(el('span','resources-no-link','No source link added'));row.append(info,linkCell);body.append(row);}
       if(!found.length){const row=el('tr'),cell=el('td','resources-empty',items.length?'No resources match your filters.':'No resources yet. Add your first resource to keep it here.');cell.colSpan=2;row.append(cell);body.append(row);}count.textContent=`${found.length} ${found.length===1?'resource':'resources'}`;
     };
     search.oninput=draw;
@@ -1636,7 +1644,7 @@
   function render(){const params=new URL(location.href).searchParams;let view=params.get('page');if(!view)view=document.body.dataset.page||(document.body.dataset.phase?'roadmap':'overview');if(view!=='phase'&&!navItems.some(([k])=>k===view))view='overview';updateNav(view==='phase'?'roadmap':view);const sectionTitle=view==='phase'?'Roadmap Phase':navItems.find(([k])=>k===view)[1];topbarSection.innerHTML=`<span>Recall</span><small>/</small><span>${esc(sectionTitle)}</span>`;main.replaceChildren();main.classList.remove('resources-table-page','checklist-page','jobs-page','is-entering');void main.offsetWidth;main.classList.add('is-entering');document.title=sectionTitle+' | Recall';
     if(view==='phase')phasePage(params);else if(view==='overview')overview();else if(view==='roadmap'){if(!params.has('phase')&&document.body.dataset.phase)params.set('phase',document.body.dataset.phase);roadmap(params);}else if(view==='projects')projectPage(params);else if(view==='inference')inferencePage();else if(view==='inference-map')inferenceMapPage();else if(view==='checklist')checklistPage();else if(view==='jobs')jobsPage();else if(view==='interview-experience')interviewExperiencePage();else if(view==='digital-avatar')digitalAvatarPage();else if(view==='resources'&&!params.has('new')&&!params.has('edit'))resourcesPage(params);else if(view==='ux'&&!params.has('new')&&!params.has('edit'))uxPage();else if(notebookTypes[view])notebookPage(view,params);else collection(view);
   }
-  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const dest=new URL(a.href);if(dest.origin===home.origin&&dest.pathname===home.pathname&&dest.searchParams.has('page')){e.preventDefault();history.pushState({},'',dest);closeDrawer();results.hidden=true;render();if(!dest.searchParams.has('topic')&&!dest.searchParams.has('project'))window.scrollTo(0,0);main.focus({preventScroll:true});}});
+  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;const dest=new URL(a.href);if(dest.origin===home.origin&&dest.pathname===home.pathname&&dest.searchParams.has('page')&&(location.protocol!=='file:'||location.pathname===dest.pathname)){e.preventDefault();history.pushState({},'',dest);closeDrawer();results.hidden=true;render();if(!dest.searchParams.has('topic')&&!dest.searchParams.has('project'))window.scrollTo(0,0);main.focus({preventScroll:true});}});
   window.addEventListener('popstate',render);
   window.addEventListener('storage',e=>{if(e.key===notebookKey){notebookEntries=load(notebookKey,{});if(!Object.keys(notebookTypes).includes(new URL(location.href).searchParams.get('page')))render();return;}if(e.key===null||['recall.reviewed.v1','recall.bookmarks.v1','recall.projects.v1','recall.checklist.v1'].includes(e.key)){reviewed=loadProgress('recall.reviewed.v1');bookmarks=loadProgress('recall.bookmarks.v1');projects=load('recall.projects.v1',{});checklistDone=load('recall.checklist.v1',{});if(e.key===null){notebookEntries=load(notebookKey,{});notebookDrafts=load(draftKey,{});}syncBadges(false);render();}});
   render();
