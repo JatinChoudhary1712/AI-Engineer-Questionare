@@ -1,0 +1,12 @@
+[33m60d26c5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m chore: refresh asset versions on resources page
+[33m96767c1[m chore: refresh asset versions on phase page
+[33mbed6d8d[m chore: refresh asset versions on home page
+[33mfd735fb[m feat: collapsible topic tree and resources page updates
+[33mfb180f6[m style: improve topic tree, resources and notebook layout
+[33m5102e54[m docs(9.5): answer all production agent questions
+[33m40c6333[m feat(9.5): add task dependency simulation
+[33m1440405[m feat(9.5): add crash recovery simulation
+[33m6a97739[m docs(9.4): answer all multi-agent questions
+[33m8aed24f[m feat(9.4): add human approval simulation
+[33m09c06ed[m feat(9.4): add task coordination simulation
+[33m5a0122c[m feat(9.4): add LangGraph workflow animation

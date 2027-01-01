@@ -133,54 +133,54 @@
 
 :root[data-theme="eye"] {
   color-scheme: light;
-  --background: #f5eedc;
-  --background-subtle: #efe6d0;
-  --foreground: #2c251d;
-  --card: #f8f2e4;
-  --card-foreground: #2c251d;
-  --popover: #f8f2e4;
-  --popover-foreground: #2c251d;
-  --primary: #b91c1c;
-  --primary-hover: #991b1b;
-  --primary-foreground: #fffaf0;
-  --primary-soft: rgba(185, 28, 28, 0.12);
-  --secondary: #e9dec4;
-  --secondary-foreground: #2c251d;
-  --muted: #e9dec4;
-  --muted-foreground: #6b5d4d;
-  --accent: #e5d8bc;
-  --accent-foreground: #2c251d;
-  --destructive: #c93b3b;
-  --destructive-foreground: #fffaf0;
-  --destructive-soft: rgba(201, 59, 59, 0.12);
-  --border: #dcd0b4;
-  --border-strong: #c8b996;
-  --input: #dcd0b4;
-  --ring: #b91c1c;
-  --sidebar: #efe6d0;
-  --sidebar-foreground: #2c251d;
-  --sidebar-muted: #6b5d4d;
-  --sidebar-border: #dcd0b4;
-  --sidebar-accent: #e5d8bc;
-  --sidebar-accent-foreground: #2c251d;
-  --success: #2e6f40;
-  --success-soft: #e3ecd8;
-  --success-border: #b4cca0;
-  --warning: #9a5b13;
-  --warning-soft: #f6e7c1;
-  --warning-border: #dfc27d;
+  --background: #e6e6e3;
+  --background-subtle: #e0e0dd;
+  --foreground: #37383a;
+  --card: #ededea;
+  --card-foreground: #37383a;
+  --popover: #ededea;
+  --popover-foreground: #37383a;
+  --primary: #4a6785;
+  --primary-hover: #3b546e;
+  --primary-foreground: #f5f5f3;
+  --primary-soft: rgba(74, 103, 133, 0.14);
+  --secondary: #dadad7;
+  --secondary-foreground: #37383a;
+  --muted: #dadad7;
+  --muted-foreground: #5d5e61;
+  --accent: #d3dae2;
+  --accent-foreground: #37383a;
+  --destructive: #a4524a;
+  --destructive-foreground: #f5f5f3;
+  --destructive-soft: rgba(164, 82, 74, 0.12);
+  --border: #d0d0cd;
+  --border-strong: #bababa;
+  --input: #d0d0cd;
+  --ring: #4a6785;
+  --sidebar: #e0e0dd;
+  --sidebar-foreground: #37383a;
+  --sidebar-muted: #5d5e61;
+  --sidebar-border: #d0d0cd;
+  --sidebar-accent: #d3dae2;
+  --sidebar-accent-foreground: #37383a;
+  --success: #3f6b46;
+  --success-soft: #dbe3d0;
+  --success-border: #aebf9f;
+  --warning: #80602a;
+  --warning-soft: #e9dfc2;
+  --warning-border: #cdb884;
   --shadow-xs: 0 1px 2px 0 rgb(44 37 29 / 0.05);
   --shadow-sm: 0 1px 3px 0 rgb(44 37 29 / 0.07), 0 1px 2px -1px rgb(44 37 29 / 0.05);
   --shadow-md: 0 4px 12px -2px rgb(44 37 29 / 0.09), 0 2px 4px -2px rgb(44 37 29 / 0.05);
   --shadow-lg: 0 16px 38px -8px rgb(44 37 29 / 0.14), 0 4px 12px -4px rgb(44 37 29 / 0.07);
 
-  --ui-answer: #3b3228;
-  --ui-code-bg: #e7dbc0;
-  --ui-code-ink: #2c251d;
-  --ui-control: #8b7b66;
-  --lavender: rgba(185, 28, 28, 0.08);
-  --lavender-border: #e5b4b4;
-  --lavender-ink: #991b1b;
+  --ui-answer: #424346;
+  --ui-code-bg: #dbdbd8;
+  --ui-code-ink: #37383a;
+  --ui-control: #7c7d80;
+  --lavender: rgba(74, 103, 133, 0.09);
+  --lavender-border: #b4c1cf;
+  --lavender-ink: #3b546e;
 }
 
 body.recall-app {
@@ -2325,3 +2325,7 @@ body:has(.topic-panel[open]) { overflow: hidden; }
 .personal-note-panel > .notebook-field { flex: 1; }
 .personal-note-panel textarea { flex: 1; min-height: 240px; }
 #notebook-content { min-height: 320px; line-height: 1.6; resize: vertical; }
+
+/* Eye theme: tone down the white diagram cards and animations inside answers. */
+:root[data-theme="eye"] .answer div[style*="background:#ffffff"],
+:root[data-theme="eye"] .answer iframe { filter: sepia(0.22) brightness(0.94) saturate(0.85); }
