@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task Coordination Simulation</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 14px; background: #ffffff; color: #0f172a; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; }
+  .wrap { max-width: 560px; margin: 0 auto; display: grid; gap: 10px; }
+  h1 { margin: 0; font-size: 15px; }
+  p { margin: 0; color: #64748b; }
+  .box { border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px 12px; background: #f8fafc; }
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 700; }
+  .tasks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .task { text-align: center; display: grid; gap: 6px; justify-items: center; font-weight: 700; padding: 10px 6px; }
+  .badge { font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: #e2e8f0; color: #475569; }
+  .done .badge, .badge.ok { background: #dcfce7; color: #166534; }
+  .task.done { border-color: #16a34a; }
+  button { width: 100%; border: 1px solid #cbd5e1; background: #ffffff; color: #0f172a; border-radius: 999px; padding: 7px 10px; font-weight: 600; font-size: 12.5px; cursor: pointer; }
+  button:disabled { opacity: .45; cursor: default; }
+  .track { height: 5px; margin: 8px 0; border-radius: 99px; background: #e2e8f0; overflow: hidden; }
+  .fill { height: 100%; width: 0; background: #16a34a; transition: width 200ms ease; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Interactive task coordination</h1>
+  <p>Complete all three independent tasks to unlock result aggregation.</p>
+  <div class="box row"><span>Supervisor Agent</span><span class="badge ok">Delegated</span></div>
+  <div class="tasks" id="tasks"></div>
+  <div class="box">
+    <div class="row"><span>Tasks completed</span><span id="count"></span></div>
+    <div class="track"><div class="fill" id="fill"></div></div>
+    <div role="status"><strong id="title"></strong><p id="message"></p></div>
+  </div>
+  <button id="reset" type="button">Reset simulation</button>
+</div>
+<script>
+const names = ['Research', 'Analysis', 'Validation'];
+const done = new Set();
+const tasks = document.getElementById('tasks');
+const cards = names.map(name => {
+  const card = document.createElement('div');
+  card.innerHTML = '<span>' + name + '</span><span class="badge"></span><button type="button">Complete</button>';
+  card.querySelector('button').addEventListener('click', () => { done.add(name); render(); });
+  tasks.append(card);
+  return card;
+});
+function render() {
+  cards.forEach((card, i) => {
+    const complete = done.has(names[i]);
+    card.className = 'box task' + (complete ? ' done' : '');
+    card.querySelector('.badge').textContent = complete ? 'Completed' : 'Pending';
+    card.querySelector('button').disabled = complete;
+  });
+  const ready = done.size === names.length;
+  document.getElementById('count').textContent = done.size + '/' + names.length;
+  document.getElementById('fill').style.width = (done.size / names.length * 100) + '%';
+  document.getElementById('title').textContent = ready ? '\u2713 Result Aggregation' : 'Result Aggregation (locked)';
+  document.getElementById('message').textContent = ready ? 'All results available. Final output generated.' : 'Waiting for the remaining tasks.';
+}
+document.getElementById('reset').addEventListener('click', () => { done.clear(); render(); });
+render();
+</script>
+</body>
+</html>
