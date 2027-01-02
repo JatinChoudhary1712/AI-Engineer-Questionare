@@ -13,6 +13,7 @@
   const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const paths = {
     brain:'M12 18V5a3 3 0 0 0-5.8-1A4 4 0 0 0 3 11a4 4 0 0 0 2 7 4 4 0 0 0 7 2M12 5a3 3 0 0 1 5.8-1A4 4 0 0 1 21 11a4 4 0 0 1-2 7 4 4 0 0 1-7 2M8 6v3H5m14 0h-3V6M5 14h3v4m8 0v-4h3',
+    quiz:'M9 11l3 3 8-8M20 12v8H4V4h11',
     overview:'m3 10 9-7 9 7v11H3V10m6 11v-8h6v8',
     roadmap:'m12 3 10 6-10 6L2 9l10-6M2 13l10 6 10-6M2 17l10 6 10-6',
     search:'M21 21l-5-5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0',
@@ -50,7 +51,7 @@
     if (!qsByTopic.has(q.topicId)) qsByTopic.set(q.topicId, []);
     qsByTopic.get(q.topicId).push(q);
   }
-  const url = (view, extra={}) => {const separate=view==='phase'||(view==='resources'&&!extra.new&&!extra.edit);const u=separate?new URL(view==='phase'?'phase.html':'resources.html',root):new URL(home);if(!separate)u.searchParams.set('page',view);for(const [k,v] of Object.entries(extra))u.searchParams.set(k,v);return u.href;};
+  const url = (view, extra={}) => {if(view==='quiz')return new URL('quiz.html',root).href;const separate=view==='phase'||(view==='resources'&&!extra.new&&!extra.edit);const u=separate?new URL(view==='phase'?'phase.html':'resources.html',root):new URL(home);if(!separate)u.searchParams.set('page',view);for(const [k,v] of Object.entries(extra))u.searchParams.set(k,v);return u.href;};
   const questionURL = q => new URL((sheetById.get(q.chapterId)?.href||'')+'?view=reading#'+q.id,root).href;
   const sheetURL = s => new URL(s.href+'?view=reading',root).href;
   const load = (key,fallback) => {try {const value=JSON.parse(localStorage.getItem(key));return value&&typeof value==='object'&&!Array.isArray(value)?value:fallback;} catch{return fallback;}};
@@ -248,7 +249,7 @@
   const nav=el('nav','product-nav');nav.setAttribute('aria-label','Main navigation');
   const navGroups=[
     {id:'study',label:'Study',subgroups:[
-      {label:'Core',items:[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank']]},
+      {label:'Core',items:[['overview','Overview'],['roadmap','Roadmap'],['questions','Question Bank'],['quiz','MCQ Quiz']]},
       {label:'Review & Progress',items:[['revision','Revision'],['bookmarks','Bookmarks'],['checklist','Checklist']]}
     ]},
     {id:'build',label:'Build & Systems',subgroups:[
@@ -1225,6 +1226,8 @@
           sectionName.textContent=sec.title;
           topicName.textContent=itemText;
           setPanelExpanded(false);
+          panel.querySelector('.topic-panel-answer').innerHTML=window.RECALL_CHECKLIST_ANSWERS?.[key]||'<p class="cl-empty">Answer coming soon.</p>';
+          panel.scrollTop=0;
           panel.showModal();
         };
         label.append(cb,open);

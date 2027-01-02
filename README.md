@@ -8,13 +8,13 @@ CSS,HTML JavaScript,Python
 
 ## Getting started
 
-Serve the static site locally:
+Needs Node.js 18 or newer.
 
-```bash
-python3 -m http.server 8080
-```
+1. Copy `.env.example` to `.env` and set `OPENAI_API_KEY`.
+2. Run `node server.js`.
+3. Open `http://localhost:8080` (quiz: `http://localhost:8080/quiz.html`).
 
-Open `http://localhost:8080`.
+Without the quiz, any static server (`python -m http.server 8080`) still works.
 
 ## Repository contents
 

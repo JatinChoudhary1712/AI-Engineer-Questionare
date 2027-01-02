@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz | Recall</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&amp;display=swap" rel="stylesheet">
+  <script src="theme.js?v=47cf0f1673be"></script>
+  <link rel="stylesheet" href="study-ui.css">
+  <link rel="stylesheet" href="recall-app.css?v=20270102-diagram">
+  <link rel="stylesheet" href="quiz.css">
+  <script src="roadmap-data.js?v=7526806bc8dc" defer></script>
+  <script src="quiz.js" defer></script>
+</head>
+<body class="quiz-page">
+  <main class="quiz">
+    <a class="quiz-back" href="index.html">&larr; Back to Recall</a>
+    <h1>MCQ Quiz</h1>
+    <p class="quiz-sub">Phase aur sub-phase select karo, questions AI banayega.</p>
+
+    <form id="setup" class="quiz-card">
+      <label>Phase<select id="phase"></select></label>
+      <label>Sub-phase<select id="chapter"></select></label>
+      <div class="quiz-row">
+        <label>Questions<select id="count"><option>5</option><option selected>10</option><option>15</option><option>20</option></select></label>
+        <label>Difficulty<select id="difficulty"><option value="easy">Easy</option><option value="medium" selected>Medium</option><option value="hard">Hard</option></select></label>
+        <label>Explanation<select id="language"><option value="hinglish">Hinglish</option><option value="english">English</option></select></label>
+      </div>
+      <button id="generate" class="quiz-button" type="submit">Generate quiz</button>
+    </form>
+
+    <p id="status" class="quiz-status" role="status" hidden></p>
+    <section id="result" aria-live="polite"></section>
+  </main>
+</body>
+</html>

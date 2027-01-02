@@ -32,6 +32,7 @@ window.RECALL_CHECKLIST = [
       'Prompt Engineering',
       'System Prompts',
       'Few-shot Prompting',
+      "DSPy (Program, Don't Prompt)",
       'Structured Outputs',
       'Prompt Caching',
       'Cache-friendly Prompt Order',
@@ -50,6 +51,11 @@ window.RECALL_CHECKLIST = [
       'QLoRA',
       'Quantization',
       'Distillation'
+    ],
+    readings: [
+      { title: 'DSPy official docs', url: 'https://dspy.ai/current/', note: 'Program, don\'t prompt: signatures, modules and optimizers.' },
+      { title: 'DSPy: your first program', url: 'https://dspy.ai/current/getting-started/first-program/', note: 'Start here to write and run a first DSPy program.' },
+      { title: 'DSPy tutorials', url: 'https://dspy.ai/current/tutorials/', note: 'Worked examples including RAG and agents.' }
     ]
   },
   {
