@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bias–Variance: clickable diagrams</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fafafa; color: #09090b; font: 15px/1.6 Inter, system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 900px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 0 0 10px; }
+  .muted { color: #71717a; font-size: 13px; }
+  section { background: #fff; border: 1px solid #e4e4e7; border-radius: 12px; padding: 18px; margin-top: 20px; }
+  section:focus { outline: 2px solid #a1a1aa; outline-offset: 2px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; align-items: center; }
+  button, input[type=text] { font: inherit; font-size: 13px; border: 1px solid #d4d4d8; border-radius: 8px; padding: 6px 12px; background: #fff; color: #09090b; }
+  button { cursor: pointer; }
+  button:hover, button.on { background: #f4f4f5; }
+  input[type=text] { min-width: 0; flex: 1 1 180px; }
+  input[type=range] { width: 100%; accent-color: #18181b; }
+  .say { background: #f4f4f5; border: 1px solid #e4e4e7; border-radius: 8px; padding: 10px 12px; margin: 10px 0 0; }
+  .grid { display: grid; gap: 10px; }
+  .three { grid-template-columns: repeat(3, 1fr); }
+  .four { grid-template-columns: repeat(4, 1fr); }
+  .two { grid-template-columns: 3fr 2fr; }
+  .card { border: 1px solid #e4e4e7; border-radius: 10px; padding: 8px; text-align: center; font-size: 13px; font-weight: 600; min-width: 0; }
+  .card.big { grid-column: 1 / -1; max-width: 420px; width: 100%; justify-self: center; }
+  svg { display: block; width: 100%; height: auto; touch-action: none; }
+  text { font: 12px Inter, system-ui, sans-serif; fill: #71717a; }
+  .tap { cursor: pointer; }
+  .bars div { display: grid; grid-template-columns: 80px 1fr 60px; gap: 8px; align-items: center; font-size: 13px; }
+  .bars i { display: block; height: 12px; background: #18181b; border-radius: 4px; }
+  @media (max-width: 640px) { .three, .two { grid-template-columns: 1fr; } .four { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Bias–Variance: clickable diagrams</h1>
+  <div class="muted">Nothing moves until you click, drag or type a command. Type in the box under a diagram and press Enter. Arrow keys and Space work on the diagram you last clicked.</div>
+
+  <section id="s1" tabindex="0">
+    <h2>1. Bias and variance</h2>
+    <details class="muted"><summary title="What this diagram shows">ⓘ What this diagram shows</summary>Why a straight line is too simple (bias), and why a curve through every dot changes a lot with new data (variance).</details>
+    <div class="grid three" id="p1"></div>
+    <div class="row"><button data-cmd="try line">Try another line</button><button data-cmd="draw curves">Draw curves</button><button data-cmd="new data">New data</button><button data-cmd="show error">Show error</button><button data-cmd="reset">Reset</button></div>
+    <div class="row"><input type="text" placeholder="try line · draw curves · new data · show error · reset" aria-label="Command for diagram 1"></div>
+    <div class="say" aria-live="polite"></div>
+  </section>
+
+  <section id="s2" tabindex="0">
+    <h2>2. Dartboards</h2>
+    <details class="muted"><summary title="What this diagram shows">ⓘ What this diagram shows</summary>The difference between bias (dots far from the centre) and variance (dots far from each other).</details>
+    <div class="muted">Centre = correct answer. Each dot = one model trained on new data.</div>
+    <div class="grid four" id="p2" style="margin-top:10px"></div>
+    <div class="row"><button data-cmd="train">Train one model</button><button data-cmd="train 5">Train 5</button><button data-cmd="explain overfitting">Explain overfitting</button><button data-cmd="explain underfitting">Explain underfitting</button><button data-cmd="reset">Reset</button></div>
+    <div class="row"><input type="text" placeholder="train · train 5 · explain overfitting · explain underfitting · reset" aria-label="Command for diagram 2"></div>
+    <div class="say" aria-live="polite"></div>
+  </section>
+
+  <section id="s3" tabindex="0">
+    <h2>3. The tradeoff</h2>
+    <details class="muted"><summary title="What this diagram shows">ⓘ What this diagram shows</summary>How bias falls and variance rises as a model gets more complex, and where total error is lowest.</details>
+    <div class="grid two">
+      <div class="card"><svg id="g3" viewBox="0 0 460 260" role="img" aria-label="Error curves against model complexity"></svg></div>
+      <div class="card">What the model draws<svg id="f3" viewBox="0 0 260 200" role="img" aria-label="Model fit at the chosen complexity"></svg></div>
+    </div>
+    <input type="range" id="r3" min="0" max="100" value="0" aria-label="Model complexity">
+    <div class="row"><button data-curve="bias">Bias²</button><button data-curve="vari">Variance</button><button data-curve="total">Total error</button><button data-curve="noise">Noise</button></div>
+    <div class="row"><button data-cmd="simple">Simple</button><button data-cmd="best">Best</button><button data-cmd="complex">Complex</button><button data-cmd="play">Play</button><button data-cmd="pause">Pause</button><button data-cmd="reset">Reset</button></div>
+    <div class="row"><input type="text" placeholder="simple · best · complex · play · pause · reset" aria-label="Command for diagram 3"></div>
+    <div class="say" aria-live="polite"></div>
+    <div class="muted">Example shape, not real data.</div>
+  </section>
+
+  <section id="s4" tabindex="0">
+    <h2>4. Regularization (λ)</h2>
+    <details class="muted"><summary title="What this diagram shows">ⓘ What this diagram shows</summary>How lambda changes the curve from too wiggly to too flat, and what that does to bias and variance.</details>
+    <div class="card"><svg id="g4" viewBox="0 0 520 250" role="img" aria-label="Fitted curve for the chosen lambda"></svg></div>
+    <input type="range" id="r4" min="0" max="100" value="0" aria-label="Lambda">
+    <div class="bars"><div><span>Bias²</span><span><i id="bb"></i></span><span id="bn"></span></div><div><span>Variance</span><span><i id="vb"></i></span><span id="vn"></span></div></div>
+    <div class="row"><button data-cmd="lambda 0">λ = 0</button><button data-cmd="just right">Just right</button><button data-cmd="lambda max">λ max</button><button data-cmd="add data">Add new data</button><button data-cmd="reset">Reset</button></div>
+    <div class="row"><input type="text" placeholder="lambda 0 · just right · lambda max · add data · reset" aria-label="Command for diagram 4"></div>
+    <div class="say" aria-live="polite"></div>
+    <div class="muted">Dashed line = the true pattern (normally hidden from the model). Solid dots = training data.</div>
+  </section>
+</main>
+
+<script>
+'use strict';
+const $ = (q, el = document) => el.querySelector(q);
+const NS = 'http://www.w3.org/2000/svg';
+const add = (parent, tag, attrs = {}, text) => {
+  const node = document.createElementNS(NS, tag);
+  for (const k in attrs) node.setAttribute(k, attrs[k]);
+  if (text !== undefined) node.textContent = text;
+  parent.appendChild(node);
+  return node;
+};
+const rng = seed => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const gauss = r => Math.sqrt(-2 * Math.log(r())) * Math.cos(2 * Math.PI * r());
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+
+// Solve A·w = b (small systems, Gaussian elimination with pivoting).
+function solve(A, b) {
+  const n = b.length, M = A.map((row, i) => [...row, b[i]]);
+  for (let c = 0; c < n; c++) {
+    let p = c;
+    for (let r = c + 1; r < n; r++) if (Math.abs(M[r][c]) > Math.abs(M[p][c])) p = r;
+    [M[c], M[p]] = [M[p], M[c]];
+    for (let r = c + 1; r < n; r++) {
+      const f = M[r][c] / M[c][c];
+      for (let k = c; k <= n; k++) M[r][k] -= f * M[c][k];
+    }
+  }
+  const w = Array(n).fill(0);
+  for (let r = n - 1; r >= 0; r--) {
+    let s = M[r][n];
+    for (let k = r + 1; k < n; k++) s -= M[r][k] * w[k];
+    w[r] = s / M[r][r];
+  }
+  return w;
+}
+// Ridge regression on polynomial features of x in [0,1]. The intercept is not penalised.
+function polyFit(xs, ys, degree, lambda) {
+  const feats = x => Array.from({ length: degree + 1 }, (_, d) => (2 * x - 1) ** d);
+  const F = xs.map(feats);
+  const A = feats(0).map((_, i) => feats(0).map((__, j) => F.reduce((s, f) => s + f[i] * f[j], 0) + (i === j && i ? lambda : 0)));
+  const b = feats(0).map((_, i) => F.reduce((s, f, k) => s + f[i] * ys[k], 0));
+  const w = solve(A, b);
+  return x => feats(x).reduce((s, f, i) => s + f * w[i], 0);
+}
+// A smooth curve that passes through every dot.
+function through(xs, ys) {
+  return x => {
+    let i = 0;
+    while (i < xs.length - 2 && x > xs[i + 1]) i++;
+    const slope = k => { const a = Math.max(0, k - 1), b = Math.min(xs.length - 1, k + 1); return (ys[b] - ys[a]) / (xs[b] - xs[a]); };
+    const h = xs[i + 1] - xs[i], t = (x - xs[i]) / h, t2 = t * t, t3 = t2 * t;
+    return (2 * t3 - 3 * t2 + 1) * ys[i] + (t3 - 2 * t2 + t) * h * slope(i) + (-2 * t3 + 3 * t2) * ys[i + 1] + (t3 - t2) * h * slope(i + 1);
+  };
+}
+const pathOf = (fn, X, Y, from = 0, to = 1) => Array.from({ length: 101 }, (_, i) => {
+  const x = from + (to - from) * i / 100;
+  return (i ? 'L' : 'M') + X(x).toFixed(1) + ' ' + Y(fn(x)).toFixed(1);
+}).join('');
+
+// One command router for every diagram: buttons, the text box and keys all go through it.
+function wire(id, run, keys = {}) {
+  const section = $(id), say = $('.say', section), input = $('input[type=text]', section);
+  const tell = msg => { say.textContent = msg; };
+  const command = text => {
+    const c = text.trim().toLowerCase().replace(/\s+/g, ' ');
+    if (c && run(c, tell) === false) tell(`I do not know "${c}". Commands: ${input.placeholder}`);
+  };
+  section.addEventListener('click', e => { const b = e.target.closest('button[data-cmd]'); if (b) command(b.dataset.cmd); });
+  input.addEventListener('keydown', e => { if (e.key === 'Enter') { command(input.value); input.value = ''; } });
+  section.addEventListener('keydown', e => {
+    if (e.target.matches('input, button') || !keys[e.key]) return;
+    e.preventDefault(); command(keys[e.key]);
+  });
+  return tell;
+}
+
+/* ---------- 1. Bias and variance ---------- */
+(() => {
+  const xs = [0, 1, 2, 3, 4, 5, 6].map(i => i / 6);
+  const hill = x => 20 + 60 * Math.sin(Math.PI * x);
+  const X = x => 14 + x * 232, Y = y => 170 - y * 1.6;
+  const firstYs = [18, 46, 76, 84, 66, 56, 22];
+  let r, ys, line, drawn, showErr, old, tries;
+  const host = $('#p1');
+  const panels = ['High bias', 'Good fit', 'High variance'].map(name => {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.textContent = name;
+    const svg = add(card, 'svg', { viewBox: '0 0 260 200', role: 'img', 'aria-label': name });
+    host.appendChild(card);
+    return svg;
+  });
+  const fits = data => [polyFit(xs, data, 1, 0), polyFit(xs, data, 2, 0), through(xs, data)];
+  const mse = fn => xs.reduce((s, x, i) => s + (ys[i] - fn(x)) ** 2, 0) / xs.length;
+  const lineFn = x => line[0] + (line[1] - line[0]) * x;
+  let tell;
+
+  function reset() {
+    r = rng(7); ys = [...firstYs]; tries = 0; drawn = false; showErr = false; old = [];
+    const mean = ys.reduce((a, b) => a + b) / ys.length;
+    line = [mean, mean];
+  }
+  function draw() {
+    const now = [lineFn, ...fits(ys).slice(1)];
+    panels.forEach((svg, p) => {
+      svg.replaceChildren();
+      if (p && !drawn) { add(svg, 'text', { x: 130, y: 192, 'text-anchor': 'middle' }, 'click "Draw curves"'); }
+      old.forEach(o => { if (!p || drawn) add(svg, 'path', { d: pathOf(o[p], X, Y), fill: 'none', stroke: '#d4d4d8' }); });
+      if (!p || drawn) {
+        if (showErr) xs.forEach((x, i) => add(svg, 'path', { d: `M${X(x)} ${Y(ys[i])}V${Y(now[p](x))}`, stroke: '#ef4444', 'stroke-dasharray': '3 3' }));
+        add(svg, 'path', { d: pathOf(now[p], X, Y), fill: 'none', stroke: '#18181b', 'stroke-width': 2 });
+        if (showErr) add(svg, 'text', { x: 130, y: 192, 'text-anchor': 'middle' }, 'error: ' + Math.round(mse(now[p])));
+      }
+      xs.forEach((x, i) => {
+        const dot = add(svg, 'circle', { cx: X(x), cy: Y(ys[i]), r: 6, fill: '#a1a1aa', class: 'tap' });
+        dot.addEventListener('click', () => {
+          const gap = Math.round(ys[i] - now[p](x));
+          if (p && !drawn) return tell('Draw the curves first.');
+          tell(Math.abs(gap) < 1 ? `Dot ${i + 1}: this curve passes through it, so its error is 0.` : `Dot ${i + 1} is ${Math.abs(gap)} ${gap > 0 ? 'above' : 'below'} the line. That gap is its error.`);
+        });
+      });
+      if (!p) [0, 1].forEach(end => {
+        const h = add(svg, 'circle', { cx: X(end), cy: Y(line[end]), r: 9, fill: '#fff', stroke: '#18181b', 'stroke-width': 2, class: 'tap' });
+        h.addEventListener('pointerdown', e => {
+          e.preventDefault(); showErr = true;
+          const move = ev => {
+            const box = svg.getBoundingClientRect();
+            line[end] = clamp((170 - (ev.clientY - box.top) * 200 / box.height) / 1.6, 0, 100);
+            draw(); report();
+          };
+          const up = () => { removeEventListener('pointermove', move); removeEventListener('pointerup', up); };
+          addEventListener('pointermove', move); addEventListener('pointerup', up);
+        });
+      });
+    });
+  }
+  function report() {
+    tell(`Your line's error is ${Math.round(mse(lineFn))}. The best any straight line can do here is ${Math.round(mse(fits(ys)[0]))}. It never gets close to 0: that is bias.`);
+  }
+  tell = wire('#s1', c => {
+    if (c === 'try line') { const tilt = (r() - .5) * 60, mid = 35 + r() * 40; line = [mid - tilt / 2, mid + tilt / 2]; showErr = true; draw(); report(); }
+    else if (c === 'draw curves') { drawn = true; draw(); tell('The smooth curve follows the shape. The wiggly curve touches every dot.'); }
+    else if (c === 'new data') {
+      const [a, b] = line; // copy the values so the grey line stays where it was
+      old = [[x => a + (b - a) * x, ...fits(ys).slice(1)]];
+      ys = firstYs.map((_, i) => clamp(hill(xs[i]) + gauss(r) * 9, 4, 96));
+      const best = fits(ys)[0]; line = [best(0), best(1)]; drawn = true; tries++;
+      draw(); tell(`New data ${tries}. Grey = before. Press it a few times: the wiggly curve usually changes the most. More change = more variance.`);
+    }
+    else if (c === 'show error') { showErr = !showErr; draw(); tell(showErr ? 'Red dashes are errors: the gap between each dot and the line.' : 'Errors hidden.'); }
+    else if (c === 'reset') { reset(); draw(); tell('Drag the two white circles to tilt the straight line.'); }
+    else return false;
+  });
+  reset(); draw(); tell('Drag the two white circles to tilt the straight line.');
+})();
+
+/* ---------- 2. Dartboards ---------- */
+(() => {
+  const kinds = [
+    { name: 'Low bias, low variance', bias: [0, 0], sd: 5, note: 'Low bias, low variance: close to the centre every time. This is what we want.' },
+    { name: 'Low bias, high variance', bias: [0, 0], sd: 27, note: 'Overfitting usually looks like this: right on average, but each model is very different.' },
+    { name: 'High bias, low variance', bias: [34, -30], sd: 5, note: 'Underfitting usually looks like this: the models agree with each other, but they are all wrong in the same direction.' },
+    { name: 'High bias, high variance', bias: [28, -26], sd: 25, note: 'High bias, high variance: off centre and scattered. The worst case.' }
+  ];
+  let r, shots, tell;
+  const boards = kinds.map((k, n) => {
+    const card = document.createElement('div');
+    card.className = 'card tap';
+    card.textContent = k.name;
+    const svg = add(card, 'svg', { viewBox: '-100 -100 200 200', role: 'img', 'aria-label': k.name });
+    card.addEventListener('click', e => {
+      if (e.target.dataset.dist) return tell(`This model missed the correct answer by ${e.target.dataset.dist} units.`);
+      const was = card.classList.contains('big');
+      boards.forEach(b => b.card.classList.remove('big'));
+      card.classList.toggle('big', !was);
+      tell(was ? 'Click "Train one model" to add a dot to every board.' : k.note);
+    });
+    $('#p2').appendChild(card);
+    return { card, svg };
+  });
+  function draw() {
+    boards.forEach(({ svg }, n) => {
+      svg.replaceChildren();
+      [90, 60, 30].forEach(q => add(svg, 'circle', { r: q, fill: 'none', stroke: '#e4e4e7' }));
+      add(svg, 'circle', { r: 9, fill: '#f4f4f5', stroke: '#d4d4d8' });
+      shots[n].forEach(([x, y]) => add(svg, 'circle', { cx: x, cy: y, r: 4.5, fill: '#18181b', 'data-dist': Math.max(1, Math.round(Math.hypot(x, y))) }));
+      if (shots[n].length >= 5) {
+        const [mx, my] = [0, 1].map(i => shots[n].reduce((s, p) => s + p[i], 0) / shots[n].length);
+        add(svg, 'path', { d: `M${mx - 9} ${my - 9}L${mx + 9} ${my + 9}M${mx + 9} ${my - 9}L${mx - 9} ${my + 9}`, stroke: '#ef4444', 'stroke-width': 3 });
+      }
+    });
+  }
+  function train(times) {
+    for (let t = 0; t < times; t++) kinds.forEach((k, n) => {
+      if (shots[n].length >= 40) return;
+      let x = k.bias[0] + gauss(r) * k.sd, y = k.bias[1] + gauss(r) * k.sd;
+      const d = Math.hypot(x, y);
+      if (d > 88) { x *= 88 / d; y *= 88 / d; }
+      shots[n].push([x, y]);
+    });
+    draw();
+    const count = shots[0].length;
+    tell(count >= 5 ? `${count} models trained. Red cross = average. Cross far from centre = bias. Dots far from each other = variance.` : `${count} model${count > 1 ? 's' : ''} trained per board. The red cross appears after 5.`);
+  }
+  const reset = () => { r = rng(11); shots = kinds.map(() => []); boards.forEach(b => b.card.classList.remove('big')); draw(); };
+  const focus = n => { boards.forEach((b, i) => b.card.classList.toggle('big', i === n)); tell(kinds[n].note); };
+  tell = wire('#s2', c => {
+    if (c === 'train') train(1);
+    else if (c === 'train 5') train(5);
+    else if (c === 'explain overfitting') focus(1);
+    else if (c === 'explain underfitting') focus(2);
+    else if (c === 'reset') { reset(); tell('Click "Train one model" to add a dot to every board.'); }
+    else return false;
+  }, { ' ': 'train' });
+  reset(); tell('Click "Train one model" to add a dot to every board.');
+})();
+
+/* ---------- 3. The tradeoff ---------- */
+(() => {
+  const curves = {
+    bias: { fn: t => .80 * Math.exp(-3.4 * t), color: '#2563eb', name: 'Bias²', note: 'Bias² falls: a more complex model can follow the pattern better.' },
+    vari: { fn: t => .035 * Math.exp(3.1 * t), color: '#d97706', name: 'Variance', note: 'Variance rises: a more complex model reacts more to the exact examples it got.' },
+    noise: { fn: () => .10, color: '#a1a1aa', name: 'Noise', note: 'Noise stays flat: no model can remove randomness in the data.' },
+    total: { fn: t => curves.bias.fn(t) + curves.vari.fn(t) + curves.noise.fn(t), color: '#18181b', name: 'Total', note: 'Total error = Bias² + Variance + Noise. Its lowest point is the sweet spot.' }
+  };
+  let best = 0;
+  for (let i = 0; i <= 1000; i++) if (curves.total.fn(i / 1000) < curves.total.fn(best)) best = i / 1000;
+  const xs = [0, 1, 2, 3, 4, 5, 6].map(i => i / 6), ys = [18, 46, 76, 84, 66, 56, 22];
+  const line = polyFit(xs, ys, 1, 0), quad = polyFit(xs, ys, 2, 0), wiggle = through(xs, ys);
+  const svg = $('#g3'), fit = $('#f3'), range = $('#r3');
+  const X = t => 30 + t * 415, Y = v => 215 - v * 190;
+  let t = 0, picked = null, frame = 0, tell;
+
+  const label = () => Math.abs(t - best) <= .06 ? 'Sweet spot' : t < best ? 'Underfitting' : 'Overfitting';
+  function draw() {
+    svg.replaceChildren();
+    add(svg, 'path', { d: 'M30 20V215H445', fill: 'none', stroke: '#d4d4d8' });
+    add(svg, 'path', { d: `M${X(best)} 20V215`, stroke: '#d4d4d8', 'stroke-dasharray': '4 4' });
+    add(svg, 'text', { x: X(best), y: 14, 'text-anchor': 'middle' }, 'sweet spot');
+    add(svg, 'text', { x: 30, y: 232 }, 'simple');
+    add(svg, 'text', { x: 237, y: 232, 'text-anchor': 'middle' }, 'model complexity →');
+    add(svg, 'text', { x: 445, y: 232, 'text-anchor': 'end' }, 'complex');
+    add(svg, 'text', { x: 12, y: 120, transform: 'rotate(-90 12 120)', 'text-anchor': 'middle' }, 'error');
+    for (const [key, c] of Object.entries(curves)) {
+      const dim = picked && picked !== key;
+      const p = add(svg, 'path', { d: pathOf(c.fn, X, Y), fill: 'none', stroke: c.color, 'stroke-width': key === 'total' || picked === key ? 3 : 2, opacity: dim ? .18 : 1, class: 'tap' });
+      p.addEventListener('pointerdown', () => pick(key));
+    }
+    add(svg, 'path', { d: `M${X(t)} 20V215`, stroke: '#18181b' });
+    for (const c of Object.values(curves)) add(svg, 'circle', { cx: X(t), cy: Y(c.fn(t)), r: 4.5, fill: c.color });
+    Object.values(curves).forEach((c, i) => {
+      add(svg, 'circle', { cx: 36 + i * 108, cy: 250, r: 4, fill: c.color });
+      add(svg, 'text', { x: 44 + i * 108, y: 254 }, `${c.name} ${c.fn(t).toFixed(2)}`);
+    });
+    fit.replaceChildren();
+    const mix = t <= best ? t / best : (t - best) / (1 - best);
+    const fn = t <= best ? x => line(x) * (1 - mix) + quad(x) * mix : x => quad(x) * (1 - mix) + wiggle(x) * mix;
+    const FX = x => 14 + x * 232, FY = v => 170 - v * 1.6;
+    add(fit, 'path', { d: pathOf(fn, FX, FY), fill: 'none', stroke: '#18181b', 'stroke-width': 2 });
+    xs.forEach((x, i) => add(fit, 'circle', { cx: FX(x), cy: FY(ys[i]), r: 5, fill: '#a1a1aa' }));
+    add(fit, 'text', { x: 130, y: 192, 'text-anchor': 'middle' }, label());
+    range.value = Math.round(t * 100);
+  }
+  const report = () => tell(`${label()}. Total error ${curves.total.fn(t).toFixed(2)} = Bias² ${curves.bias.fn(t).toFixed(2)} + Variance ${curves.vari.fn(t).toFixed(2)} + Noise 0.10 (rounded).`);
+  const stop = () => { cancelAnimationFrame(frame); frame = 0; };
+  const set = v => { t = clamp(v, 0, 1); picked = null; draw(); report(); };
+  function pick(key) { stop(); picked = picked === key ? null : key; draw(); picked ? tell(curves[key].note) : report(); }
+  function play() {
+    stop(); picked = null;
+    if (t >= 1) t = 0;
+    let last;
+    const step = now => {
+      t = Math.min(1, t + (last ? (now - last) / 9000 : 0)); last = now;
+      draw(); report();
+      frame = t < 1 ? requestAnimationFrame(step) : 0;
+    };
+    frame = requestAnimationFrame(step);
+  }
+  svg.addEventListener('pointerdown', e => {
+    if (e.target.classList.contains('tap')) return;
+    const move = ev => { const box = svg.getBoundingClientRect(); stop(); set(((ev.clientX - box.left) * 460 / box.width - 30) / 415); };
+    const up = () => { removeEventListener('pointermove', move); removeEventListener('pointerup', up); };
+    move(e); addEventListener('pointermove', move); addEventListener('pointerup', up);
+  });
+  range.addEventListener('input', () => { stop(); set(range.value / 100); });
+  $('#s3').addEventListener('click', e => { const b = e.target.closest('button[data-curve]'); if (b) pick(b.dataset.curve); });
+  tell = wire('#s3', c => {
+    if (c === 'simple' || c === 'reset') { stop(); set(0); }
+    else if (c === 'best') { stop(); set(best); }
+    else if (c === 'complex') { stop(); set(1); }
+    else if (c === 'play') play();
+    else if (c === 'pause') { stop(); report(); }
+    else if (c === 'left') { stop(); set(t - .02); }
+    else if (c === 'right') { stop(); set(t + .02); }
+    else return false;
+  }, { ArrowLeft: 'left', ArrowRight: 'right' });
+  set(0);
+})();
+
+/* ---------- 4. Regularization ---------- */
+(() => {
+  const truth = x => .15 + .7 * Math.sin(Math.PI * x);
+  const DEGREE = 9, NOISE = .12;
+  const xs = Array.from({ length: 15 }, (_, i) => i / 14);
+  const grid = Array.from({ length: 41 }, (_, i) => i / 40);
+  const sample = r => xs.map(x => truth(x) + gauss(r) * NOISE);
+  const ys = sample(rng(5));
+  const many = (() => { const r = rng(99); return Array.from({ length: 50 }, () => sample(r)); })();
+  // Slider 0 = no penalty (a tiny number keeps the maths stable); 100 = 1000.
+  const lambdaAt = s => s === 0 ? 1e-9 : 10 ** (-6 + s * .09);
+  const stats = Array.from({ length: 101 }, (_, s) => {
+    const preds = many.map(d => { const f = polyFit(xs, d, DEGREE, lambdaAt(s)); return grid.map(f); });
+    let bias = 0, vari = 0;
+    grid.forEach((x, i) => {
+      const mean = preds.reduce((a, p) => a + p[i], 0) / preds.length;
+      bias += (mean - truth(x)) ** 2;
+      vari += preds.reduce((a, p) => a + (p[i] - mean) ** 2, 0) / preds.length;
+    });
+    return { bias: bias / grid.length, vari: vari / grid.length };
+  });
+  const total = s => stats[s].bias + stats[s].vari;
+  const best = stats.reduce((b, _, s) => total(s) < total(b) ? s : b, 0);
+  const scale = Math.max(...stats.map((_, s) => total(s)));
+  const svg = $('#g4'), range = $('#r4');
+  const X = x => 20 + x * 480, Y = v => 225 - v * 200;
+  let s = 0, fresh = null, draws = 0, r = rng(31), tell;
+
+  const label = () => total(s) <= total(best) * 1.15 ? 'Just right' : s < best ? 'Too little' : 'Too much';
+  const errorOn = (data, k) => { const f = polyFit(xs, ys, DEGREE, lambdaAt(k)); return xs.reduce((a, x, i) => a + (f(x) - data[i]) ** 2, 0) / xs.length; };
+  function draw() {
+    const f = polyFit(xs, ys, DEGREE, lambdaAt(s));
+    svg.replaceChildren();
+    add(svg, 'path', { d: pathOf(truth, X, Y), fill: 'none', stroke: '#a1a1aa', 'stroke-dasharray': '4 4' });
+    add(svg, 'path', { d: pathOf(f, X, v => clamp(Y(v), 4, 244)), fill: 'none', stroke: '#18181b', 'stroke-width': 2.2 });
+    xs.forEach((x, i) => add(svg, 'circle', { cx: X(x), cy: Y(ys[i]), r: 4.5, fill: '#71717a' }));
+    if (fresh) xs.forEach((x, i) => add(svg, 'circle', { cx: X(x), cy: Y(fresh[i]), r: 4.5, fill: '#fff', stroke: '#2563eb', 'stroke-width': 2 }));
+    add(svg, 'text', { x: 260, y: 16, 'text-anchor': 'middle' }, `${label()} · λ = ${s === 0 ? 0 : lambdaAt(s).toPrecision(2)}`);
+    for (const [bar, num, v] of [['#bb', '#bn', stats[s].bias], ['#vb', '#vn', stats[s].vari]]) {
+      $(bar).style.width = Math.max(1, v / scale * 100) + '%';
+      $(num).textContent = v.toFixed(3);
+    }
+    range.value = s;
+  }
+  function report() {
+    const base = { 'Too little': 'Too little: the curve chases the dots.', 'Just right': 'Just right: the curve follows the real pattern.', 'Too much': 'Too much: the curve is too flat to follow the pattern.' }[label()];
+    if (!fresh) return tell(base);
+    let b = 0;
+    for (let k = 1; k <= 100; k++) if (errorOn(fresh, k) < errorOn(fresh, b)) b = k;
+    tell(`${base} Blue rings = new data. Error on them now: ${errorOn(fresh, s).toFixed(4)}. Lowest possible on these: ${errorOn(fresh, b).toFixed(4)} at λ = ${b ? lambdaAt(b).toPrecision(2) : 0}.`);
+  }
+  const set = v => { s = clamp(Math.round(v), 0, 100); draw(); report(); };
+  range.addEventListener('input', () => set(+range.value));
+  tell = wire('#s4', c => {
+    if (c === 'lambda 0') set(0);
+    else if (c === 'just right') set(best);
+    else if (c === 'lambda max') set(100);
+    else if (c === 'add data') { fresh = sample(r); draws++; set(s); }
+    else if (c === 'reset') { fresh = null; draws = 0; r = rng(31); set(0); }
+    else if (c === 'left') set(s - 2);
+    else if (c === 'right') set(s + 2);
+    else return false;
+  }, { ArrowLeft: 'left', ArrowRight: 'right' });
+  set(0);
+})();
+</script>
+</body>
+</html>

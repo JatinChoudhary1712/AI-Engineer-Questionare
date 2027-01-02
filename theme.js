@@ -223,3 +223,63 @@
     applyFontScale();
   });
 })();
+
+// Adds an "i" button to each diagram that says what the diagram shows.
+(() => {
+  'use strict';
+  const CSS = '.dg-hint{display:flex;flex-direction:column;align-items:flex-end;gap:6px;margin:0 0 6px;text-align:left}'
+    + '.dg-hint button{width:22px;height:22px;padding:0;border-radius:50%;border:1px solid #d4d4d8;background:#fff;color:#52525b;font:italic 600 13px/1 Georgia,serif;cursor:pointer}'
+    + '.dg-hint button:hover,.dg-hint button[aria-expanded="true"]{background:#f4f4f5;color:#09090b}'
+    + '.dg-hint p{align-self:stretch;margin:0!important;padding:8px 10px;border:1px solid #e4e4e7;border-radius:8px;background:#f4f4f5;color:#27272a;font:400 12.5px/1.55 Inter,system-ui,sans-serif}'
+    + '.dg-hint p[hidden]{display:none}';
+  function hint(target, text) {
+    if (target.dataset.hinted || !text) return;
+    target.dataset.hinted = '1';
+    const box = document.createElement('div');
+    box.className = 'dg-hint';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = 'i';
+    button.title = 'What this diagram shows';
+    button.setAttribute('aria-label', button.title);
+    button.setAttribute('aria-expanded', 'false');
+    const note = document.createElement('p');
+    note.textContent = 'This diagram shows: ' + text;
+    note.hidden = true;
+    button.addEventListener('click', event => {
+      event.preventDefault();
+      event.stopPropagation();
+      note.hidden = !note.hidden;
+      button.setAttribute('aria-expanded', String(!note.hidden));
+    });
+    box.append(button, note);
+    target.before(box);
+  }
+  function scan() {
+    document.querySelectorAll('svg[role="img"]').forEach(svg => {
+      // Skip small icons: real diagrams have a wide viewBox.
+      if ((svg.viewBox?.baseVal?.width || 0) < 300) return;
+      hint(svg, svg.getAttribute('aria-label') || svg.querySelector('title')?.textContent);
+    });
+    document.querySelectorAll('.answer iframe[title], .topic-panel-answer iframe[title]').forEach(frame => hint(frame, frame.title));
+    document.querySelectorAll('ol.cl-flow').forEach(list => {
+      const topic = list.closest('dialog')?.querySelector('h2, h3')?.textContent || 'this topic';
+      hint(list, 'the main steps of ' + topic + ', in order from top to bottom.');
+    });
+  }
+  function start() {
+    const style = document.createElement('style');
+    style.textContent = CSS;
+    document.head.append(style);
+    let queued = false;
+    const queue = () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => { queued = false; scan(); });
+    };
+    new MutationObserver(queue).observe(document.body, { childList: true, subtree: true });
+    queue();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
